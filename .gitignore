@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+!.env.example
+# große Medien kommen aus dem geteilten Ordner, nicht ins Git
+public/prototype-media/**/*.mp4
+*.mp4
+*.webm
+References/raw/
