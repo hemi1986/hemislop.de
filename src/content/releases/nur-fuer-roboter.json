@@ -1,0 +1,66 @@
+{
+  "slug": "nur-fuer-roboter",
+  "language": "de",
+  "releaseDate": "2026-12-04",
+  "youtube": "QSzB-N4I5rQ",
+  "spotify": null,
+  "de": {
+    "title": "Nur für Roboter",
+    "teaser": "Der Epilog zu Seite B: Zwei Roboter finden ein verlassenes Autokino am Ende der Welt, und auf der Leinwand läuft ihr eigener Film. Ein Duett über dreihundert Jahre hinweg.",
+    "text": "Systemstart. Jahr zweitausendvierhundertzwölf. Menschen gefunden: null.\n\n**Nur für Roboter** ist der Epilog zur Miniserie *Seite B*. Nach dem Sonnenuntergang der vierten Episode rollen HF-7 und RX-2 auf ein verlassenes Autokino aus dem Atomzeitalter, mitten in der senfgelben Ödnis. Der Projektor springt von allein an, und auf der Leinwand läuft ihr eigener Film: „SEITE B“.\n\nDer Song ist ein Duett über die Zeit hinweg. HF-7 singt live auf dem Parkplatz, Mara antwortet vom Kassettenband und von der Leinwand, dreihundert Jahre später. Mit jedem Refrain gehen mehr Glühbirnen an, bis im Drop der C64 die Leinwand übernimmt und Geister aus den Fünfzigern zwischen den rostigen Autowracks tanzen. Am Ende reißt der Film. Ende Seite B. Bitte Kassette wenden. Und HF-7 wendet. Wieder. Und wieder.\n\nGemacht wie ein klassisches Soundtrack-Video: die Band auf dem Parkplatz, dazwischen der Film. Die Filmszenen auf der Leinwand stammen aus den vier Seite-B-Episoden. Regie, Storyboard und Ablauf übernahm Claude Code mit coreslopper, einem Open-Source-Workflow für Musikvideos. Keyframes, Bild-Edits und fast alle Clips liefen lokal in ComfyUI auf der eigenen Grafikkarte (Qwen-Image, Pika), nur ein paar Hero-Clips und einzelne Bild-Rettungen in der Cloud, für 2,33 $ insgesamt. Projektor, Filmkorn, C64-Demo und Geistertänzer sind mit Remotion gebaut.\n\nSong: HemiSlop, erstellt mit Suno. Bilder, Clips und Figuren sind KI-generiert; Michi und Mara erscheinen nur als Erinnerung, auf Film, auf einem Foto oder als Geist.\n",
+    "quote": "Ein Band, das brennt, nur für Roboter, die keiner kennt"
+  },
+  "en": null,
+  "thumb": {
+    "480": "/media/nur-fuer-roboter/thumb-480.webp",
+    "960": "/media/nur-fuer-roboter/thumb-960.webp",
+    "1600": "/media/nur-fuer-roboter/thumb-1600.webp"
+  },
+  "og": "/media/nur-fuer-roboter/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": "/media/nur-fuer-roboter/loop-16x9.mp4",
+    "v": "/media/nur-fuer-roboter/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "nur-fuer-roboter-n1-systemstart",
+      "name": "N1-systemstart",
+      "title": {
+        "de": "Menschen gefunden: null. 🤖 #roboter #shorts",
+        "en": null
+      },
+      "youtube": "Oc-FHQhPNg0",
+      "thumb": {
+        "270": "/media/nur-fuer-roboter/short-N1-systemstart-270.webp",
+        "540": "/media/nur-fuer-roboter/short-N1-systemstart-540.webp"
+      }
+    },
+    {
+      "slug": "nur-fuer-roboter-n2-chorus",
+      "name": "N2-chorus",
+      "title": {
+        "de": "Ein Band, das brennt. Nur für Roboter. 📼 #seiteb #shorts",
+        "en": null
+      },
+      "youtube": "4F_rUfx_F7E",
+      "thumb": {
+        "270": "/media/nur-fuer-roboter/short-N2-chorus-270.webp",
+        "540": "/media/nur-fuer-roboter/short-N2-chorus-540.webp"
+      }
+    },
+    {
+      "slug": "nur-fuer-roboter-n3-drop",
+      "name": "N3-drop",
+      "title": {
+        "de": "Play. Play. Play. 👻 #c64 #shorts",
+        "en": null
+      },
+      "youtube": "5__AgrjJXko",
+      "thumb": {
+        "270": "/media/nur-fuer-roboter/short-N3-drop-270.webp",
+        "540": "/media/nur-fuer-roboter/short-N3-drop-540.webp"
+      }
+    }
+  ]
+}

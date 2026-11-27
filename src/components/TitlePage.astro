@@ -1,0 +1,19 @@
+---
+// Startseite mit direkt geöffneter Akte für einen Titel – eigene URL, eigene Meta-Daten.
+import Base from '../layouts/Base.astro';
+import Home from './Home.astro';
+import { getCatalog } from '../catalog';
+import { PATHS, type Lang } from '../i18n';
+
+interface Props { lang: Lang; slug?: string }
+const { lang, slug } = Astro.props;
+const cat = await getCatalog(lang);
+const x = slug ? cat.bySlug.get(slug) : undefined;
+if (slug && !x) throw new Error(`Titel ${slug} nicht im Katalog`);
+const alternates = x ? x.url : { de: PATHS.de.home, en: PATHS.en.home };
+const og = x ? ('og' in x ? x.og : x.thumb?.['540'] ?? null) : null;
+const description = x ? ('teaser' in x ? x.teaser : `${x.title} – ${x.originTitle}`) : undefined;
+---
+<Base lang={lang} title={x?.title} description={description} og={og} alternates={alternates}>
+  <Home cat={cat} open={x?.slug} />
+</Base>

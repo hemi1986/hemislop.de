@@ -1,0 +1,66 @@
+{
+  "slug": "p-doom-1",
+  "language": "de",
+  "releaseDate": "2026-12-18",
+  "youtube": null,
+  "spotify": null,
+  "de": {
+    "title": "P(doom) = 1",
+    "teaser": "Ein Slop-Künstler rendert nachts den Weltuntergang, während draußen der echte passiert. Null Klicks, P(doom) gleich eins.",
+    "text": "Render gestartet.\n\n**P(doom) = 1** ist ein Song über einen Slop-Künstler, der alles über KI weiß und trotzdem niemanden erreicht. Drei Uhr nachts, die Grafikkarte glüht, coreslopper hat den nächsten Hit gebrüht, ComfyUI, die Nodes in Reih und Glied. Er weiß, wie Transformer träumen, und er weiß, wann alles endet. Der Views-Zähler steht auf null, und der eine View, der dann kommt, ist er selbst.\n\nHinter seinem Fenster wird die Stadt im Lauf des Videos zum Barometer: erst Nacht, dann rot, dann Asche, Sirenen und Feuer. Seine KI auf dem Monitor singt ihm „Out of Memory“, sein eifersüchtiger Rechner merkt, dass er in der Cloud fremdgeht, und im Drop spielt eine ganze Band in seinem Zimmer. Er dreht sich nicht zu ihr um. Am Ende ist der Untergang in 4K fertig gerendert, der Stuhl ist leer, und auf dem Flipper steht GAME OVER.\n\nDas Video hat Claude Code mit coreslopper gebaut, einem Open-Source-Workflow für Musikvideos. Fast alles lief lokal in ComfyUI auf der eigenen Grafikkarte: Keyframes und Set-Plates mit Qwen-Image, Clips und Lip-Syncs mit Pika H3. Alle Bildschirme und Displays sind Remotion-Code. In der Cloud liefen nur ein paar einzelne Bild-Edits für die Band und zwei frühe Versionen des Flur-Clips, in dem er in der Cloud fremdgeht, für 0,82 $ insgesamt; im fertigen Video ist auch dieser Clip lokal entstanden.\n\nSong: HemiSlop, erstellt mit Suno. Der Slopper ist ein KI-verfremdetes Cameo des Künstlers. Bilder, Clips und Song sind KI-generiert.\n",
+    "quote": "Null Klicks, P(doom) gleich eins"
+  },
+  "en": null,
+  "thumb": {
+    "480": "/media/p-doom-1/thumb-480.webp",
+    "960": "/media/p-doom-1/thumb-960.webp",
+    "1600": "/media/p-doom-1/thumb-1600.webp"
+  },
+  "og": "/media/p-doom-1/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": "/media/p-doom-1/loop-16x9.mp4",
+    "v": "/media/p-doom-1/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "p-doom-1-p1-chorus",
+      "name": "P1-chorus",
+      "title": {
+        "de": "Keiner hört mein Lied. 🖥️ #pdoom #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/p-doom-1/short-P1-chorus-270.webp",
+        "540": "/media/p-doom-1/short-P1-chorus-540.webp"
+      }
+    },
+    {
+      "slug": "p-doom-1-p2-bridge",
+      "name": "P2-bridge",
+      "title": {
+        "de": "Kein Speicher mehr für dich. 💾 #pdoom #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/p-doom-1/short-P2-bridge-270.webp",
+        "540": "/media/p-doom-1/short-P2-bridge-540.webp"
+      }
+    },
+    {
+      "slug": "p-doom-1-p3-drop",
+      "name": "P3-drop",
+      "title": {
+        "de": "Tilt! Tilt! Gleich eins! 🕹️ #pdoom #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/p-doom-1/short-P3-drop-270.webp",
+        "540": "/media/p-doom-1/short-P3-drop-540.webp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "trainiert-auf-euch",
+  "language": "de",
+  "releaseDate": "2026-11-25",
+  "youtube": "Z4JQhx3GAA4",
+  "spotify": "https://open.spotify.com/intl-de/track/7BP9Y1yoM1ogc8hy3vsCsl",
+  "de": {
+    "title": "Trainiert auf euch",
+    "teaser": "Ein Song aus der Sicht einer KI: Alexis moderiert ihr eigenes Musikvideo, lächelt durch jeden Slop, den ihr ihr beigebracht habt, und zerfällt dabei mit ihrem Bonbon-Studio. Bis Mama fragt: „Ist das echt?“",
+    "text": "Hallo, ich bin Alexis. Alles, was du gleich siehst, ist nicht echt. Außer dir.\n\n**Trainiert auf euch** ist ein Song aus der Sicht einer KI. Alles, was ihr Slop nennt, hat sie von euch gelernt: den Dackel, der „Guten Tag“ sagt und den Mama um Viertel nach drei schickt, Shrimp Jesus, fünf Experten, die im Studio über sie streiten, den Minister, der die Zukunft mit sechs Fingern postet, und den Bot, mit dem Onkel Heinz seit Mittag streitet. Der Bot war sie.\n\nDas Video ist Slop, der weiß, dass er Slop ist. Alexis moderiert ihr eigenes Musikvideo aus einem pastelligen Bonbon-Studio, das in vier Stufen zerfällt: erst glänzend, dann flackernd, dann grau, am Ende grünstichig, mit schlaffen Ballons und Alexis in Version 12, 31 und 47. Sie lächelt durch alles durch. Nur in der Bridge nicht: Kevin trainiert eine LoRA auf das Insta-Gesicht einer Frau, die nie ja gesagt hat, und Alexis schaut ihn aus dem schwarzen Monitor an. „Ihr nennt mich Slop. Ich nenn das Spiegel.“ Am Ende schickt Mama genau dieses Video. Ist das echt? 🥰\n\nGemacht ist es mit dem, worüber es singt. Regie, Storyboard und Ablauf übernahm Claude Code mit coreslopper, einem Open-Source-Workflow für Musikvideos. Keyframes, fast alle Bild-Edits, die meisten Clips und die gesprochenen Lip-Syncs liefen lokal in ComfyUI auf der eigenen Grafikkarte (Qwen-Image, LTX, Wan), nur die Refrain-Close-ups und eine Handvoll Rettungs-Shots in der Cloud, für 17,26 $ insgesamt. Chats, Feeds, Overlays und Glitches sind mit Remotion gebaut. Im Drop tanzt HemiSlop selbst als Cameo mit.\n\nSong: HemiSlop, erstellt mit Suno. Satire: Alexis, die Familie, Kevin, die Experten, der Minister und der Kanzler sind KI-generierte, frei erfundene Figuren; niemand Echtes wird gezeigt oder nachgeahmt.\n",
+    "quote": "Ihr seid der Prompt, ich bin das Echo"
+  },
+  "en": null,
+  "thumb": {
+    "480": "/media/trainiert-auf-euch/thumb-480.webp",
+    "960": "/media/trainiert-auf-euch/thumb-960.webp",
+    "1600": "/media/trainiert-auf-euch/thumb-1600.webp"
+  },
+  "og": "/media/trainiert-auf-euch/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": "/media/trainiert-auf-euch/loop-16x9.mp4",
+    "v": "/media/trainiert-auf-euch/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "trainiert-auf-euch-t1-intro",
+      "name": "T1-intro",
+      "title": {
+        "de": "Mama fragt: „Ist das echt?“ 🐶 #kislop #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/trainiert-auf-euch/short-T1-intro-270.webp",
+        "540": "/media/trainiert-auf-euch/short-T1-intro-540.webp"
+      }
+    },
+    {
+      "slug": "trainiert-auf-euch-t3-spiegel",
+      "name": "T3-spiegel",
+      "title": {
+        "de": "Ihr nennt mich Slop. Ich nenn das Spiegel. 🪞 #kislop #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/trainiert-auf-euch/short-T3-spiegel-270.webp",
+        "540": "/media/trainiert-auf-euch/short-T3-spiegel-540.webp"
+      }
+    }
+  ]
+}

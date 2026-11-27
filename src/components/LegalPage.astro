@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import Socials from './Socials.astro';
+import { UI, PATHS } from '../i18n';
+interface Props { title: string; path: string }
+const { title, path } = Astro.props;
+const t = UI.de;
+---
+<Base lang="de" title={title} alternates={{ de: path, en: path }}>
+  <header class="top">
+    <a class="top-wm" href="/" aria-label="HemiSlop – Startseite"><img src="/brand/wordmark.webp" alt="HemiSlop" width="480" height="171" /></a>
+    <Socials class="top-soc" />
+    <a class="top-lang" href={PATHS.en.home} hreflang="en">EN</a>
+  </header>
+  <main class="legal"><h1>{title}</h1><slot /></main>
+  <footer class="foot">
+    <div class="foot-row"><a href="/">← HemiSlop</a><span><a href={PATHS.de.imprint}>{t.imprint}</a> · <a href={PATHS.de.privacy}>{t.privacy}</a></span></div>
+  </footer>
+</Base>

@@ -1,0 +1,10 @@
+title: Seite B
+vertical: true
+de:
+  teaser: Dreihundert Jahre nach dem Atomkrieg findet ein vergessener Haushaltsroboter einen Walkman und einen Heimcomputer und erfährt, für wen er seit Jahrhunderten den Tisch deckt. Fast ohne Worte, Prequel zum Musikvideo „Nur für Roboter“.
+en:
+  teaser: Three hundred years after the nuclear war, a forgotten household robot finds a Walkman and a home computer and learns whom he has been setting the table for. Almost wordless, the prequel to the music video "Nur für Roboter".
+seasons:
+  - n: 1
+    episodes: [seite-b-01, seite-b-02, seite-b-03, seite-b-04]
+related: [nur-fuer-roboter]

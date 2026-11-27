@@ -1,0 +1,17 @@
+# Overlay zu den Release-Paketen (ADR 0001). Alles hier kennt coreslopper nicht.
+site:
+  # Titel im Highlight. Leer lassen = neuestes veröffentlichtes Release.
+  highlight: trainiert-auf-euch
+
+  # Release-Slugs, die nicht auf der Seite erscheinen sollen
+  hidden: []
+
+  # Gehört zusammen (wird in beiden Richtungen angezeigt)
+  related:
+    nur-fuer-roboter: [seite-b]
+
+  # Englische Unterzeile für deutsche Songtitel (nur auf /en/)
+  subtitleEn:
+    trainiert-auf-euch: Trained on You
+    nur-fuer-roboter: Only for Robots
+    p-doom-1: P(doom) = 1

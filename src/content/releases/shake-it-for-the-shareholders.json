@@ -1,0 +1,66 @@
+{
+  "slug": "shake-it-for-the-shareholders",
+  "language": "en",
+  "releaseDate": "2026-12-11",
+  "youtube": null,
+  "spotify": null,
+  "de": {
+    "title": "Shake it for the shareholders",
+    "teaser": "Tech CEO caricatures re-dance their worst keynote moves on a mocap stage, every twitch becomes training data, and in the end everybody bows to a golden ticker.",
+    "text": "Thank you. Please, sit down. Is this thing on?\n\n**Shake it for the shareholders** is a satire on tech keynote culture and on who AI is really trained for. A keynote stage stands in the middle of a motion-capture studio. Four tech CEO caricatures re-dance their most embarrassing stage moments: the jacket toss and the dad-dance stomp, the sweaty monkey dance, the nineties head-nod duo, the swim-arm claps, and the chainsaw pose. Every move is recorded as training data, the chart on the LED climbs with every chorus, and the grey workers next to it disappear.\n\nIn the second chorus the new wave storms the stage: one CEO sprints away from a selfie fan, and a chain of raised hands has one gap that never closes. Then the whispered bridge: we built the stage, we wired the sound, we wrote the code they're dancing round. The dancers fall apart into wireframes and skeletons, and the AI on the giant screen sucks up every move. The drop is an army of 105 clones jumping in sync; the final chorus ends with everybody bowing to a golden ticker. No questions. Stock is up.\n\nThe video is a puppet show in code. Claude Code directed it with coreslopper, an open-source workflow for music videos. The caricature heads and their expression sprites were generated locally in ComfyUI with Qwen-Image; the moves come from pose tracks of public keynote moments (used as motion reference only) and hand keyframes on the beat grid. Puppets, stage, lyrics, and the clone army were built with Remotion and Three.js and rendered on one machine, for $0 in cloud costs.\n\nSong: HemiSlop, made with Suno. Satire: exaggerated caricatures of archetypes, no names, no logos, no real footage. Images, puppets, and the song are AI-generated.\n",
+    "quote": "Shake it for the shareholders, sweat it out, cash it out"
+  },
+  "en": null,
+  "thumb": {
+    "480": "/media/shake-it-for-the-shareholders/thumb-480.webp",
+    "960": "/media/shake-it-for-the-shareholders/thumb-960.webp",
+    "1600": "/media/shake-it-for-the-shareholders/thumb-1600.webp"
+  },
+  "og": "/media/shake-it-for-the-shareholders/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": "/media/shake-it-for-the-shareholders/loop-16x9.mp4",
+    "v": "/media/shake-it-for-the-shareholders/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "shake-it-for-the-shareholders-s1-toss",
+      "name": "S1-toss",
+      "title": {
+        "de": "Peel the jacket, toss it left. 🕺 #techsatire #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/shake-it-for-the-shareholders/short-S1-toss-270.webp",
+        "540": "/media/shake-it-for-the-shareholders/short-S1-toss-540.webp"
+      }
+    },
+    {
+      "slug": "shake-it-for-the-shareholders-s2-gap",
+      "name": "S2-gap",
+      "title": {
+        "de": "Holding hands with everyone. Almost. 🤝 #techsatire #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/shake-it-for-the-shareholders/short-S2-gap-270.webp",
+        "540": "/media/shake-it-for-the-shareholders/short-S2-gap-540.webp"
+      }
+    },
+    {
+      "slug": "shake-it-for-the-shareholders-s3-drop",
+      "name": "S3-drop",
+      "title": {
+        "de": "105 CEO clones. Jump! 📈 #techsatire #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/shake-it-for-the-shareholders/short-S3-drop-270.webp",
+        "540": "/media/shake-it-for-the-shareholders/short-S3-drop-540.webp"
+      }
+    }
+  ]
+}

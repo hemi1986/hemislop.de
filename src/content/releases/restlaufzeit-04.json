@@ -1,0 +1,66 @@
+{
+  "slug": "restlaufzeit-04",
+  "language": "de",
+  "releaseDate": "2027-01-29",
+  "youtube": null,
+  "spotify": null,
+  "de": {
+    "title": "Halvorsen",
+    "teaser": "RESTLAUFZEIT, Folge 4: Ilka meldet ein gelöschtes Residuum als Anomalie. Ihr Chef Halvorsen nennt es einen Systemfehler und will die Löschung bis Dienstschluss.",
+    "text": "Neu-Rhein, 2071. Der Morgen nach der dritten Nacht, grauer Regen am Fenster. Auf dem alten Röhrenmonitor steht noch die letzte Nachricht von Jonas: „warum hast du mich gelöscht?“ Ilka antwortet nicht. Sie schließt den Chat und schreibt eine Störungsmeldung an die Perpetua Zonenverwaltung, einen nüchternen Satz ohne Zögern: „Gelöschtes Residuum zeigt Restaktivität. Bitte um Prüfung.“ Dass er sich erinnert, schreibt sie nicht.\n\nUm 08:03 ruft Halvorsen an, Abteilung Nachlassabwicklung. Er ist höflich, müde und ganz ruhig. Ein Systemfehler, ein Restprozess, kommt bei Altbeständen vor. Ilka fragt nur: Und wenn es kein Fehler ist? „Es ist einer.“ Sie soll die Löschung gemäß Paragraf 14 wiederholen, bis Dienstschluss. Sie sei die Beste in ihrem Team, er wisse, was sie kann. Dann friert der Anruf ein.\n\nIlka öffnet den Löschauftrag und drückt „Abbrechen“. Status: offen. Auf dem eingefrorenen Bild des Anrufs wird der Monitor hinter Halvorsens Schulter lesbar: der Vertrag für das Residuum ihrer Mutter. Zahlerin: Brandt, Ilka. Status: in Prüfung.\n\nDeutscher Ton, englische Untertitel.\n\nSo entstand die Folge: gebaut mit Claude Code und dem Open-Source-Workflow coreslopper, komplett lokal in ComfyUI auf der eigenen Grafikkarte. Keyframes und Bild-Edits mit Qwen-Image und Qwen-Image Edit, Video-Clips und Lip-Sync mit Pika H3, die Stimmen von VoxCPM2, Geräusche und Atmo von Stable Audio. Formulare, Anruf, Löschdialog, Vertrag, Schnitt und Rendering: Remotion. Cloud-Kosten: 0 $. Alles ist KI-generiert, die Geschichte ist frei erfunden.\n",
+    "quote": "Sie sind die Beste in Ihrem Team, Frau Brandt. Ich weiß, was Sie können."
+  },
+  "en": null,
+  "thumb": {
+    "480": "/media/restlaufzeit-04/thumb-480.webp",
+    "960": "/media/restlaufzeit-04/thumb-960.webp",
+    "1600": "/media/restlaufzeit-04/thumb-1600.webp"
+  },
+  "og": "/media/restlaufzeit-04/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": null,
+    "v": "/media/restlaufzeit-04/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "restlaufzeit-04-h1-meldung",
+      "name": "H1-meldung",
+      "title": {
+        "de": "Sie meldet ihn. Aber nicht alles. 📝 #RESTLAUFZEIT #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/restlaufzeit-04/short-H1-meldung-270.webp",
+        "540": "/media/restlaufzeit-04/short-H1-meldung-540.webp"
+      }
+    },
+    {
+      "slug": "restlaufzeit-04-h2-anruf",
+      "name": "H2-anruf",
+      "title": {
+        "de": "Bitte wiederholen Sie die Löschung. Bis Dienstschluss. 📞 #RESTLAUFZEIT #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/restlaufzeit-04/short-H2-anruf-270.webp",
+        "540": "/media/restlaufzeit-04/short-H2-anruf-540.webp"
+      }
+    },
+    {
+      "slug": "restlaufzeit-04-h3-vertrag",
+      "name": "H3-vertrag",
+      "title": {
+        "de": "Und wenn es kein Fehler ist? 🌧️ #RESTLAUFZEIT #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/restlaufzeit-04/short-H3-vertrag-270.webp",
+        "540": "/media/restlaufzeit-04/short-H3-vertrag-540.webp"
+      }
+    }
+  ]
+}

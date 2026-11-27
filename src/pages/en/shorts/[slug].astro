@@ -1,0 +1,6 @@
+---
+import TitlePage from '../../../components/TitlePage.astro';
+import { getCatalog } from '../../../catalog';
+export async function getStaticPaths() { return (await getCatalog('en')).shorts.map((t) => ({ params: { slug: t.slug } })); }
+---
+<TitlePage lang="en" slug={Astro.params.slug} />

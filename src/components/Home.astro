@@ -1,0 +1,146 @@
+---
+// Startseite in Gestaltung D („Laborbefund“ mit Kessel-Highlight). Wird auch für jede Titel-URL
+// gerendert; dann öffnet der Client direkt die Akte des Titels (`open`).
+import { UI, PATHS, other, type Lang } from '../i18n';
+import { tox, charge, type Catalog, type Title, type Short } from '../catalog';
+import Socials from './Socials.astro';
+import Ident from './Ident.astro';
+
+interface Props { cat: Catalog; open?: string }
+const { cat, open } = Astro.props;
+const lang = cat.lang as Lang;
+const t = UI[lang];
+const P = PATHS[lang];
+const hl = cat.highlight;
+const srcset = (img: Record<string, string> | null) => img ? Object.entries(img).map(([w, u]) => `${u} ${w}w`).join(', ') : undefined;
+const src = (img: Record<string, string> | null, pref?: number) => {
+  if (!img) return undefined;
+  const ws = Object.keys(img).map(Number).sort((a, b) => a - b);
+  return img[String(ws.find((w) => !pref || w >= pref) ?? ws[ws.length - 1])];
+};
+const fmtDate = (iso: string) => new Date(iso).toLocaleDateString(t.dateLocale, { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'Europe/Berlin' });
+const hlVertical = !hl.loop.h;
+const switchHref = (open && cat.bySlug.get(open)?.url[other(lang)]) || PATHS[other(lang)].home;
+const kindLabel = (x: Title) => x.kind === 'serie' ? (x.vertical ? t.kind.vertical : t.kind.serie) : t.kind[x.kind];
+
+const lanes: { n: string; id: string; name: string; kind: 'h' | 'v' | 's'; items: (Title | Short)[] }[] = [
+  { n: '01', id: 'musikvideos', name: t.nav.musikvideo, kind: 'h' as const, items: cat.musicVideos },
+  { n: '02', id: 'serien', name: t.nav.serie, kind: 'v' as const, items: cat.series },
+  { n: '03', id: 'shorts', name: t.nav.short, kind: 's' as const, items: cat.shorts },
+].filter((l) => l.items.length);
+
+// Daten für den Client: alles, was Akte und Wisch-Player brauchen
+const items: Record<string, unknown> = {};
+for (const [slug, x] of cat.bySlug) items[slug] = x;
+const payload = { lang, other: other(lang), otherHome: PATHS[other(lang)].home, home: P.home, ui: t, items, shorts: cat.shorts.map((s) => s.slug), open: open ?? null };
+---
+<Ident />
+<div class="tape" aria-hidden="true"><div class="tape-run">{Array.from({ length: 14 }).map(() => <span>{t.tape}</span>)}</div></div>
+
+<header class="top">
+  <a class="top-wm" href={P.home} aria-label="HemiSlop – Startseite"><img src="/brand/wordmark.webp" alt="HemiSlop" width="480" height="171" /></a>
+  <nav class="top-nav" aria-label="Rubriken">
+    {lanes.map((l) => <a href={`${P.home}#${l.id}`}><i>{l.n}</i>{l.name}</a>)}
+    <a href={`${P.home}#akte`}><i>04</i>{t.nav.akte}</a>
+  </nav>
+  <Socials class="top-soc" />
+  <a class="top-lang" href={switchHref} hreflang={other(lang)} lang={other(lang)} data-lang-switch>{t.otherLang}</a>
+</header>
+
+<main id="main">
+  <section class={`hl ${hlVertical ? 'hl-vertical' : ''}`} data-slug={hl.slug} data-release={hl.releaseAt} aria-label={hl.title}>
+    {hlVertical && <video class="hl-bg" muted loop playsinline autoplay preload="metadata" src={hl.loop.v} poster={src(hl.thumb, 960)} aria-hidden="true"></video>}
+    <video class="hl-vid" muted loop playsinline autoplay preload="metadata" poster={src(hl.thumb, 1600)}
+      data-src-h={hl.loop.h} data-src-v={hl.loop.v} aria-hidden="true"></video>
+    <div class="hl-fx"></div>
+    <div class="hl-fade"></div>
+    <div class="hl-copy">
+      <div class="hl-kicker"><span class="dot"></span>{charge(hl.slug)} · {t.kicker} · {kindLabel(hl)}</div>
+      <h1 class="hl-title" style={`--len:${Math.max(...hl.title.split(/\s+/).map((w) => w.length))}`}>{hl.title}</h1>
+      {hl.subtitle && <p class="hl-sub">{hl.subtitle}</p>}
+      {hl.quote && <p class="hl-quote">„{hl.quote}“</p>}
+      <p class="hl-teaser">{hl.teaser}</p>
+      <div class="actions">
+        <a class="btn btn-p hl-play" href={hl.url[lang]} data-open={hl.slug} data-autoplay>{t.play} ▶</a>
+        <span class="btn btn-p hl-soon">{t.soon} · <span data-countdown={hl.releaseAt}></span></span>
+        <a class="btn btn-ghost" href={hl.url[lang]} data-open={hl.slug}>{t.more}</a>
+      </div>
+    </div>
+    <div class="stamp hl-stamp" aria-hidden="true">{t.stamp}</div>
+    <dl class="hl-specs">
+      <div><dt>{t.specs.charge}</dt><dd>{charge(hl.slug)}</dd></div>
+      <div><dt>{t.specs.filled}</dt><dd>{fmtDate(hl.releaseAt)}</dd></div>
+      <div><dt>{t.specs.tox}</dt><dd><span class="meter"><i style={`width:${tox(hl.slug)}%`}></i></span>{tox(hl.slug)} %</dd></div>
+      <div><dt>{t.specs.fingers}</dt><dd>5–7</dd></div>
+    </dl>
+  </section>
+
+  {lanes.map((l) => (
+    <section class="lane" id={l.id} aria-labelledby={`${l.id}-h`}>
+      <div class="lane-head">
+        <span class="lane-n" aria-hidden="true">{l.n}</span>
+        <h2 id={`${l.id}-h`}>{l.name}</h2>
+        <span class="lane-arrows"><button data-lane-scroll="-1" aria-label={t.prev}>←</button><button data-lane-scroll="1" aria-label={t.next}>→</button></span>
+      </div>
+      <div class="lane-track">
+        {l.items.map((x) => {
+          const isShort = x.kind === 'short';
+          const img = l.kind === 'v' ? (x as Title).poster : x.thumb;
+          return (
+            <a class={`card card-${l.kind}`} href={x.url[lang]} data-open={x.slug} data-slug={x.slug} data-release={x.releaseAt}>
+              <span class="card-img">
+                <img src={src(img, l.kind === 'h' ? 480 : 360)} srcset={srcset(img)} sizes={l.kind === 'h' ? '(max-width: 700px) 72vw, 400px' : l.kind === 'v' ? '260px' : '180px'} alt="" loading="lazy" decoding="async" />
+                <span class="card-lock">{t.locked}<br /><span data-countdown={x.releaseAt}></span></span>
+              </span>
+              <span class="card-label">
+                <b>{isShort ? (x as Short).title : x.title}</b>
+                {isShort ? <small>{(x as Short).originTitle}</small> : (
+                  <span class="card-rows">
+                    <span><i>{t.specs.charge}</i>{charge(x.slug)}</span>
+                    <span><i>{l.kind === 'v' ? t.episodes : t.specs.filled}</i>{l.kind === 'v' ? (x as Title).seasons!.reduce((a, s) => a + s.episodes.length, 0) : fmtDate(x.releaseAt)}</span>
+                    <span><i>Tox</i><span class="meter"><i style={`width:${tox(x.slug)}%`}></i></span></span>
+                  </span>
+                )}
+              </span>
+            </a>
+          );
+        })}
+      </div>
+    </section>
+  ))}
+
+  <section class="akte" id="akte" aria-labelledby="akte-h">
+    <div class="lane-head"><span class="lane-n" aria-hidden="true">04</span><h2 id="akte-h">{t.nav.akte}</h2></div>
+    <div class="akte-grid">
+      {cat.specials.map((s, i) => (
+        <a class={`akte-card akte-${s.slug}`} href={s.url[lang]} data-open={s.slug}>
+          {i === 0 && <img src="/brand/logo.webp" alt="" width="260" height="195" loading="lazy" />}
+          <b>{s.title}</b><span>{s.teaser}</span>
+          {s.slug === 'coreslopper' && <code>npm i coreslopper</code>}
+        </a>
+      ))}
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <b class="foot-big">{t.tagline}</b>
+  <div class="foot-row">
+    <Socials class="foot-soc" />
+    <span class="foot-legal">
+      <a href={P.imprint}>{t.imprint}</a> · <a href={P.privacy}>{t.privacy}</a> · <a href={PATHS[other(lang)].home} hreflang={other(lang)}>{UI[other(lang)].htmlLang.toUpperCase()}</a>
+    </span>
+  </div>
+  <p class="foot-note">{t.footerNote}</p>
+</footer>
+
+<div class="lang-hint" hidden data-lang-hint>
+  <span>{UI[other(lang)].langHint}</span>
+  <a href={PATHS[other(lang)].home} hreflang={other(lang)}>{UI[other(lang)].langHintGo} →</a>
+  <button data-lang-hint-close aria-label={t.close}>✕</button>
+</div>
+
+<script type="application/json" id="catalog" set:html={JSON.stringify(payload)} />
+<script>
+  import '../scripts/app';
+</script>

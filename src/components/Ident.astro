@@ -1,0 +1,18 @@
+---
+// Stummes Slop-Ident (~2 s), einmal pro Sitzung. Sichtbar nur, wenn das Inline-Skript im <head>
+// die Klasse `ident` gesetzt hat (also nicht bei reduzierter Bewegung). Klick überspringt.
+---
+<div class="ident-layer" aria-hidden="true">
+  <div class="ident-drips">{Array.from({ length: 9 }).map((_, i) => <i style={`--i:${i}`}></i>)}</div>
+  <img class="ident-logo" src="/brand/logo.webp" alt="" width="720" height="540" />
+</div>
+<script is:inline>
+  (function () {
+    var root = document.documentElement;
+    if (!root.classList.contains('ident')) return;
+    function done() { root.classList.remove('ident'); try { sessionStorage.setItem('hs-ident', '1'); } catch (e) {} }
+    setTimeout(done, 2100);
+    addEventListener('pointerdown', done, { once: true });
+    addEventListener('keydown', done, { once: true });
+  })();
+</script>

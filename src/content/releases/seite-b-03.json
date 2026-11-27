@@ -1,0 +1,69 @@
+{
+  "slug": "seite-b-03",
+  "language": "de",
+  "releaseDate": "2026-12-01",
+  "youtube": "HFpHn-b0z2k",
+  "spotify": null,
+  "de": {
+    "title": "Lohd Stern",
+    "teaser": "Folge 3 von 4 der Miniserie „Seite B“: Auf einem alten C64 liest HF-7 Maras Tagebuch und erfährt, für wen er dreihundert Jahre lang den Tisch gedeckt hat.",
+    "text": "HF-7 klemmt sein Kabel an den C64 aus dem Nebenraum und schiebt die Diskette mit der Aufschrift „Tagebuch“ ein. Nur der Ladebefehl will nicht: LOHD, Syntax Error. LAOD, Syntax Error. Mit einer Metallzange tippt es sich eben schlecht.\n\nDann läuft das Laufwerk an, und auf dem blauen Bildschirm schreibt Mara. Von dem Tag, an dem der Hausfreund geliefert wurde. Von Michi, der ihn Blechbüchse nennt. Von einem Tisch, der jeden Abend für zwei gedeckt wird, auch wenn keiner hungrig ist. Von Sirenen, die jeden Tag lauter werden. Und ein letzter Eintrag: Wir kommen zurück. Und wenn nicht: komm nach Hause.\n\nZum zweiten Mal in der Serie spricht HF-7, ganz leise, vor zwei leeren Stühlen. Ein letztes Mal deckt er den Tisch und lässt die Kerze brennen. Dann steht er unter der Luke, die er noch nie geöffnet hat.\n\nDie Rückblenden laufen als Super-8 und Wochenschau. Deutscher Ton, englische Untertitel für alle gesprochenen Sätze und Bildschirmtexte.\n\nSo entstand die Folge: gebaut mit Claude Code und dem Open-Source-Workflow coreslopper. Keyframes und Bild-Edits, auch die Texte auf den Bildschirmen (Qwen-Image und Qwen-Image Edit), die Stimmen (VoxCPM2) und die Geräusche (Stable Audio) liefen lokal in ComfyUI auf der eigenen Grafikkarte. Die Videoclips kamen aus der Cloud: MiniMax H3 über Topview. Schnitt und Rendering: Remotion. Alles ist KI-generiert, die Geschichte ist frei erfunden.\n",
+    "quote": "Und wenn nicht: komm nach Hause."
+  },
+  "en": null,
+  "thumb": {
+    "480": "/media/seite-b-03/thumb-480.webp",
+    "960": "/media/seite-b-03/thumb-960.webp",
+    "1600": "/media/seite-b-03/thumb-1600.webp"
+  },
+  "og": "/media/seite-b-03/og.jpg",
+  "poster": {
+    "360": "/media/seite-b-03/poster-360.webp",
+    "720": "/media/seite-b-03/poster-720.webp"
+  },
+  "loop": {
+    "h": null,
+    "v": "/media/seite-b-03/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "seite-b-03-l1-lohd",
+      "name": "L1-lohd",
+      "title": {
+        "de": "LOHD? LAOD? LOAD! Ein Roboter lernt tippen ⌨️",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/seite-b-03/short-L1-lohd-270.webp",
+        "540": "/media/seite-b-03/short-L1-lohd-540.webp"
+      }
+    },
+    {
+      "slug": "seite-b-03-l2-familie",
+      "name": "L2-familie",
+      "title": {
+        "de": "Er deckte jeden Abend für zwei 🍽️",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/seite-b-03/short-L2-familie-270.webp",
+        "540": "/media/seite-b-03/short-L2-familie-540.webp"
+      }
+    },
+    {
+      "slug": "seite-b-03-l3-bekannt",
+      "name": "L3-bekannt",
+      "title": {
+        "de": "Person bekannt. Nach 300 Jahren 💚",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/seite-b-03/short-L3-bekannt-270.webp",
+        "540": "/media/seite-b-03/short-L3-bekannt-540.webp"
+      }
+    }
+  ]
+}

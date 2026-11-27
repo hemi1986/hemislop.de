@@ -1,0 +1,69 @@
+{
+  "slug": "seite-b-02",
+  "language": "de",
+  "releaseDate": "2026-11-29",
+  "youtube": "YdnDWIaI82Q",
+  "spotify": null,
+  "de": {
+    "title": "Play",
+    "teaser": "Folge 2 von 4 der Miniserie „Seite B“: HF-7 gibt seinen eigenen Strom für einen alten Walkman, hört zum ersten Mal Musik und lässt den Tisch für zwei zum ersten Mal leer.",
+    "text": "Der Walkman, den HF-7 in Folge 1 im Staub gefunden hat, gibt keinen Mucks von sich. Die Batterien sind zu Krümeln zerfallen, und im ganzen Nebenraum gibt es keine neuen: nur einen Computer unter einer Staubhülle, eine Kiste Disketten, einen Filmprojektor und einen umgedrehten Bilderrahmen.\n\nAlso öffnet HF-7 seine eigene Brustklappe, klemmt sein Kabel an den Walkman und gibt ihm den Strom seiner Röhren. Die Röhren werden schwach, das Band leiert an, und zum ersten Mal in dreihundert Jahren hört er Musik. Er wippt auf seinen Rollen, und die Erinnerung „18:00 – Tisch decken“ wischt er einfach weg. Im Bunker bleibt der Tisch zum ersten Mal leer, an der Wand kommt kein Kreidestrich dazu.\n\nAm Morgen dreht er den Bilderrahmen um. Ein Familienfoto, und sein Scanner erkennt die beiden fast: „Person bek–“. Dann ist Seite A zu Ende, und auf dem Etikett der Kassette steht: „Seite B – für HF-7“.\n\nDie Folge kommt ganz ohne Dialog aus; englische Untertitel übersetzen alle Bildschirmtexte. Auf Seite A laufen die Instrumentals von „Keine Sorgen“ und „Nummer im Ohr“.\n\nSo entstand die Folge: gebaut mit Claude Code und dem Open-Source-Workflow coreslopper. Keyframes und Bild-Edits, auch die Texte auf HF-7s Bildschirm und das Kassettenetikett, entstanden mit Qwen-Image Edit lokal in ComfyUI auf der eigenen Grafikkarte, die Geräusche aus dem Originalton der Clips und mit Stable Audio, ebenfalls lokal. Die Videoclips samt Ton kamen aus der Cloud: MiniMax H3 und Wan 3.0 mit Start- und Endbild über Topview. Schnitt und Rendering: Remotion. Alles ist KI-generiert und frei erfunden.\n",
+    "quote": "Seite B – für HF-7"
+  },
+  "en": null,
+  "thumb": {
+    "480": "/media/seite-b-02/thumb-480.webp",
+    "960": "/media/seite-b-02/thumb-960.webp",
+    "1600": "/media/seite-b-02/thumb-1600.webp"
+  },
+  "og": "/media/seite-b-02/og.jpg",
+  "poster": {
+    "360": "/media/seite-b-02/poster-360.webp",
+    "720": "/media/seite-b-02/poster-720.webp"
+  },
+  "loop": {
+    "h": null,
+    "v": "/media/seite-b-02/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "seite-b-02-p1-energie",
+      "name": "P1-energie",
+      "title": {
+        "de": "Keine Batterien? Dann eben sein eigener Strom. 🔋 #roboter #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/seite-b-02/short-P1-energie-270.webp",
+        "540": "/media/seite-b-02/short-P1-energie-540.webp"
+      }
+    },
+    {
+      "slug": "seite-b-02-p2-musik",
+      "name": "P2-musik",
+      "title": {
+        "de": "Zum ersten Mal Musik nach 300 Jahren 🎧 #roboter #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/seite-b-02/short-P2-musik-270.webp",
+        "540": "/media/seite-b-02/short-P2-musik-540.webp"
+      }
+    },
+    {
+      "slug": "seite-b-02-p3-seiteb",
+      "name": "P3-seiteb",
+      "title": {
+        "de": "Person unbekannt. Person bek… ❓ #roboter #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/seite-b-02/short-P3-seiteb-270.webp",
+        "540": "/media/seite-b-02/short-P3-seiteb-540.webp"
+      }
+    }
+  ]
+}

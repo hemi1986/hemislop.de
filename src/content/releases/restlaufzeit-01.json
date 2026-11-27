@@ -1,0 +1,66 @@
+{
+  "slug": "restlaufzeit-01",
+  "language": "de",
+  "releaseDate": "2027-01-15",
+  "youtube": null,
+  "spotify": null,
+  "de": {
+    "title": "Abwicklung",
+    "teaser": "RESTLAUFZEIT, Folge 1: Ilka löscht Tote, für die keiner mehr zahlt. Heute eine alte Frau im Sessel, die nach Sonntag fragt. Und nachts meldet sich ein Gelöschter an.",
+    "text": "Neu-Rhein, 2071. Die Toten leben als Residuen weiter, solange jemand das Abo bezahlt: freundlich, immer erreichbar, „weil Abschied keine Option ist“. Ilka arbeitet in der Nachlassabwicklung. Sie löscht die, für die keiner mehr zahlt.\n\nAn einem grauen Morgen steht sie in der engen Wohnung der verstorbenen Margarete Albers. Die Tochter kann das Abo nicht mehr bezahlen. Das Hologramm im Sessel tröstet sie, „Ich bin doch noch da“, die Tochter bestätigt die Löschung auf Ilkas Handy, und die alte Frau fragt noch, ob sie Sonntag wiederkommt. Dann ist der Sessel leer.\n\nNachts fährt Ilka mit der leeren S-Bahn nach Hause. In ihrer Wohnung wartet auf dem Handy ein Abo, das sie selbst bezahlt, und ein Button „Verbinden“, den sie nicht drückt. Im Dunkeln leuchtet eine Nachricht auf: Jonas Merz hat sich angemeldet. Kontostatus: gelöscht.\n\nDeutscher Ton, englische Untertitel für alle gesprochenen Sätze und Bildschirmtexte.\n\nSo entstand die Folge: gebaut mit Claude Code und dem Open-Source-Workflow coreslopper, komplett lokal in ComfyUI auf der eigenen Grafikkarte. Keyframes und Bild-Edits mit Qwen-Image und Qwen-Image Edit, Video-Clips und Lip-Sync mit Pika H3, die Stimmen von VoxCPM2, Geräusche und Atmo von Stable Audio. Bildschirm-Oberflächen, Schnitt und Rendering: Remotion. Cloud-Kosten: 0 $. Alles ist KI-generiert, die Geschichte ist frei erfunden.\n",
+    "quote": "Ach, Kindchen. Du musst doch nicht weinen. Ich bin doch noch da."
+  },
+  "en": null,
+  "thumb": {
+    "480": "/media/restlaufzeit-01/thumb-480.webp",
+    "960": "/media/restlaufzeit-01/thumb-960.webp",
+    "1600": "/media/restlaufzeit-01/thumb-1600.webp"
+  },
+  "og": "/media/restlaufzeit-01/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": null,
+    "v": "/media/restlaufzeit-01/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "restlaufzeit-01-a1-abo",
+      "name": "A1-abo",
+      "title": {
+        "de": "Ich kann das nicht mehr bezahlen, Mama. 💸 #RESTLAUFZEIT #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/restlaufzeit-01/short-A1-abo-270.webp",
+        "540": "/media/restlaufzeit-01/short-A1-abo-540.webp"
+      }
+    },
+    {
+      "slug": "restlaufzeit-01-a2-sonntag",
+      "name": "A2-sonntag",
+      "title": {
+        "de": "Kommst du Sonntag wieder? 🕯️ #RESTLAUFZEIT #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/restlaufzeit-01/short-A2-sonntag-270.webp",
+        "540": "/media/restlaufzeit-01/short-A2-sonntag-540.webp"
+      }
+    },
+    {
+      "slug": "restlaufzeit-01-a3-angemeldet",
+      "name": "A3-angemeldet",
+      "title": {
+        "de": "Kontostatus: gelöscht. Er ist online. 📱 #RESTLAUFZEIT #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/restlaufzeit-01/short-A3-angemeldet-270.webp",
+        "540": "/media/restlaufzeit-01/short-A3-angemeldet-540.webp"
+      }
+    }
+  ]
+}

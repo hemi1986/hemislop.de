@@ -1,0 +1,69 @@
+{
+  "slug": "seite-b-04",
+  "language": "de",
+  "releaseDate": "2026-12-03",
+  "youtube": "JRcyOV50ZX4",
+  "spotify": null,
+  "de": {
+    "title": "Seite B",
+    "teaser": "Das Finale der Miniserie „Seite B“, Folge 4 von 4: HF-7 verlässt den Bunker, findet das Haus vom Familienfoto, hört Maras Stimme auf Seite B und teilt seine Musik mit einem verlorenen Fremden.",
+    "text": "Die Luke ist offen. HF-7 zieht sich mit seinen Schlaucharmen aus dem Schacht und rollt zum ersten Mal unter den senfgelben Himmel. Auf seinem Bildschirm: NACH HAUSE, 3,2 KM. Weit draußen auf der Ebene dreht sich ein kleiner gelber Roboter im Kreis.\n\nVom Haus der Familie steht nur noch das Gerippe. HF-7 hält das Foto davor, bis die Linien passen: ZUHAUSE. Neben der Tür hängt Maras Schal, und er staubt ihn ab, ganz vorsichtig. Dann lehnt er sich an den alten Heckflossenwagen und dreht die Kassette um. Auf Seite B: Maras Stimme.\n\nAls RX-2 aus dem Staub rattert, ein Auge zerschossen, ohne Orientierung, sagt HF-7 zum dritten und letzten Mal seinen Werbespruch. Diesmal meint er ihn so. Er setzt RX-2 seine Kopfhörer auf, und die beiden rollen in den Sonnenuntergang, während „Nur für Roboter“ beginnt. Das Musikvideo dazu ist der Epilog der Serie.\n\nDeutscher Ton, englische Untertitel für alle gesprochenen Sätze und Bildschirmtexte.\n\nSo entstand das Finale: gebaut mit Claude Code und dem Open-Source-Workflow coreslopper, und zum ersten Mal in der Serie lief fast alles lokal in ComfyUI auf der eigenen Grafikkarte. Keyframes und Bild-Edits mit Qwen-Image Edit, Video-Clips mit Ton von Pika H3, Clips ohne Ton von LTX 2.5, die Stimmen von VoxCPM2, die Geräusche aus dem Originalton der Pika-Clips und mit Stable Audio. Aus der Cloud kamen nur zehn Bild-Edits (Nano Banana 2.1 über Topview, Qwen-Image 3 Edit über Higgsfield) und zwei Clips (Topview T1). Schnitt und Rendering: Remotion. Alles ist KI-generiert, die Geschichte ist frei erfunden.\n",
+    "quote": "Wir hatten Lieder für die Nacht."
+  },
+  "en": null,
+  "thumb": {
+    "480": "/media/seite-b-04/thumb-480.webp",
+    "960": "/media/seite-b-04/thumb-960.webp",
+    "1600": "/media/seite-b-04/thumb-1600.webp"
+  },
+  "og": "/media/seite-b-04/og.jpg",
+  "poster": {
+    "360": "/media/seite-b-04/poster-360.webp",
+    "720": "/media/seite-b-04/poster-720.webp"
+  },
+  "loop": {
+    "h": null,
+    "v": "/media/seite-b-04/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "seite-b-04-s1-zuhause",
+      "name": "S1-zuhause",
+      "title": {
+        "de": "Zum ersten Mal raus aus dem Bunker. Ziel: Zuhause 🏠",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/seite-b-04/short-S1-zuhause-270.webp",
+        "540": "/media/seite-b-04/short-S1-zuhause-540.webp"
+      }
+    },
+    {
+      "slug": "seite-b-04-s2-seiteb",
+      "name": "S2-seiteb",
+      "title": {
+        "de": "Seite B: Ihre Stimme auf dem Band 📼",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/seite-b-04/short-S2-seiteb-270.webp",
+        "540": "/media/seite-b-04/short-S2-seiteb-540.webp"
+      }
+    },
+    {
+      "slug": "seite-b-04-s3-signal",
+      "name": "S3-signal",
+      "title": {
+        "de": "Immer für Sie da. Diesmal meint er es so 💚",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/seite-b-04/short-S3-signal-270.webp",
+        "540": "/media/seite-b-04/short-S3-signal-540.webp"
+      }
+    }
+  ]
+}

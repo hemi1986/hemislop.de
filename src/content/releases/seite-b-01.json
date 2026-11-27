@@ -1,0 +1,69 @@
+{
+  "slug": "seite-b-01",
+  "language": "de",
+  "releaseDate": "2026-11-27",
+  "youtube": "GChN0h_n30Y",
+  "spotify": null,
+  "de": {
+    "title": "Tag 109.573",
+    "teaser": "Folge 1 von 4 der Miniserie „Seite B“: Tag 109.573, Menschen gefunden: null, und HF-7 deckt trotzdem den Tisch für zwei. Bis ein Beben die verschlossene Tür aufspringen lässt.",
+    "text": "Dreihundert Jahre nach dem Atomkrieg wartet HF-7, ein vergessener Haushaltsroboter, allein im Schutzraum seiner Familie. Jeden Abend dasselbe: Staub wischen, den Tisch für zwei decken, den Kerzenstummel anzünden, vor der Uhr ohne Zeiger warten, abräumen, ein Kreidestrich an die Wand. Die ganze Wand ist voll davon. Der einzige Gast ist eine Ratte, und sie bekommt seinen Werbespruch, völlig ernst gemeint.\n\nDann bebt die Erde, Putz rieselt von der Decke, und die Tür zum Nebenraum, die immer verschlossen war, springt auf. HF-7 rollt ins Dunkel, und im Lichtkegel liegt etwas im Staub.\n\n**Seite B** ist eine vertikale Miniserie in vier Folgen und das Prequel zum Musikvideo „Nur für Roboter“: fast ohne Worte, erzählt mit Bildern, Geräuschen und dem grünen Röhrenbildschirm, den HF-7 statt eines Gesichts hat. Deutscher Ton, englische Untertitel.\n\nSo entstand die Folge: gebaut mit Claude Code und dem Open-Source-Workflow coreslopper. Keyframes und Bild-Edits (Qwen-Image 2.1), HF-7s Stimme (VoxCPM2) und Geräusche (Stable Audio 3 Medium) liefen lokal in ComfyUI auf der eigenen Grafikkarte. Die meisten Videoclips samt Ton kamen aus der Cloud, MiniMax H3 und Wan 3.0 über Topview, zwei Clips von LTX 2.5 lokal. Schnitt, Beben-Kamerawackeln und Rendering: Remotion. Alles ist KI-generiert und frei erfunden.\n",
+    "quote": "Der Hausfreund. Immer für Sie da."
+  },
+  "en": null,
+  "thumb": {
+    "480": "/media/seite-b-01/thumb-480.webp",
+    "960": "/media/seite-b-01/thumb-960.webp",
+    "1600": "/media/seite-b-01/thumb-1600.webp"
+  },
+  "og": "/media/seite-b-01/og.jpg",
+  "poster": {
+    "360": "/media/seite-b-01/poster-360.webp",
+    "720": "/media/seite-b-01/poster-720.webp"
+  },
+  "loop": {
+    "h": null,
+    "v": "/media/seite-b-01/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "seite-b-01-t1-tag",
+      "name": "T1-tag",
+      "title": {
+        "de": "Tag 109.573. Menschen gefunden: null. 📺 #roboter #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/seite-b-01/short-T1-tag-270.webp",
+        "540": "/media/seite-b-01/short-T1-tag-540.webp"
+      }
+    },
+    {
+      "slug": "seite-b-01-t2-hausfreund",
+      "name": "T2-hausfreund",
+      "title": {
+        "de": "Der Hausfreund. Immer für Sie da. 🐀 #roboter #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/seite-b-01/short-T2-hausfreund-270.webp",
+        "540": "/media/seite-b-01/short-T2-hausfreund-540.webp"
+      }
+    },
+    {
+      "slug": "seite-b-01-t3-tuer",
+      "name": "T3-tuer",
+      "title": {
+        "de": "Nach 300 Jahren springt die Tür auf. ❓ #roboter #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/seite-b-01/short-T3-tuer-270.webp",
+        "540": "/media/seite-b-01/short-T3-tuer-540.webp"
+      }
+    }
+  ]
+}

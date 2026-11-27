@@ -1,0 +1,48 @@
+---
+import '@fontsource/archivo-black';
+import '@fontsource/space-mono/400';
+import '@fontsource/space-mono/700';
+import '../styles/site.css';
+import { UI, LANGS, type Lang } from '../i18n';
+import { SITE } from '../site';
+
+interface Props { lang: Lang; title?: string; description?: string; og?: string | null; alternates: Record<Lang, string>; noindex?: boolean }
+const { lang, title, description, og, alternates, noindex } = Astro.props;
+const t = UI[lang];
+const fullTitle = title ? `${title} · HemiSlop` : `HemiSlop · ${t.tagline}`;
+const desc = description || t.description;
+const canonical = new URL(alternates[lang], SITE.url).href;
+const ogImage = new URL(og || '/brand/og.jpg', SITE.url).href;
+---
+<!doctype html>
+<html lang={t.htmlLang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a0b0a" />
+    <meta name="color-scheme" content="dark" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={desc} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={canonical} />
+    {LANGS.map((l) => <link rel="alternate" hreflang={l} href={new URL(alternates[l], SITE.url).href} />)}
+    <link rel="alternate" hreflang="x-default" href={new URL(alternates.de, SITE.url).href} />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="HemiSlop" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:locale" content={lang === 'de' ? 'de_DE' : 'en_GB'} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- Slop-Ident nur beim ersten Besuch pro Sitzung und ohne reduzierte Bewegung -->
+    <script is:inline>
+      try { if (!sessionStorage.getItem('hs-ident') && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('ident'); } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

@@ -1,0 +1,10 @@
+title: RESTLAUFZEIT
+vertical: true
+de:
+  teaser: 2071 leben die Toten digital weiter, solange jemand das Abo bezahlt. Ilka löscht die, für die keiner zahlt. Dann loggt sich einer der Gelöschten wieder ein.
+en:
+  teaser: In 2071 the dead live on digitally as long as someone pays the subscription. Ilka deletes the ones nobody pays for. Then one of the people she deleted logs back in.
+seasons:
+  - n: 1
+    episodes: [restlaufzeit-01, restlaufzeit-02, restlaufzeit-03, restlaufzeit-04]
+related: []
