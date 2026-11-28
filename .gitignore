@@ -8,4 +8,6 @@ dist/
 public/prototype-media/**/*.mp4
 *.mp4
 *.webm
-References/raw/
+# Arbeitsmaterial bleibt lokal
+References/
+comfyui/
