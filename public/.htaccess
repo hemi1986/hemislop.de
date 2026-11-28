@@ -1,0 +1,5 @@
+# http → https und www → ohne www (Apache bei all-inkl)
+RewriteEngine On
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://hemislop.de%{REQUEST_URI} [R=301,L]
