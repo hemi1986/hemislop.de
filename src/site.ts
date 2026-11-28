@@ -7,6 +7,7 @@ export const SITE = {
     youtube: 'https://www.youtube.com/@HemiSlop',
     instagram: 'https://www.instagram.com/hemislop',
     tiktok: 'https://www.tiktok.com/@hemislop',
+    x: 'https://x.com/hemislop',
     // Künstlerprofil-URL eintragen, sobald es das Spotify-Profil gibt. null = Icon wird nicht angezeigt.
     spotify: null as string | null,
   },
