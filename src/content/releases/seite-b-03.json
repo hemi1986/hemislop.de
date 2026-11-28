@@ -10,7 +10,12 @@
     "text": "HF-7 klemmt sein Kabel an den C64 aus dem Nebenraum und schiebt die Diskette mit der Aufschrift „Tagebuch“ ein. Nur der Ladebefehl will nicht: LOHD, Syntax Error. LAOD, Syntax Error. Mit einer Metallzange tippt es sich eben schlecht.\n\nDann läuft das Laufwerk an, und auf dem blauen Bildschirm schreibt Mara. Von dem Tag, an dem der Hausfreund geliefert wurde. Von Michi, der ihn Blechbüchse nennt. Von einem Tisch, der jeden Abend für zwei gedeckt wird, auch wenn keiner hungrig ist. Von Sirenen, die jeden Tag lauter werden. Und ein letzter Eintrag: Wir kommen zurück. Und wenn nicht: komm nach Hause.\n\nZum zweiten Mal in der Serie spricht HF-7, ganz leise, vor zwei leeren Stühlen. Ein letztes Mal deckt er den Tisch und lässt die Kerze brennen. Dann steht er unter der Luke, die er noch nie geöffnet hat.\n\nDie Rückblenden laufen als Super-8 und Wochenschau. Deutscher Ton, englische Untertitel für alle gesprochenen Sätze und Bildschirmtexte.\n\nSo entstand die Folge: gebaut mit Claude Code und dem Open-Source-Workflow coreslopper. Keyframes und Bild-Edits, auch die Texte auf den Bildschirmen (Qwen-Image und Qwen-Image Edit), die Stimmen (VoxCPM2) und die Geräusche (Stable Audio) liefen lokal in ComfyUI auf der eigenen Grafikkarte. Die Videoclips kamen aus der Cloud: MiniMax H3 über Topview. Schnitt und Rendering: Remotion. Alles ist KI-generiert, die Geschichte ist frei erfunden.\n",
     "quote": "Und wenn nicht: komm nach Hause."
   },
-  "en": null,
+  "en": {
+    "title": "Lohd Stern",
+    "teaser": "Episode 3 of 4 of the miniseries “Seite B”: on an old C64, HF-7 reads Mara's diary and learns whom he has been setting the table for these three hundred years.",
+    "text": "HF-7 clips his cable to the C64 from the side room and slides in the floppy labeled “Diary”. Only the load command won't cooperate: LOHD, syntax error. LAOD, syntax error. Typing with metal pincers is not easy.\n\nThen the drive spins up, and on the blue screen Mara writes. About the day the Hausfreund was delivered. About Michi, who calls him Tin Can. About a table set for two every evening, even when nobody is hungry. About sirens that get louder every day. And one last entry: We will come back. And if we don't: come home.\n\nFor the second time in the series, HF-7 speaks, very quietly, in front of two empty chairs. One last time he sets the table and leaves the candle burning. Then he stands beneath the hatch he has never opened.\n\nThe flashbacks play as Super 8 and newsreel. German audio, English subtitles for all spoken lines and on-screen text.\n\nHow the episode was made: built with Claude Code and the open-source workflow coreslopper. Keyframes and image edits, including the text on the screens (Qwen-Image and Qwen-Image Edit), the voices (VoxCPM2), and the sound effects (Stable Audio) ran locally in ComfyUI on his own GPU. The video clips came from the cloud: MiniMax H3 via Topview. Editing and rendering: Remotion. Everything is AI-generated; the story is entirely fictional.\n",
+    "quote": "And if we don't: come home."
+  },
   "thumb": {
     "480": "/media/seite-b-03/thumb-480.webp",
     "960": "/media/seite-b-03/thumb-960.webp",
@@ -31,7 +36,7 @@
       "name": "L1-lohd",
       "title": {
         "de": "LOHD? LAOD? LOAD! Ein Roboter lernt tippen ⌨️",
-        "en": null
+        "en": "LOHD? LAOD? LOAD! A robot learns to type ⌨️"
       },
       "youtube": null,
       "thumb": {
@@ -44,7 +49,7 @@
       "name": "L2-familie",
       "title": {
         "de": "Er deckte jeden Abend für zwei 🍽️",
-        "en": null
+        "en": "He set the table for two every evening 🍽️"
       },
       "youtube": null,
       "thumb": {
@@ -57,7 +62,7 @@
       "name": "L3-bekannt",
       "title": {
         "de": "Person bekannt. Nach 300 Jahren 💚",
-        "en": null
+        "en": "Person known. After 300 years 💚"
       },
       "youtube": null,
       "thumb": {

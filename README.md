@@ -16,7 +16,7 @@ npm run deploy   # bauen und per SFTP hochladen (Zugangsdaten: .env, Vorlage .en
 | Was | Wo |
 |---|---|
 | Neues Musikvideo / neue Folge | in coreslopper das Release-Paket erzeugen (`renders/release/microsite/<slug>.json`), dann `npm run sync` |
-| Englische Texte | in coreslopper als `<slug>.en.json` neben dem deutschen Paket. Fehlt es, zeigt `/en/` den deutschen Text |
+| Englische Texte | in coreslopper als `<slug>.en.json` neben dem deutschen Paket. `npm run i18n` zeigt, was fehlt oder veraltet ist; in Claude Code übersetzt `/translate-en` (Regeln in `.claude/skills/translate-en/SKILL.md`), danach `npm run sync`. Fehlt es, zeigt `/en/` den deutschen Text |
 | YouTube-Links (auch für Shorts) | im Release-Paket unter `links.youtube`. Shorts ohne Link erscheinen nicht auf der Seite |
 | Highlight, ausgeblendete Titel, „Gehört zusammen“, englische Unterzeilen | `src/content/overlay.yaml` |
 | Serien, Staffeln, Folgen-Reihenfolge | `src/content/series/<serie>.yaml` |

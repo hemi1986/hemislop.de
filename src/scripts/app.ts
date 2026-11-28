@@ -36,17 +36,17 @@ tick(); setInterval(tick, 30_000);
 
 // ---------- YouTube Click-to-load ----------
 const ytFrame = (id: string) => `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="YouTube"></iframe>`;
-function playerSlot(x: Item, vertical: boolean, autoplay = false) {
+function playerSlot(x: Item, vertical: boolean) {
   const img = vertical ? pick(x.poster ?? x.thumb, 720) : pick(x.thumb, 1600);
   const cls = `yt ${vertical ? 'yt-v' : ''}`;
   if (!playable(x)) {
     const msg = upcoming(x) ? `${ui.soon} · <span data-countdown="${x.releaseAt}">${countdown(x.releaseAt)}</span>` : ui.notOnYt;
     return `<div class="${cls}"><img src="${img}" alt=""><div class="yt-off">${msg}</div></div>`;
   }
-  if (autoplay) return `<div class="${cls}" data-yt="${x.youtube}">${ytFrame(x.youtube)}</div>`;
-  return `<div class="${cls}" data-yt="${x.youtube}"><img src="${img}" alt=""><button class="yt-play" aria-label="${esc(ui.play)}: ${esc(x.title)}"><span>▶</span></button><div class="yt-note">${esc(ui.ytNote)}</div></div>`;
+  return `<div class="${cls}" data-yt="${x.youtube}"><img src="${img}" alt=""><button class="yt-play" aria-label="${esc(ui.play)}: ${esc(x.title)}"><span>▶</span></button><div class="yt-note">${esc(ui.ytNote)} <a href="/datenschutz#youtube">${esc(ui.ytNoteLink)} →</a></div></div>`;
 }
 document.addEventListener('click', (e) => {
+  if ((e.target as HTMLElement).closest('a')) return; // Link zur Datenschutzerklärung lädt kein Video
   const slot = (e.target as HTMLElement).closest<HTMLElement>('[data-yt]');
   if (slot && !slot.querySelector('iframe')) slot.innerHTML = ytFrame(slot.dataset.yt!);
 });
@@ -82,7 +82,7 @@ function setLangSwitch(x: Item | null) {
   if (a) a.href = x ? x.url[D.other] : D.otherHome;
 }
 
-function openAkte(slug: string, { autoplay = false, push = true } = {}) {
+function openAkte(slug: string, { push = true } = {}) {
   const x = items[slug]; if (!x) return;
   if (x.kind === 'short' || x.kind === 'folge') return openSwipe(slug, { push });
   if (!layer()) lastFocus = document.activeElement;
@@ -90,7 +90,7 @@ function openAkte(slug: string, { autoplay = false, push = true } = {}) {
   const isSerie = x.kind === 'serie', isSpecial = x.kind === 'special';
   const shorts = (x.shorts ?? []).filter((s: Item) => s.youtube);
   const related = (x.related ?? []).map((r: string) => items[r]).filter(Boolean);
-  const hero = isSerie || isSpecial ? `<img src="${pick(x.thumb, 1600)}" alt="">` : playerSlot(x, false, autoplay && playable(x));
+  const hero = isSerie || isSpecial ? `<img src="${pick(x.thumb, 1600)}" alt="">` : playerSlot(x, false);
   const html = `
   <div class="akte-layer" data-close-backdrop>
     <article class="akte-panel" role="dialog" aria-modal="true" aria-labelledby="akte-title" data-file="${esc(x.title)}">
@@ -183,7 +183,7 @@ document.addEventListener('click', (e) => {
   if (t.closest('[data-close]') || t.matches('[data-close-backdrop]')) { closeAll(); return; }
   const sw = t.closest<HTMLElement>('[data-swipe]'); if (sw) { openSwipe(sw.dataset.swipe!, { push: !layer() }); return; }
   const op = t.closest<HTMLElement>('[data-open]');
-  if (op && items[op.dataset.open!]) { e.preventDefault(); openAkte(op.dataset.open!, { autoplay: op.hasAttribute('data-autoplay'), push: !layer() }); return; }
+  if (op && items[op.dataset.open!]) { e.preventDefault(); openAkte(op.dataset.open!, { push: !layer() }); return; }
   const lane = t.closest<HTMLElement>('[data-lane-scroll]');
   if (lane) { const row = lane.closest('.lane')!.querySelector<HTMLElement>('.lane-track')!; row.scrollBy({ left: Number(lane.dataset.laneScroll) * row.clientWidth * .85, behavior: 'smooth' }); }
 });

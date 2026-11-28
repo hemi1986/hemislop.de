@@ -1,7 +1,7 @@
 {
   "slug": "restlaufzeit-02",
   "language": "de",
-  "releaseDate": "2027-01-08",
+  "releaseDate": "2026-12-27",
   "youtube": null,
   "spotify": null,
   "de": {
@@ -10,57 +10,25 @@
     "text": "Neu-Rhein, 2071. Die Toten leben als Residuen weiter, solange jemand das Abo bezahlt: freundlich, immer erreichbar, ohne Erinnerung an schwere Tage. Ilka löscht die, für die keiner mehr zahlt.\n\nNachts, am alten beigen Röhrenmonitor, öffnet sie die Akte Jonas Merz. Status: GELÖSCHT. Darunter blinkt: AKTIV – Altstadt. Gelöscht vor elf Tagen, von ihr selbst. Sie bricht das Protokoll und öffnet die Sitzung.\n\nJonas meldet sich im Videocall, freundlich und verwirrt; er hält sie für den Support und weiß nicht, welcher Tag ist. Residuen fragen nicht, sie antworten. Dieser hier fragt. Perpetua erklärt die Sitzung für nicht autorisiert, Ilkas Finger liegt auf Enter, und sie zieht die Hand zurück. Dann sagt Jonas ihren Namen.\n\nDeutscher Ton, englische Untertitel für alle gesprochenen Sätze und Bildschirmtexte.\n\nSo entstand die Folge: gebaut mit Claude Code und dem Open-Source-Workflow coreslopper, komplett lokal in ComfyUI auf der eigenen Grafikkarte. Keyframes und Bild-Edits mit Qwen-Image und Qwen-Image Edit, Video-Clips und Lip-Sync mit Pika H3, die Stimmen von VoxCPM2, Geräusche und Atmo von Stable Audio. Bildschirm-Oberflächen, Schnitt und Rendering: Remotion. Cloud-Kosten: 0 $. Alles ist KI-generiert, die Geschichte ist frei erfunden.\n",
     "quote": "Residuen fragen nicht. Sie antworten. Das hier fragt."
   },
-  "en": null,
+  "en": {
+    "title": "Session",
+    "teaser": "RESTLAUFZEIT, episode 2: Jonas Merz is deleted and online anyway. Ilka breaks protocol, opens the session, and the dead man says her name.",
+    "text": "Neu-Rhein, 2071. The dead live on as residuals as long as someone pays the subscription: friendly, always available, with no memory of the hard days. Ilka deletes the ones nobody pays for any more.\n\nAt night, at the old beige CRT monitor, she opens the file on Jonas Merz. Status: DELETED. Below it, blinking: ACTIVE – Old Town. Deleted eleven days ago, by Ilka herself. She breaks protocol and opens the session.\n\nJonas answers the video call, friendly and confused; he takes her for support and doesn't know what day it is. Residuals don't ask, they answer. This one asks. Perpetua declares the session unauthorised, Ilka's finger rests on Enter, and she pulls her hand back. Then Jonas says her name.\n\nGerman audio, English subtitles for all spoken lines and on-screen text.\n\nThis is how the episode was made: built with Claude Code and the open-source workflow coreslopper, entirely local in ComfyUI on our own graphics card. Keyframes and image edits with Qwen-Image and Qwen-Image Edit, video clips and lip sync with Pika H3, voices by VoxCPM2, sound effects and ambience by Stable Audio. Screen interfaces, editing and rendering: Remotion. Cloud cost: $0. Everything is AI-generated; the story is entirely fictional.\n",
+    "quote": "Residuals don't ask. They answer. This one asks."
+  },
   "thumb": {
     "480": "/media/restlaufzeit-02/thumb-480.webp",
     "960": "/media/restlaufzeit-02/thumb-960.webp",
     "1600": "/media/restlaufzeit-02/thumb-1600.webp"
   },
   "og": "/media/restlaufzeit-02/og.jpg",
-  "poster": null,
+  "poster": {
+    "360": "/media/restlaufzeit-02/poster-360.webp",
+    "720": "/media/restlaufzeit-02/poster-720.webp"
+  },
   "loop": {
     "h": null,
     "v": "/media/restlaufzeit-02/loop-9x16.mp4"
   },
-  "shorts": [
-    {
-      "slug": "restlaufzeit-02-s1-akte",
-      "name": "S1-akte",
-      "title": {
-        "de": "Gelöscht vor elf Tagen. Von mir. 🗂️ #RESTLAUFZEIT #shorts",
-        "en": null
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/restlaufzeit-02/short-S1-akte-270.webp",
-        "540": "/media/restlaufzeit-02/short-S1-akte-540.webp"
-      }
-    },
-    {
-      "slug": "restlaufzeit-02-s2-support",
-      "name": "S2-support",
-      "title": {
-        "de": "Bist du vom Support? 📞 #RESTLAUFZEIT #shorts",
-        "en": null
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/restlaufzeit-02/short-S2-support-270.webp",
-        "540": "/media/restlaufzeit-02/short-S2-support-540.webp"
-      }
-    },
-    {
-      "slug": "restlaufzeit-02-s3-name",
-      "name": "S3-name",
-      "title": {
-        "de": "Verbindung beenden? [ENTER] 🌧️ #RESTLAUFZEIT #shorts",
-        "en": null
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/restlaufzeit-02/short-S3-name-270.webp",
-        "540": "/media/restlaufzeit-02/short-S3-name-540.webp"
-      }
-    }
-  ]
+  "shorts": []
 }

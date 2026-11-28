@@ -1,0 +1,71 @@
+{
+  "slug": "zukunft-auf-kredit",
+  "language": "de",
+  "releaseDate": "2026-11-13",
+  "youtube": "8ADT1VZbY2Q",
+  "spotify": null,
+  "de": {
+    "title": "Zukunft auf Kredit",
+    "teaser": "Herzlich willkommen zum Panel: Digitale Souveränität, gehostet in Virginia. Punk-Satire über eine Zukunft auf Kredit, bis an einem Montag früh kein Login mehr geht.",
+    "text": "Herzlich willkommen zum Panel. Digitale Souveränität.\n\n**Zukunft auf Kredit** ist geschriener, stakkatohafter Punk mit elektronischem Druck, eine Satire auf das Panel-Theater um digitale Souveränität. Ein schmieriger Minister eröffnet die Konferenz, Hostessen marschieren mit Buzzword-Schildern ein, auf Folie zwei steht groß „SOUVERÄN“, gehostet in Virginia. Manager feiern sich, zeigen Daumen hoch und in die Kamera. Ein Papier, zweihundert Seiten schwer. Applaus, Buffet, der Saal wird leer. Wer baut die Server? Keiner fragt.\n\nIn der Bridge zeigt das Video die wenigen, die da draußen wirklich noch schrauben: eigne Racks, eigne Cloud, Nächte, Arbeit, Schweiß. Dann der Montag früh: kein Login geht, die Lizenz ist von drüben abgedreht, Krankenhaus, die Bahn, das Amt, alles hängt an fremder Hand. HemiSlop selbst spielt den IT-Admin, der immer wütender auf „Login“ klickt, bis alles aus ist. Der Minister schließt ganz ruhig: Vielen Dank. Das nächste Panel beginnt nach der Kaffeepause.\n\nRegie, Storyboard und Ablauf übernahm Claude Code mit coreslopper, einem Open-Source-Workflow für Musikvideos. So viel wie möglich lief lokal in ComfyUI auf einer RTX 5070 Ti mit 16 GB: Keyframes und Bild-Edits mit Qwen-Image, fast alle Clips und die Lip-Syncs mit LTX 2.5. Nur ein paar Gruppen- und Tanz-Shots, bei denen das lokale Modell bei Gesichtern, Händen oder Gruppen zu stark gedriftet ist, entstanden in der Cloud mit Seedance und Kling über Higgsfield, für etwa 5,74 $ insgesamt. Motion Graphics, Schnitt und Rendering sind Remotion.\n\nSong: HemiSlop, erstellt mit Suno. Satire: Alle Personen im Video außer dem Cameo des Künstlers sind KI-generiert und frei erfunden.\n",
+    "quote": "Viel geredet – nichts gebaut, Zukunft auf Kredit"
+  },
+  "en": {
+    "title": "Zukunft auf Kredit",
+    "teaser": "Welcome to the panel: Digital Sovereignty, hosted in Virginia. Punk satire about a future bought on credit, until one Monday morning nobody can log in.",
+    "text": "Welcome to the panel. Digital sovereignty.\n\n**Zukunft auf Kredit** is shouted, staccato punk with electronic pressure, a satire on the panel theatre around digital sovereignty. A slimy minister opens the conference, hostesses march in with buzzword signs, and slide two says “SOVEREIGN” in big letters, hosted in Virginia. Managers celebrate themselves and flash thumbs-up at the camera. A paper, two hundred pages thick. Applause, buffet, the hall empties. Who builds the servers? Nobody asks.\n\nIn the bridge, the video shows the few out there who still actually build things: their own racks, their own cloud, nights, work, sweat. Then Monday morning: no login works, the licence has been switched off from across the pond, hospital, railway, public office, everything hangs on someone else's hand. HemiSlop himself plays the IT admin who clicks “Login” more and more furiously until everything goes dark. The minister closes, perfectly calm: Thank you very much. The next panel begins after the coffee break.\n\nClaude Code handled direction, storyboard, and workflow with coreslopper, an open-source workflow for music videos. As much as possible ran locally in ComfyUI on an RTX 5070 Ti with 16 GB: keyframes and image edits with Qwen-Image, almost all clips and the lip-syncs with LTX 2.5. Only a few group and dance shots, where the local model drifted too far on faces, hands, or groups, were made in the cloud with Seedance and Kling via Higgsfield, for about $5.74 in total. Motion graphics, editing, and rendering are Remotion.\n\nSong: HemiSlop, made with Suno. Satire: all people in the video except the artist's cameo are AI-generated and entirely fictional.\n",
+    "quote": "All talk – nothing built, a future on credit"
+  },
+  "thumb": {
+    "480": "/media/zukunft-auf-kredit/thumb-480.webp",
+    "960": "/media/zukunft-auf-kredit/thumb-960.webp",
+    "1600": "/media/zukunft-auf-kredit/thumb-1600.webp"
+  },
+  "og": "/media/zukunft-auf-kredit/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": "/media/zukunft-auf-kredit/loop-16x9.mp4",
+    "v": "/media/zukunft-auf-kredit/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "zukunft-auf-kredit-z1-intro",
+      "name": "Z1-intro",
+      "title": {
+        "de": "Herzlich willkommen zum Panel. 🎤 #digitalesouveränität #shorts",
+        "en": "Welcome to the panel. 🎤 #digitalesouveränität #shorts"
+      },
+      "youtube": "QpIzex0zO_Y",
+      "thumb": {
+        "270": "/media/zukunft-auf-kredit/short-Z1-intro-270.webp",
+        "540": "/media/zukunft-auf-kredit/short-Z1-intro-540.webp"
+      }
+    },
+    {
+      "slug": "zukunft-auf-kredit-z2-chorus",
+      "name": "Z2-chorus",
+      "title": {
+        "de": "Souverän! (Auf Papier!) 📄 #satire #shorts",
+        "en": "Sovereign! (On paper!) 📄 #satire #shorts"
+      },
+      "youtube": "Org5e_l1Ti4",
+      "thumb": {
+        "270": "/media/zukunft-auf-kredit/short-Z2-chorus-270.webp",
+        "540": "/media/zukunft-auf-kredit/short-Z2-chorus-540.webp"
+      }
+    },
+    {
+      "slug": "zukunft-auf-kredit-z3-klick",
+      "name": "Z3-klick",
+      "title": {
+        "de": "Montag früh. Kein Login geht. 🔴 #digitalesouveränität #shorts",
+        "en": "Monday morning. Nobody can log in. 🔴 #digitalesouveränität #shorts"
+      },
+      "youtube": "-B6cjkRhAJ8",
+      "thumb": {
+        "270": "/media/zukunft-auf-kredit/short-Z3-klick-270.webp",
+        "540": "/media/zukunft-auf-kredit/short-Z3-klick-540.webp"
+      }
+    }
+  ]
+}

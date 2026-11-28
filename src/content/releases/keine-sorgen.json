@@ -1,0 +1,71 @@
+{
+  "slug": "keine-sorgen",
+  "language": "de",
+  "releaseDate": "2026-11-09",
+  "youtube": "MECrgrO3NxA",
+  "spotify": null,
+  "de": {
+    "title": "Keine Sorgen",
+    "teaser": "Eine junge Goth-Frau wird von allen bemitleidet, obwohl ihr Schwarz Freude ist und keine Trauer. Ein Song über den besorgten Blick, der in Wahrheit ein Spiegel ist.",
+    "text": "Sonntag, Friedhof, Nebel.\n\n**Keine Sorgen** handelt von einer jungen Goth-Frau, die von allen bemitleidet wird. Sie geht durchs Tor, setzt sich still zu fremden Namen, und alle schauen: die Gärtnerin, der Mann mit Hund, später die Mutter auf der Einkaufsstraße und die Tante beim Kaffee, die fragt, ob sie nicht mal was Helles tragen will. „Armes Kind.“ Sie meinen's nett. Sie meinen sich. Denn wer sie bemitleidet, schaut in Wahrheit in einen Spiegel und sieht sich plötzlich selbst ganz in Schwarz.\n\nDann wird die Welt warm: goldener Nebel, Samt und Rost und Pflaumenblau. Ihr Schwarz hat hundert Töne, die Wehmut ist kein Käfig, sondern ein Haus mit offener Tür. Im geflüsterten Breakdown bleiben nur Bass und Stimme, im letzten Refrain lacht sie sich frei, und am Ende wischt das Video durch ihr glückliches Goth-Leben. Schaut ruhig mal hinein.\n\nDas Video hat Claude Code mit coreslopper gebaut, einem Open-Source-Workflow für Musikvideos. Die meisten Video-Clips liefen lokal mit LTX 2.5 in ComfyUI auf der eigenen Grafikkarte. Keyframes, Bild-Edits und Charakterblätter (FLUX.2 Pro, Qwen-Image 3 Edit, Nano Banana 2.1), der Lip-Sync mit OmniHuman 1.5 und einige Clips mit Kling 3.0 kamen aus der Cloud über fal.ai und Higgsfield, für 14,61 $ insgesamt. Schnitt und Rendering liefen mit Remotion.\n\nSong: HemiSlop, erstellt mit Suno. Alle Bilder, Figuren und Clips sind KI-generiert; die Figuren sind frei erfunden.\n",
+    "quote": "Ihr sorgt euch nicht um mich, ihr sorgt euch um den Schein"
+  },
+  "en": {
+    "title": "Keine Sorgen",
+    "teaser": "A young goth woman is pitied by everyone, even though her black is joy, not grief. A song about the worried look that is really a mirror.",
+    "text": "Sunday, cemetery, fog.\n\n**Keine Sorgen** is about a young goth woman whom everyone pities. She walks through the gate, sits quietly with strangers' names, and everyone stares: the gardener, the man with the dog, later the mother on the shopping street and the aunt over coffee who asks whether she might wear something bright for once. \"Poor child.\" They mean well. They mean themselves. Because whoever pities her is really looking into a mirror and suddenly sees themselves dressed all in black.\n\nThen the world turns warm: golden fog, velvet and rust and plum blue. Her black has a hundred shades, and melancholy isn't a cage but a house with an open door. In the whispered breakdown only bass and voice remain, in the last chorus she laughs herself free, and at the end the video swipes through her happy goth life. Go ahead, take a look.\n\nClaude Code built the video with coreslopper, an open-source workflow for music videos. Most of the video clips ran locally with LTX 2.5 in ComfyUI on a home graphics card. Keyframes, image edits and character sheets (FLUX.2 Pro, Qwen-Image 3 Edit, Nano Banana 2.1), the lip sync with OmniHuman 1.5 and a few clips with Kling 3.0 came from the cloud via fal.ai and Higgsfield, for $14.61 in total. Editing and rendering ran with Remotion.\n\nSong: HemiSlop, made with Suno. All images, characters and clips are AI-generated; the characters are fictional.\n",
+    "quote": "You're not worried about me, you're worried how it looks"
+  },
+  "thumb": {
+    "480": "/media/keine-sorgen/thumb-480.webp",
+    "960": "/media/keine-sorgen/thumb-960.webp",
+    "1600": "/media/keine-sorgen/thumb-1600.webp"
+  },
+  "og": "/media/keine-sorgen/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": "/media/keine-sorgen/loop-16x9.mp4",
+    "v": "/media/keine-sorgen/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "keine-sorgen-a-hook",
+      "name": "A-hook",
+      "title": {
+        "de": "Ihr sorgt euch nicht um mich, ihr sorgt euch um den Schein. 🖤 #goth #shorts",
+        "en": "You're not worried about me, you're worried how it looks. 🖤 #goth #shorts"
+      },
+      "youtube": "-2FKoqA4j7s",
+      "thumb": {
+        "270": "/media/keine-sorgen/short-A-hook-270.webp",
+        "540": "/media/keine-sorgen/short-A-hook-540.webp"
+      }
+    },
+    {
+      "slug": "keine-sorgen-b-color",
+      "name": "B-color",
+      "title": {
+        "de": "Mein Schwarz hat hundert Töne. Ihr nennt es Traurigkeit. 🍂 #goth #shorts",
+        "en": "My black has a hundred shades. You call it sadness. 🍂 #goth #shorts"
+      },
+      "youtube": "P0DiU4d4t_Q",
+      "thumb": {
+        "270": "/media/keine-sorgen/short-B-color-270.webp",
+        "540": "/media/keine-sorgen/short-B-color-540.webp"
+      }
+    },
+    {
+      "slug": "keine-sorgen-c-resolution",
+      "name": "C-resolution",
+      "title": {
+        "de": "Ihr nennt es Traurigkeit, und ich lach mich frei. ✨ #goth #shorts",
+        "en": "You call it sadness, and I laugh myself free. ✨ #goth #shorts"
+      },
+      "youtube": "8-GOmOnZ1FI",
+      "thumb": {
+        "270": "/media/keine-sorgen/short-C-resolution-270.webp",
+        "540": "/media/keine-sorgen/short-C-resolution-540.webp"
+      }
+    }
+  ]
+}

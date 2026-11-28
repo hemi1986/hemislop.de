@@ -1,0 +1,71 @@
+{
+  "slug": "works-on-my-machine",
+  "language": "en",
+  "releaseDate": "2026-11-15",
+  "youtube": "8ADT1VZbY2Q",
+  "spotify": null,
+  "de": {
+    "title": "Works on My Machine",
+    "teaser": "The tower of modern software as a music video: a founder on top, hundreds of worker bots below, and one tiny block that everything rests on. Then a red bird flies in.",
+    "text": "It works on my machine.\n\n**Works on My Machine** is a pop and electronic satire about the wobbling tower of modern software. Up on the top, in a turtleneck, the founder waves a giant check, shows the slides, and the investors clap and pour the wine. But look a little down: ten frameworks deep, the JavaScript is half asleep, an AI crank goes round and round at a very pricey sound, two cloud kings rent the middle floor, and below them folks who code for free are still fixing bugs at half past three. Under that, the DNS is holding on, more or less.\n\nThen out of the blue, a big red bird flies in. The tower sneezes, the demo stalls, and a blue screen glows on the walls. The bass drops, and hundreds of worker bots turn the crash into a rave. The founder packs his laptop and launches a new startup the next day, and the bots start stacking again.\n\nThe video rebuilds the \"all modern digital infrastructure\" meme as a world of worker bots, as a homage: the tower is drawn from scratch, in a flat, not-too-dark dark mode with terminal green and lavender. Claude Code directed it with coreslopper, an open-source workflow for music videos, and wrote all the motion code. Every frame is built with Remotion and Three.js and rendered on one machine; the cameo of HemiSlop as the lone maintainer at 3:30 a.m. was stylized locally in ComfyUI. Cloud spend: $0.\n\nSong: HemiSlop, made with Suno. Satire: the founder is a robot, not a real person and not a caricature of any real CEO; product and company names appear only as text, and no logos are shown.\n",
+    "quote": "Prettiest tower you have ever seen, don't ask what's in between"
+  },
+  "en": {
+    "title": "Works on My Machine",
+    "teaser": "The tower of modern software as a music video: a founder on top, hundreds of worker bots below, and one tiny block that everything rests on. Then a red bird flies in.",
+    "text": "It works on my machine.\n\n**Works on My Machine** is a pop and electronic satire about the wobbling tower of modern software. Up on the top, in a turtleneck, the founder waves a giant check, shows the slides, and the investors clap and pour the wine. But look a little down: ten frameworks deep, the JavaScript is half asleep, an AI crank goes round and round at a very pricey sound, two cloud kings rent the middle floor, and below them folks who code for free are still fixing bugs at half past three. Under that, the DNS is holding on, more or less.\n\nThen out of the blue, a big red bird flies in. The tower sneezes, the demo stalls, and a blue screen glows on the walls. The bass drops, and hundreds of worker bots turn the crash into a rave. The founder packs his laptop and launches a new startup the next day, and the bots start stacking again.\n\nThe video rebuilds the \"all modern digital infrastructure\" meme as a world of worker bots, as a homage: the tower is drawn from scratch, in a flat, not-too-dark dark mode with terminal green and lavender. Claude Code directed it with coreslopper, an open-source workflow for music videos, and wrote all the motion code. Every frame is built with Remotion and Three.js and rendered on one machine; the cameo of HemiSlop as the lone maintainer at 3:30 a.m. was stylized locally in ComfyUI. Cloud spend: $0.\n\nSong: HemiSlop, made with Suno. Satire: the founder is a robot, not a real person and not a caricature of any real CEO; product and company names appear only as text, and no logos are shown.\n",
+    "quote": "Prettiest tower you have ever seen, don't ask what's in between"
+  },
+  "thumb": {
+    "480": "/media/works-on-my-machine/thumb-480.webp",
+    "960": "/media/works-on-my-machine/thumb-960.webp",
+    "1600": "/media/works-on-my-machine/thumb-1600.webp"
+  },
+  "og": "/media/works-on-my-machine/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": "/media/works-on-my-machine/loop-16x9.mp4",
+    "v": "/media/works-on-my-machine/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "works-on-my-machine-w1-hook",
+      "name": "W1-hook",
+      "title": {
+        "de": "It works on my machine. 🖥️ #programmerhumor #shorts",
+        "en": "It works on my machine. 🖥️ #programmerhumor #shorts"
+      },
+      "youtube": "vP90FWvxWm8",
+      "thumb": {
+        "270": "/media/works-on-my-machine/short-W1-hook-270.webp",
+        "540": "/media/works-on-my-machine/short-W1-hook-540.webp"
+      }
+    },
+    {
+      "slug": "works-on-my-machine-w2-sneeze",
+      "name": "W2-sneeze",
+      "title": {
+        "de": "The tower sneezes. 🐦 #devhumor #shorts",
+        "en": "The tower sneezes. 🐦 #devhumor #shorts"
+      },
+      "youtube": "DgZe4zGrbVM",
+      "thumb": {
+        "270": "/media/works-on-my-machine/short-W2-sneeze-270.webp",
+        "540": "/media/works-on-my-machine/short-W2-sneeze-540.webp"
+      }
+    },
+    {
+      "slug": "works-on-my-machine-w3-drop",
+      "name": "W3-drop",
+      "title": {
+        "de": "Prod is down. So we rave. 🪩 #programmerhumor #shorts",
+        "en": "Prod is down. So we rave. 🪩 #programmerhumor #shorts"
+      },
+      "youtube": "ZQsfC90ecxA",
+      "thumb": {
+        "270": "/media/works-on-my-machine/short-W3-drop-270.webp",
+        "540": "/media/works-on-my-machine/short-W3-drop-540.webp"
+      }
+    }
+  ]
+}

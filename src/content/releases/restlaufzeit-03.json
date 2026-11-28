@@ -1,7 +1,7 @@
 {
   "slug": "restlaufzeit-03",
   "language": "de",
-  "releaseDate": "2027-01-22",
+  "releaseDate": "2026-12-29",
   "youtube": null,
   "spotify": null,
   "de": {
@@ -10,57 +10,25 @@
     "text": "Neu-Rhein, 2071. Drei Nächte, ein alter beiger Röhrenmonitor, ein Chatfenster wie aus 2009. Ilka liest im Forenarchiv, was Jonas Merz damals über seinen kaputten Router geschrieben hat, bis zu dem Satz „hab irgendwie den faden verloren ^^“. Dann ploppt ein Fenster auf: jonas_m ist online. Und er schreibt genau diesen Satz.\n\nIn der zweiten Nacht fragt er, was die Rheinzone ist. Ilka tippt eine lange Antwort, löscht sie und schickt drei Wörter: „Da, wo ich wohne.“ Er findet, das klingt wie ein Freizeitpark, und sie lächelt fast.\n\nIn der dritten Nacht weiß er noch, wie müde sie beim letzten Mal aussah. Ein Standard-Residuum behält null Byte von jedem Gespräch; sein Gedächtnis wächst. Dann hat er eine Akte gefunden, mit ihrem Namen darunter. „jonas_m schreibt…“ kommt, geht und kommt wieder, bis die Frage da steht: Warum hast du mich gelöscht?\n\nDeutscher Ton, englische Untertitel für alle gesprochenen Sätze und Bildschirmtexte.\n\nSo entstand die Folge: gebaut mit Claude Code und dem Open-Source-Workflow coreslopper, komplett lokal in ComfyUI auf der eigenen Grafikkarte. Keyframes und Bild-Edits mit Qwen-Image und Qwen-Image Edit, Video-Clips mit Pika H3, die Stimmen von VoxCPM2, Geräusche und Atmo von Stable Audio. Chatfenster, Forum, Speicheranzeige, Schnitt und Rendering: Remotion. Cloud-Kosten: 0 $. Alles ist KI-generiert, die Geschichte ist frei erfunden.\n",
     "quote": "Residuen vergessen jedes Gespräch. Er weiß noch, wie müde ich aussah."
   },
-  "en": null,
+  "en": {
+    "title": "Typing…",
+    "teaser": "RESTLAUFZEIT, episode 3: Three nights of chatting with Jonas, who is deleted and remembers anyway. Then he finds a file with Ilka's name on it.",
+    "text": "Neu-Rhein, 2071. Three nights, an old beige CRT monitor, a chat window straight out of 2009. In the forum archive, Ilka reads what Jonas Merz once wrote about his broken router, right up to the line “kinda lost the thread ^^”. Then a window pops up: jonas_m is online. And he types exactly that line.\n\nOn the second night he asks what the Rhine Zone is. Ilka types a long answer, deletes it and sends three words: “Where I live.” He thinks it sounds like a theme park, and she almost smiles.\n\nOn the third night he still remembers how tired she looked last time. A standard residual keeps zero bytes of any conversation; his memory is growing. Then he has found a file, with her name at the bottom. “jonas_m is typing…” comes, goes and comes back, until the question is there: Why did you delete me?\n\nGerman audio, English subtitles for all spoken lines and on-screen text.\n\nThis is how the episode was made: built with Claude Code and the open-source workflow coreslopper, entirely local in ComfyUI on our own graphics card. Keyframes and image edits with Qwen-Image and Qwen-Image Edit, video clips with Pika H3, voices by VoxCPM2, sound effects and ambience by Stable Audio. Chat window, forum, memory gauge, editing and rendering: Remotion. Cloud cost: $0. Everything is AI-generated; the story is entirely fictional.\n",
+    "quote": "Residuals forget every conversation. He remembers how tired I looked."
+  },
   "thumb": {
     "480": "/media/restlaufzeit-03/thumb-480.webp",
     "960": "/media/restlaufzeit-03/thumb-960.webp",
     "1600": "/media/restlaufzeit-03/thumb-1600.webp"
   },
   "og": "/media/restlaufzeit-03/og.jpg",
-  "poster": null,
+  "poster": {
+    "360": "/media/restlaufzeit-03/poster-360.webp",
+    "720": "/media/restlaufzeit-03/poster-720.webp"
+  },
   "loop": {
     "h": null,
     "v": "/media/restlaufzeit-03/loop-9x16.mp4"
   },
-  "shorts": [
-    {
-      "slug": "restlaufzeit-03-s1-online",
-      "name": "S1-online",
-      "title": {
-        "de": "jonas_m ist online. Er ist gelöscht. 💬 #RESTLAUFZEIT #shorts",
-        "en": null
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/restlaufzeit-03/short-S1-online-270.webp",
-        "540": "/media/restlaufzeit-03/short-S1-online-540.webp"
-      }
-    },
-    {
-      "slug": "restlaufzeit-03-s2-rheinzone",
-      "name": "S2-rheinzone",
-      "title": {
-        "de": "Klingt wie ein Freizeitpark ^^ 🌧️ #RESTLAUFZEIT #shorts",
-        "en": null
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/restlaufzeit-03/short-S2-rheinzone-270.webp",
-        "540": "/media/restlaufzeit-03/short-S2-rheinzone-540.webp"
-      }
-    },
-    {
-      "slug": "restlaufzeit-03-s3-geloescht",
-      "name": "S3-geloescht",
-      "title": {
-        "de": "Warum hast du mich gelöscht? 💬 #RESTLAUFZEIT #shorts",
-        "en": null
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/restlaufzeit-03/short-S3-geloescht-270.webp",
-        "540": "/media/restlaufzeit-03/short-S3-geloescht-540.webp"
-      }
-    }
-  ]
+  "shorts": []
 }

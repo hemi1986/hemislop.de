@@ -10,7 +10,12 @@
     "text": "Der Walkman, den HF-7 in Folge 1 im Staub gefunden hat, gibt keinen Mucks von sich. Die Batterien sind zu Krümeln zerfallen, und im ganzen Nebenraum gibt es keine neuen: nur einen Computer unter einer Staubhülle, eine Kiste Disketten, einen Filmprojektor und einen umgedrehten Bilderrahmen.\n\nAlso öffnet HF-7 seine eigene Brustklappe, klemmt sein Kabel an den Walkman und gibt ihm den Strom seiner Röhren. Die Röhren werden schwach, das Band leiert an, und zum ersten Mal in dreihundert Jahren hört er Musik. Er wippt auf seinen Rollen, und die Erinnerung „18:00 – Tisch decken“ wischt er einfach weg. Im Bunker bleibt der Tisch zum ersten Mal leer, an der Wand kommt kein Kreidestrich dazu.\n\nAm Morgen dreht er den Bilderrahmen um. Ein Familienfoto, und sein Scanner erkennt die beiden fast: „Person bek–“. Dann ist Seite A zu Ende, und auf dem Etikett der Kassette steht: „Seite B – für HF-7“.\n\nDie Folge kommt ganz ohne Dialog aus; englische Untertitel übersetzen alle Bildschirmtexte. Auf Seite A laufen die Instrumentals von „Keine Sorgen“ und „Nummer im Ohr“.\n\nSo entstand die Folge: gebaut mit Claude Code und dem Open-Source-Workflow coreslopper. Keyframes und Bild-Edits, auch die Texte auf HF-7s Bildschirm und das Kassettenetikett, entstanden mit Qwen-Image Edit lokal in ComfyUI auf der eigenen Grafikkarte, die Geräusche aus dem Originalton der Clips und mit Stable Audio, ebenfalls lokal. Die Videoclips samt Ton kamen aus der Cloud: MiniMax H3 und Wan 3.0 mit Start- und Endbild über Topview. Schnitt und Rendering: Remotion. Alles ist KI-generiert und frei erfunden.\n",
     "quote": "Seite B – für HF-7"
   },
-  "en": null,
+  "en": {
+    "title": "Play",
+    "teaser": "Episode 2 of 4 of the miniseries “Seite B”: HF-7 gives his own power to an old Walkman, hears music for the first time, and for the first time leaves the table for two empty.",
+    "text": "The Walkman HF-7 found in the dust in episode 1 doesn't make a peep. The batteries have crumbled to bits, and there are no new ones anywhere in the side room: just a computer under a dust cover, a box of floppy disks, a film projector, and a picture frame turned face down.\n\nSo HF-7 opens his own chest hatch, clips his cable to the Walkman, and gives it the power of his tubes. The tubes grow weak, the tape warbles into life, and for the first time in three hundred years he hears music. He bobs on his wheels and simply swipes away the reminder “6 PM – SET THE TABLE”. For the first time, the table in the bunker stays empty, and no new chalk mark goes on the wall.\n\nIn the morning he turns the picture frame over. A family photo, and his scanner almost recognizes the two of them: “PERSON KNO–”. Then side A ends, and the cassette label reads: “Side B – for HF-7”.\n\nThe episode has no dialogue at all; English subtitles translate all on-screen text. Side A plays the instrumentals of “Keine Sorgen” and “Nummer im Ohr”.\n\nHow the episode was made: built with Claude Code and the open-source workflow coreslopper. Keyframes and image edits, including the text on HF-7's screen and the cassette label, were made with Qwen-Image Edit locally in ComfyUI on his own GPU, the sound effects from the clips' original audio and with Stable Audio, also locally. The video clips, sound included, came from the cloud: MiniMax H3 and Wan 3.0 with start and end frames via Topview. Editing and rendering: Remotion. Everything is AI-generated and entirely fictional.\n",
+    "quote": "Side B – for HF-7"
+  },
   "thumb": {
     "480": "/media/seite-b-02/thumb-480.webp",
     "960": "/media/seite-b-02/thumb-960.webp",
@@ -31,7 +36,7 @@
       "name": "P1-energie",
       "title": {
         "de": "Keine Batterien? Dann eben sein eigener Strom. 🔋 #roboter #shorts",
-        "en": null
+        "en": "No batteries? Then he'll use his own power. 🔋 #roboter #shorts"
       },
       "youtube": null,
       "thumb": {
@@ -44,7 +49,7 @@
       "name": "P2-musik",
       "title": {
         "de": "Zum ersten Mal Musik nach 300 Jahren 🎧 #roboter #shorts",
-        "en": null
+        "en": "Music for the first time in 300 years 🎧 #roboter #shorts"
       },
       "youtube": null,
       "thumb": {
@@ -57,7 +62,7 @@
       "name": "P3-seiteb",
       "title": {
         "de": "Person unbekannt. Person bek… ❓ #roboter #shorts",
-        "en": null
+        "en": "Person unknown. Person kno… ❓ #roboter #shorts"
       },
       "youtube": null,
       "thumb": {

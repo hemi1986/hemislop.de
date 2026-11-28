@@ -1,0 +1,71 @@
+{
+  "slug": "nummer-im-ohr",
+  "language": "de",
+  "releaseDate": "2026-11-09",
+  "youtube": "5mB1GuyuE90",
+  "spotify": null,
+  "de": {
+    "title": "Nummer Im Ohr",
+    "teaser": "Ein Kalb, im Stroh geboren, nach ein paar Stunden allein, mit einem gelben Schild im Ohr. Eine dunkle Electro-Ballade über die Milch im Kühlregal und die Mutter dahinter.",
+    "text": "Im Stroh geboren, nass und blind.\n\n**Nummer Im Ohr** ist eine dunkle Electro-Ballade zwischen Darkwave und Industrial, gesungen aus der Sicht eines Kalbs. Nach ein paar Stunden ist die Mutter weg: ein weißes Haus aus Plastik, ein Eimer statt der warmen Haut, ein Stich ins Ohr und ein gelbes Schild mit zehn Ziffern. Kein Name, nur Zahl. Hinterm Zaun steht die Mutter, das Euter schwer, der Blick leer, bis eines Morgens ein Wagen am Tor wartet. Sie dreht den Kopf, sie sucht nach ihr. Die Klappe zu, dann Dieselrauch.\n\nIn der Bridge springt das Bild in ein helles Kühlregal: ein Liter, weiß und kalt, mit einem Bild von grünem Gras. Und keiner fragt, wer sie war. Am Ende ist das Kalb erwachsen, trägt dieselbe Art Schild, und seine Nummer ist die nächste nach der der Mutter. Der Wagen kennt den Weg.\n\nDas Video sieht aus wie heimlich nachts gefilmt: Leuchtstoffröhren, Nebel, Gitter, Zäune, Körnung. Die einzige kräftige Farbe ist das gelbe Ohrmarkenschild. Was geschieht, wird nur angedeutet, nie gezeigt. Regie, Storyboard und Ablauf übernahm Claude Code mit coreslopper, einem Open-Source-Workflow für Musikvideos. Keyframes und Bild-Edits entstanden mit FLUX.2 und FLUX.2 Pro, die Charakterblätter von Kalb und Mutter mit Nano Banana, die Clips mit Kling, alles in der Cloud über fal.ai, für 13,71 $ insgesamt. Ohrmarken-Nummer, Typografie, Körnung, Flackern und Schnitt sind mit Remotion gebaut und lokal gerendert.\n\nSong: HemiSlop, erstellt mit Suno. Alle Bilder sind KI-generiert: kein echter Hof, keine echten Tiere, keine echte Marke.\n",
+    "quote": "Nummer im Ohr, kein Name, nur Zahl"
+  },
+  "en": {
+    "title": "Nummer Im Ohr",
+    "teaser": "A calf, born in the straw, alone after a few hours, with a yellow tag in its ear. A dark electro ballad about the milk in the dairy aisle and the mother behind it.",
+    "text": "Born in the straw, wet and blind.\n\n**Nummer Im Ohr** is a dark electro ballad somewhere between darkwave and industrial, sung from the point of view of a calf. After a few hours the mother is gone: a white house made of plastic, a bucket instead of warm skin, a stab in the ear and a yellow tag with ten digits. No name, just a number. Behind the fence stands the mother, udder heavy, eyes empty, until one morning a truck is waiting at the gate. She turns her head, she looks for her calf. The tailgate shuts, then diesel smoke.\n\nIn the bridge the picture cuts to a bright dairy aisle: one liter, white and cold, with a picture of green grass. And no one asks who she was. In the end the calf is grown, wears the same kind of tag, and its number is the one after its mother's. The truck knows the way.\n\nThe video looks like it was filmed secretly at night: fluorescent tubes, fog, bars, fences, grain. The only strong color is the yellow ear tag. What happens is only hinted at, never shown. Direction, storyboard and workflow were handled by Claude Code with coreslopper, an open-source workflow for music videos. Keyframes and image edits were made with FLUX.2 and FLUX.2 Pro, the character sheets of calf and mother with Nano Banana, the clips with Kling, all in the cloud via fal.ai, for $13.71 in total. Ear tag number, typography, grain, flicker and editing are built with Remotion and rendered locally.\n\nSong: HemiSlop, made with Suno. All images are AI-generated: no real farm, no real animals, no real brand.\n",
+    "quote": "A number in my ear, no name, just a tag"
+  },
+  "thumb": {
+    "480": "/media/nummer-im-ohr/thumb-480.webp",
+    "960": "/media/nummer-im-ohr/thumb-960.webp",
+    "1600": "/media/nummer-im-ohr/thumb-1600.webp"
+  },
+  "og": "/media/nummer-im-ohr/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": "/media/nummer-im-ohr/loop-16x9.mp4",
+    "v": null
+  },
+  "shorts": [
+    {
+      "slug": "nummer-im-ohr-n1-tag",
+      "name": "N1-tag",
+      "title": {
+        "de": "Zehn Ziffern, kein Gesicht 🏷️ #NummerImOhr #shorts",
+        "en": "Ten digits, no face 🏷️ #NummerImOhr #shorts"
+      },
+      "youtube": "VSq06mHmfOk",
+      "thumb": {
+        "270": "/media/nummer-im-ohr/short-N1-tag-270.webp",
+        "540": "/media/nummer-im-ohr/short-N1-tag-540.webp"
+      }
+    },
+    {
+      "slug": "nummer-im-ohr-n2-supermarket",
+      "name": "N2-supermarket",
+      "title": {
+        "de": "Und keiner fragt, wer sie war 🥛 #NummerImOhr #shorts",
+        "en": "And no one asks who she was 🥛 #NummerImOhr #shorts"
+      },
+      "youtube": "mFyXFmilrjM",
+      "thumb": {
+        "270": "/media/nummer-im-ohr/short-N2-supermarket-270.webp",
+        "540": "/media/nummer-im-ohr/short-N2-supermarket-540.webp"
+      }
+    },
+    {
+      "slug": "nummer-im-ohr-n3-gate",
+      "name": "N3-gate",
+      "title": {
+        "de": "Sie rufen meine Nummer 🚛 #NummerImOhr #shorts",
+        "en": "They're calling my number 🚛 #NummerImOhr #shorts"
+      },
+      "youtube": "YpLLkf9LvY8",
+      "thumb": {
+        "270": "/media/nummer-im-ohr/short-N3-gate-270.webp",
+        "540": "/media/nummer-im-ohr/short-N3-gate-540.webp"
+      }
+    }
+  ]
+}

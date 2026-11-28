@@ -1,0 +1,71 @@
+{
+  "slug": "kriegsrendite",
+  "language": "de",
+  "releaseDate": "2026-11-09",
+  "youtube": "NKr0QtWzh4c",
+  "spotify": null,
+  "de": {
+    "title": "Kriegsrendite",
+    "teaser": "Ein Soldat ohne Gesicht wird angeworben, verheizt und als Posten gebucht. Industrial-Punk-Satire auf das Geschäft mit dem Krieg, im Look alter Propagandaplakate.",
+    "text": "Drohnen über Feldern, Ticker an der Wand.\n\n**Kriegsrendite** ist ein Industrial-Punk-Song über das Geschäft mit dem Krieg: Jede Bombe ein Gewinn, jeder Krater Bauland, Blut steigt im Kurs. Das Video ist ein Propagandaplakat, das nicht aufhört zu drucken. Ein Soldat ohne Gesicht, Stahlhelm und Gasmaske, wird vom Plakat angeworben, an die Front geschickt, unter einem Grab mit Firmenlogo beerdigt und als Posten ins Hauptbuch eingetragen. Wer fällt, wird gebucht. Wer lebt, zahlt ab.\n\nDie Maschine wiederholt sich, lauter und kaputter mit jeder Runde: Kaufen, kaufen, kaufen. Rendite, Rendite, Blut. Im Breakdown steht nur ein kalter Satz: Frieden ist schlecht fürs Geschäft. Am Ende ist der Soldat weg, der Stempel sitzt, und über das leere Papier läuft nur noch der Ticker.\n\nDer Look kommt von den Plakaten zwischen 1910 und 1945: konstruktivistische Diagonalen, Halbton, Papierkorn, verrutschte rote und schwarze Druckplatten. Regie, Storyboard und Ablauf übernahm Claude Code mit coreslopper, einem Open-Source-Workflow für Musikvideos. Keyframes und Bild-Edits entstanden mit FLUX.2 Pro, das Charakterblatt des Soldaten mit Nano Banana, die Clips mit Kling, alles in der Cloud über fal.ai, für 6,25 $ insgesamt. Typografie, Ticker, Druck-Effekte und Schnitt sind mit Remotion gebaut und lokal gerendert.\n\nSong: HemiSlop, erstellt mit Suno. Satire: Der Soldat, die Manager und die „Kriegsrendite AG“ sind KI-generiert und frei erfunden, keine echten Firmen, Logos, Flaggen oder Armeen.\n",
+    "quote": "Jede Bombe ein Gewinn, jeder Krater Bauland"
+  },
+  "en": {
+    "title": "Kriegsrendite",
+    "teaser": "A faceless soldier is recruited, used up and booked as a line item. Industrial punk satire on the business of war, in the look of old propaganda posters.",
+    "text": "Drones over fields, a ticker on the wall.\n\n**Kriegsrendite** is an industrial punk song about the business of war: every bomb a profit, every crater a building plot, blood is trading up. The video is a propaganda poster that never stops printing. A faceless soldier in steel helmet and gas mask is recruited by the poster, sent to the front, buried under a grave with a company logo and entered into the ledger as a line item. Whoever falls gets booked. Whoever lives pays it off.\n\nThe machine repeats itself, louder and more broken with every round: Buy, buy, buy. Returns, returns, blood. In the breakdown there is just one cold sentence: Peace is bad for business. In the end the soldier is gone, the stamp is set, and only the ticker keeps running across the empty paper.\n\nThe look comes from posters made between 1910 and 1945: constructivist diagonals, halftone, paper grain, misregistered red and black printing plates. Direction, storyboard and workflow were handled by Claude Code with coreslopper, an open-source workflow for music videos. Keyframes and image edits were made with FLUX.2 Pro, the soldier's character sheet with Nano Banana, the clips with Kling, all in the cloud via fal.ai, for $6.25 in total. Typography, ticker, print effects and editing are built with Remotion and rendered locally.\n\nSong: HemiSlop, made with Suno. Satire: the soldier, the managers and \"Kriegsrendite AG\" are AI-generated and fictional; no real companies, logos, flags or armies.\n",
+    "quote": "Every bomb a profit, every crater building land"
+  },
+  "thumb": {
+    "480": "/media/kriegsrendite/thumb-480.webp",
+    "960": "/media/kriegsrendite/thumb-960.webp",
+    "1600": "/media/kriegsrendite/thumb-1600.webp"
+  },
+  "og": "/media/kriegsrendite/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": "/media/kriegsrendite/loop-16x9.mp4",
+    "v": null
+  },
+  "shorts": [
+    {
+      "slug": "kriegsrendite-k1-message",
+      "name": "K1-message",
+      "title": {
+        "de": "Jede Bombe ein Gewinn, jeder Krater Bauland. 💣 #satire #shorts",
+        "en": "Every bomb a profit, every crater building land. 💣 #satire #shorts"
+      },
+      "youtube": "x8VETIE_qeE",
+      "thumb": {
+        "270": "/media/kriegsrendite/short-K1-message-270.webp",
+        "540": "/media/kriegsrendite/short-K1-message-540.webp"
+      }
+    },
+    {
+      "slug": "kriegsrendite-k2-drop",
+      "name": "K2-drop",
+      "title": {
+        "de": "Rendite, Rendite, Rendite, Blut. 📈 #kriegsrendite #shorts",
+        "en": "Returns, returns, returns, blood. 📈 #kriegsrendite #shorts"
+      },
+      "youtube": "GChN0h_n30Y",
+      "thumb": {
+        "270": "/media/kriegsrendite/short-K2-drop-270.webp",
+        "540": "/media/kriegsrendite/short-K2-drop-540.webp"
+      }
+    },
+    {
+      "slug": "kriegsrendite-k3-ending",
+      "name": "K3-ending",
+      "title": {
+        "de": "Kurs steigt im Blut. Fürs Geschäft. 🩸 #satire #shorts",
+        "en": "Blood is up, the price is right. For business. 🩸 #satire #shorts"
+      },
+      "youtube": "rnZ0GRfD_5Y",
+      "thumb": {
+        "270": "/media/kriegsrendite/short-K3-ending-270.webp",
+        "540": "/media/kriegsrendite/short-K3-ending-540.webp"
+      }
+    }
+  ]
+}

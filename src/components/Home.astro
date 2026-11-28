@@ -35,7 +35,7 @@ for (const [slug, x] of cat.bySlug) items[slug] = x;
 const payload = { lang, other: other(lang), otherHome: PATHS[other(lang)].home, home: P.home, ui: t, items, shorts: cat.shorts.map((s) => s.slug), open: open ?? null };
 ---
 <Ident />
-<div class="tape" aria-hidden="true"><div class="tape-run">{Array.from({ length: 14 }).map(() => <span>{t.tape}</span>)}</div></div>
+<div class="tape" aria-hidden="true"><div class="tape-run">{[...t.tape, ...t.tape].map((x) => <span>⚠ {x}</span>)}</div></div>
 
 <header class="top">
   <a class="top-wm" href={P.home} aria-label="HemiSlop – Startseite"><img src="/brand/wordmark.webp" alt="HemiSlop" width="480" height="171" /></a>
@@ -61,7 +61,7 @@ const payload = { lang, other: other(lang), otherHome: PATHS[other(lang)].home, 
       {hl.quote && <p class="hl-quote">„{hl.quote}“</p>}
       <p class="hl-teaser">{hl.teaser}</p>
       <div class="actions">
-        <a class="btn btn-p hl-play" href={hl.url[lang]} data-open={hl.slug} data-autoplay>{t.play} ▶</a>
+        <a class="btn btn-p hl-play" href={hl.url[lang]} data-open={hl.slug}>{t.play} ▶</a>
         <span class="btn btn-p hl-soon">{t.soon} · <span data-countdown={hl.releaseAt}></span></span>
         <a class="btn btn-ghost" href={hl.url[lang]} data-open={hl.slug}>{t.more}</a>
       </div>

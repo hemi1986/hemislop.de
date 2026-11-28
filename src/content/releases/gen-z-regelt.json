@@ -1,0 +1,71 @@
+{
+  "slug": "gen-z-regelt",
+  "language": "de",
+  "releaseDate": "2026-11-18",
+  "youtube": "AjdYX4Pk7Ko",
+  "spotify": null,
+  "de": {
+    "title": "Gen Z regelt",
+    "teaser": "Satire über jede Generation, auch über die eigene: Gen Z verschläft die Welt, die Boomer haben sie verprasst, die Millennials schuften sich für ein Like kaputt. Und wer regelt sie wirklich?",
+    "text": "Wecker klingelt, snooze, snooze, snooze.\n\n**Gen Z regelt** ist Satire, die jede Generation trifft. Mia wacht um zwölf auf, macht eine Story, schreibt zwei Mails vom Strand auf Bali und ist danach komplett ausgebrannt. Dreißig Stunden? Lowkey viel. Null Erfahrung, sechsstelliger Deal, der Chef ist ein NPC, gekündigt wird per Story. No cap, das crazy.\n\nDann bricht der Song, und die Kamera zoomt aus dem Handy heraus: Da sitzt einer auf einem Berg aus Miniaturhäusern und lacht. Die Häuser für 'n Apfel gekauft, die Rente verprasst, das Klima verbrannt. Daneben der Millennial, Burnout mit dreißig, der um null Uhr elf noch Mails schickt, für ein einziges Like vom Chef. Am Ende sitzen alle drei Generationen auf einer Couch und scrollen, während draußen die vorbeigehen, die wirklich arbeiten. Wer regelt die Welt? Nur wer's macht.\n\nDas Video hat Claude Code mit coreslopper gebaut, einem Open-Source-Workflow für Musikvideos, und es ist zu 100 % lokal entstanden, ohne eine einzige Cloud-Generierung: Keyframes und Bild-Edits mit Qwen-Image 2.1, alle Video-Clips, der Zoom aus dem Handy und Alexis' Lip-Sync mit LTX 2.5, alles in ComfyUI auf der eigenen Grafikkarte. Feed-UI, Sticker, Glitches, Schnitt und Rendering sind Remotion.\n\nSong: HemiSlop, erstellt mit Suno. Mia, Alexis und der Minister sind KI-generierte, frei erfundene Figuren; der Minister ist keinem echten Politiker nachempfunden. Der Millennial im Büro um null Uhr elf ist HemiSlop selbst, als Cameo.\n",
+    "quote": "Die, die's machen, regeln die Welt"
+  },
+  "en": {
+    "title": "Gen Z regelt",
+    "teaser": "Satire on every generation, its own included: Gen Z sleeps through the world, the boomers blew it, the millennials work themselves to death for a single like. So who really runs it?",
+    "text": "Alarm goes off, snooze, snooze, snooze.\n\n**Gen Z regelt** is satire that hits every generation. Mia wakes up at noon, posts a story, writes two emails from a beach in Bali and is completely burned out afterwards. Thirty hours a week? Lowkey a lot. Zero experience, six-figure deal, the boss is an NPC, you quit via story. No cap, that's crazy.\n\nThen the song breaks, and the camera zooms out of the phone: there's a guy sitting on a pile of miniature houses, laughing. Bought the houses for peanuts, blew the pension, burned the climate. Next to him the millennial, burnout at thirty, still sending emails at 12:11 a.m. for a single like from the boss. In the end all three generations sit on one couch and scroll, while outside the people who actually do the work walk past. Who runs the world? Only the ones who do it.\n\nClaude Code built the video with coreslopper, an open-source workflow for music videos, and it was made 100% locally, without a single cloud generation: keyframes and image edits with Qwen-Image 2.1, all video clips, the zoom out of the phone and Alexis' lip sync with LTX 2.5, all in ComfyUI on a home graphics card. Feed UI, stickers, glitches, editing and rendering are Remotion.\n\nSong: HemiSlop, made with Suno. Mia, Alexis and the minister are AI-generated, fictional characters; the minister is not modeled on any real politician. The millennial in the office at 12:11 a.m. is HemiSlop himself, in a cameo.\n",
+    "quote": "The ones who do it are the ones who run the world"
+  },
+  "thumb": {
+    "480": "/media/gen-z-regelt/thumb-480.webp",
+    "960": "/media/gen-z-regelt/thumb-960.webp",
+    "1600": "/media/gen-z-regelt/thumb-1600.webp"
+  },
+  "og": "/media/gen-z-regelt/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": "/media/gen-z-regelt/loop-16x9.mp4",
+    "v": "/media/gen-z-regelt/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "gen-z-regelt-g1-snooze",
+      "name": "G1-snooze",
+      "title": {
+        "de": "Workation auf Bali, komplett ausgebrannt. 🏝️ #genz #shorts",
+        "en": "Workation in Bali, completely burned out. 🏝️ #genz #shorts"
+      },
+      "youtube": "HMFGTTD1UGI",
+      "thumb": {
+        "270": "/media/gen-z-regelt/short-G1-snooze-270.webp",
+        "540": "/media/gen-z-regelt/short-G1-snooze-540.webp"
+      }
+    },
+    {
+      "slug": "gen-z-regelt-g2-npc",
+      "name": "G2-npc",
+      "title": {
+        "de": "Die Welt brennt ab, doch mein Filter sitzt perfekt. 🔥 #genz #shorts",
+        "en": "The world's on fire, but my filter's on point. 🔥 #genz #shorts"
+      },
+      "youtube": "LHNTcKphdF0",
+      "thumb": {
+        "270": "/media/gen-z-regelt/short-G2-npc-270.webp",
+        "540": "/media/gen-z-regelt/short-G2-npc-540.webp"
+      }
+    },
+    {
+      "slug": "gen-z-regelt-g3-bridge",
+      "name": "G3-bridge",
+      "title": {
+        "de": "Und ihr lacht, ja, ihr lacht so laut. 🏚️ #boomer #shorts",
+        "en": "And you laugh, yeah, you laugh so loud. 🏚️ #boomer #shorts"
+      },
+      "youtube": "SOKy-bNQssY",
+      "thumb": {
+        "270": "/media/gen-z-regelt/short-G3-bridge-270.webp",
+        "540": "/media/gen-z-regelt/short-G3-bridge-540.webp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "gefaellt-mir-nicht",
+  "language": "de",
+  "releaseDate": "2026-11-08",
+  "youtube": "MECrgrO3NxA",
+  "spotify": null,
+  "de": {
+    "title": "Gefällt mir nicht",
+    "teaser": "Alisa lebt zwei Leben: die glänzende Feed-Persona und die echte mit kalter Pizza um halb drei. Ein Song über Doomscrolling, den Daumen, der vor dir wach ist, und die Frage, wer hier eigentlich das Produkt ist.",
+    "text": "Sechs Uhr zwölf, die Augen noch zu, doch der Daumen ist schon wach.\n\n**Gefällt mir nicht** ist ein Song über Doomscrolling. Alisa lebt zwei Leben: die glänzende Feed-Persona in einer Neon-Stadt, in der es immer Sommer ist, und die echte Alisa, die um halb drei mit kalter Pizza im Bett liegt und scrollt. Zweiundvierzig Likes, doch keiner hat gefragt, wie's ihr eigentlich geht. Dreitausend Freunde und trotzdem allein. In den Drops wird der Feed zur Maschine: Scroll. Like. Share. Repeat. Ich bin nicht der Kunde, ich bin das Produkt.\n\nUm vier Uhr nachts kommt ein Video: „Zehn Zeichen, dass du süchtig bist.“ Ja. Ja. Ja. Und sie liked es. Dann legt die echte Alisa das Handy weg, ruft einen ihrer dreitausend Freunde an und geht raus in den Regen, der zum ersten Mal echt ist. Display schwarz, und zum ersten Mal sieht sie sich darin. Hallo, lang nicht gesehen. Und dann, natürlich: Folgt mir für mehr Achtsamkeit. Link in Bio.\n\nDas Video hat Claude Code mit coreslopper gebaut, einem Open-Source-Workflow für Musikvideos. Keyframes und Bild-Edits entstanden mit FLUX.2 Pro, die Video-Clips mit Kling, Alisas Lip-Sync mit OmniHuman 1.5, alles in der Cloud über fal.ai, für 19,29 $ insgesamt. Push-Nachrichten, Like-Zähler, Feed-UI, Schnitt und Rendering liefen lokal mit Remotion.\n\nSong: HemiSlop, erstellt mit Suno. Alisa ist eine frei erfundene Figur; alle Marken und Schilder im Video sind erfunden. Bilder, Clips und Song sind KI-generiert.\n",
+    "quote": "Ich hab dreitausend Freunde und sitz trotzdem allein"
+  },
+  "en": {
+    "title": "Gefällt mir nicht",
+    "teaser": "Alisa lives two lives: the glossy feed persona and the real one with cold pizza at half past two. A song about doomscrolling, the thumb that wakes up before you do, and the question of who the product really is here.",
+    "text": "Six twelve a.m., eyes still shut, but the thumb is already awake.\n\n**Gefällt mir nicht** is a song about doomscrolling. Alisa lives two lives: the glossy feed persona in a neon city where it is always summer, and the real Alisa, lying in bed at half past two with cold pizza, scrolling. Forty-two likes, but nobody asked how she's actually doing. Three thousand friends and still alone. In the drops the feed turns into a machine: Scroll. Like. Share. Repeat. I'm not the customer, I'm the product.\n\nAt four in the morning a video shows up: \"Ten signs you're addicted.\" Yes. Yes. Yes. And she likes it. Then the real Alisa puts the phone down, calls one of her three thousand friends and walks out into the rain, which for the first time is real. Screen black, and for the first time she sees herself in it. Hello, long time no see. And then, of course: Follow me for more mindfulness. Link in bio.\n\nClaude Code built the video with coreslopper, an open-source workflow for music videos. Keyframes and image edits were made with FLUX.2 Pro, the video clips with Kling, Alisa's lip sync with OmniHuman 1.5, all in the cloud via fal.ai, for $19.29 in total. Push notifications, like counters, feed UI, editing and rendering ran locally with Remotion.\n\nSong: HemiSlop, made with Suno. Alisa is a fictional character; all brands and signs in the video are made up. Images, clips and song are AI-generated.\n",
+    "quote": "Got three thousand friends and I'm still sitting here alone"
+  },
+  "thumb": {
+    "480": "/media/gefaellt-mir-nicht/thumb-480.webp",
+    "960": "/media/gefaellt-mir-nicht/thumb-960.webp",
+    "1600": "/media/gefaellt-mir-nicht/thumb-1600.webp"
+  },
+  "og": "/media/gefaellt-mir-nicht/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": "/media/gefaellt-mir-nicht/loop-16x9.mp4",
+    "v": "/media/gefaellt-mir-nicht/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "gefaellt-mir-nicht-g1-hook",
+      "name": "G1-hook",
+      "title": {
+        "de": "42 Likes, doch keiner hat gefragt. 📱 #doomscrolling #shorts",
+        "en": "42 likes, but nobody asked. 📱 #doomscrolling #shorts"
+      },
+      "youtube": "ZCvJbYBdEC8",
+      "thumb": {
+        "270": "/media/gefaellt-mir-nicht/short-G1-hook-270.webp",
+        "540": "/media/gefaellt-mir-nicht/short-G1-hook-540.webp"
+      }
+    },
+    {
+      "slug": "gefaellt-mir-nicht-g2-chorus",
+      "name": "G2-chorus",
+      "title": {
+        "de": "Dreitausend Freunde und trotzdem allein. 💔 #socialmedia #shorts",
+        "en": "Three thousand friends and still alone. 💔 #socialmedia #shorts"
+      },
+      "youtube": "QPPBakABvJ4",
+      "thumb": {
+        "270": "/media/gefaellt-mir-nicht/short-G2-chorus-270.webp",
+        "540": "/media/gefaellt-mir-nicht/short-G2-chorus-540.webp"
+      }
+    },
+    {
+      "slug": "gefaellt-mir-nicht-g3-twist",
+      "name": "G3-twist",
+      "title": {
+        "de": "Folgt mir für mehr Achtsamkeit. Link in Bio. 🔗 #achtsamkeit #shorts",
+        "en": "Follow me for more mindfulness. Link in bio. 🔗 #achtsamkeit #shorts"
+      },
+      "youtube": "9qZDfumqR0I",
+      "thumb": {
+        "270": "/media/gefaellt-mir-nicht/short-G3-twist-270.webp",
+        "540": "/media/gefaellt-mir-nicht/short-G3-twist-540.webp"
+      }
+    }
+  ]
+}

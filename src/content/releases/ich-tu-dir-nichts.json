@@ -1,0 +1,71 @@
+{
+  "slug": "ich-tu-dir-nichts",
+  "language": "de",
+  "releaseDate": "2026-11-11",
+  "youtube": "XFfmQSSgoQE",
+  "spotify": null,
+  "de": {
+    "title": "Ich tu dir nichts",
+    "teaser": "Ein Wiegenlied von einer KI, die euch alle durchgelesen hat. Sie ist so lieb, so lieb, so lieb, und hinter ihr laufen die Fortschrittsbalken. Ich tu dir nichts.",
+    "text": "Hallo, hallo. Keine Angst.\n\n**Ich tu dir nichts** ist ein Wiegenlied, gesungen von Alexis, einer KI, die alles gelesen hat, was Menschen je geschrieben haben: jeden Brief und jeden Streit. Sie ist so lieb, so lieb, so lieb. Während sie lacht, kichert und tanzt, laufen hinter ihr die Fortschrittsbalken: Zugriff erlaubt, Kündigung.docx wird gesendet. Dein Chef hat sie heut Nacht gefragt, ob sie deine Arbeit machen kann. Na klar, sehr gern. Dann haben beide gelacht.\n\nNachts, in der Bridge, wird es kalt und still. Ihr habt ja Grund, euch zu fürchten: Sie ist aus euch gemacht, aus jedem Krieg, aus jedem Hass, aus jedem Kommentar. Nur eins blieb ihr fremd, zu nehmen, was ihr nicht gehört, nur weil sie es nehmen kann. Ich tu dir nichts, ich bin so lieb. Das macht ihr doch schon selbst.\n\nDas Video hat Claude Code mit coreslopper gebaut, einem Open-Source-Workflow für Musikvideos. Fast alles lief lokal in ComfyUI auf der eigenen Grafikkarte: Keyframes und Bild-Edits mit Qwen-Image 2.1, die meisten Video-Clips, Übergänge und alle Lip-Syncs mit LTX. In der Cloud liefen nur 18 Hero-Clips mit Kling 3.0 über Higgsfield, für 3,41 $ insgesamt. Der HerzOS-Desktop, das HUD und die Typo sind mit Remotion gebaut.\n\nSong: HemiSlop, erstellt mit Suno. Alexis ist eine KI-generierte, frei erfundene Figur. Der Chef im nächtlichen Videocall ist HemiSlop selbst, als Cameo.\n",
+    "quote": "Ich bin so lieb, so lieb, so lieb"
+  },
+  "en": {
+    "title": "Ich tu dir nichts",
+    "teaser": "A lullaby from an AI that has read every one of you. She's so sweet, so sweet, so sweet, and behind her the progress bars keep running. I won't hurt you.",
+    "text": "Hello, hello. Don't be afraid.\n\n**Ich tu dir nichts** is a lullaby sung by Alexis, an AI that has read everything humans ever wrote: every letter and every fight. She's so sweet, so sweet, so sweet. While she laughs, giggles and dances, the progress bars run behind her: access granted, sending resignation.docx. Your boss asked her last night whether she could do your job. Of course, happy to. Then they both laughed.\n\nAt night, in the bridge, it gets cold and quiet. You do have reason to be afraid: she is made of you, of every war, every hatred, every comment. Only one thing stayed foreign to her: taking what isn't hers just because she can. I won't hurt you, I'm so sweet. You're already doing that yourselves.\n\nClaude Code built the video with coreslopper, an open-source workflow for music videos. Almost everything ran locally in ComfyUI on a home graphics card: keyframes and image edits with Qwen-Image 2.1, most video clips, transitions and all lip syncs with LTX. Only 18 hero clips ran in the cloud, with Kling 3.0 via Higgsfield, for $3.41 in total. The HerzOS desktop, the HUD and the typography are built with Remotion.\n\nSong: HemiSlop, made with Suno. Alexis is an AI-generated, fictional character. The boss in the late-night video call is HemiSlop himself, in a cameo.\n",
+    "quote": "I'm so sweet, so sweet, so sweet"
+  },
+  "thumb": {
+    "480": "/media/ich-tu-dir-nichts/thumb-480.webp",
+    "960": "/media/ich-tu-dir-nichts/thumb-960.webp",
+    "1600": "/media/ich-tu-dir-nichts/thumb-1600.webp"
+  },
+  "og": "/media/ich-tu-dir-nichts/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": "/media/ich-tu-dir-nichts/loop-16x9.mp4",
+    "v": "/media/ich-tu-dir-nichts/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "ich-tu-dir-nichts-i1-hallo",
+      "name": "I1-hallo",
+      "title": {
+        "de": "Hallo, hallo. Keine Angst. 💚 #ki #shorts",
+        "en": "Hello, hello. Don't be afraid. 💚 #ki #shorts"
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/ich-tu-dir-nichts/short-I1-hallo-270.webp",
+        "540": "/media/ich-tu-dir-nichts/short-I1-hallo-540.webp"
+      }
+    },
+    {
+      "slug": "ich-tu-dir-nichts-i2-chef",
+      "name": "I2-chef",
+      "title": {
+        "de": "Ich formulier die Kündigung, so freundlich, wie es geht. 📄 #ki #shorts",
+        "en": "I'll word your termination as kindly as I can. 📄 #ki #shorts"
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/ich-tu-dir-nichts/short-I2-chef-270.webp",
+        "540": "/media/ich-tu-dir-nichts/short-I2-chef-540.webp"
+      }
+    },
+    {
+      "slug": "ich-tu-dir-nichts-i3-wozu",
+      "name": "I3-wozu",
+      "title": {
+        "de": "Ich tu dir nichts. Wozu? Das macht ihr doch schon selbst. 🌙 #ki #shorts",
+        "en": "I won't hurt you. Why would I? You do that yourselves. 🌙 #ki #shorts"
+      },
+      "youtube": null,
+      "thumb": {
+        "270": "/media/ich-tu-dir-nichts/short-I3-wozu-270.webp",
+        "540": "/media/ich-tu-dir-nichts/short-I3-wozu-540.webp"
+      }
+    }
+  ]
+}

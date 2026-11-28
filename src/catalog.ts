@@ -53,7 +53,7 @@ export async function getCatalog(lang: Lang) {
     const at = releaseAt(r.releaseDate);
     return {
       kind, slug: r.slug, title: t.title,
-      subtitle: lang === 'en' && !r.en ? ov.subtitleEn[r.slug] ?? null : null,
+      subtitle: lang === 'en' ? ov.subtitleEn[r.slug] ?? null : null,
       teaser: t.teaser, text: t.text, quote: t.quote,
       germanOnly: lang === 'en' && !r.en && r.language === 'de',
       songLanguage: r.language,
@@ -89,12 +89,12 @@ export async function getCatalog(lang: Lang) {
     } satisfies Title;
   }).filter((s) => s.seasons!.length);
 
-  // Sortierung: Demnächst vorne (nächstes Release zuerst), danach Neuestes zuerst.
+  // Sortierung: Veröffentlichtes zuerst (Neuestes vorne), Unveröffentlichtes ans Ende (nächstes Release zuerst).
   const now = Date.now();
   const sort = <T extends { releaseAt: string }>(xs: T[]) => {
     const up = xs.filter((x) => Date.parse(x.releaseAt) > now).sort((a, b) => a.releaseAt.localeCompare(b.releaseAt));
     const out = xs.filter((x) => Date.parse(x.releaseAt) <= now).sort((a, b) => b.releaseAt.localeCompare(a.releaseAt));
-    return [...up, ...out];
+    return [...out, ...up];
   };
 
   const allShorts = [...musicVideos, ...series].flatMap((t) => t.shorts);

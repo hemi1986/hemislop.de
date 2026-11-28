@@ -19,7 +19,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; text-transform: uppe
 
 /* ---------- Warnband & Header ---------- */
 .tape { overflow: hidden; white-space: nowrap; background: repeating-linear-gradient(-45deg, var(--tox) 0 18px, #000 18px 36px); padding: 5px 0; }
-.tape-run { display: inline-block; animation: tape 40s linear infinite; }
+.tape-run { display: inline-block; animation: tape 90s linear infinite; }
 .tape span { display: inline-block; background: #000; color: var(--tox); font-size: 11px; font-weight: 700; padding: 2px 8px; margin-right: 40px; text-transform: uppercase; }
 @keyframes tape { to { transform: translateX(-50%); } }
 .top { display: flex; align-items: center; gap: 24px; padding: 14px var(--pad); }
@@ -136,6 +136,8 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; text-transform: uppe
 .yt-play span { width: 76px; height: 76px; display: grid; place-items: center; background: var(--tox); color: #000; font-size: 28px; transition: transform .2s; }
 .yt-play:hover span { transform: scale(1.08); }
 .yt-note, .yt-off { position: absolute; left: 0; right: 0; bottom: 0; padding: 8px 12px; font-size: 11px; background: linear-gradient(transparent, rgba(0,0,0,.85)); }
+.yt-note { z-index: 1; font-size: 12px; line-height: 1.4; padding-top: 28px; pointer-events: none; }
+.yt-note a { pointer-events: auto; color: var(--tox); white-space: nowrap; }
 .yt-off { font-size: 14px; padding: 16px; color: var(--tox); font-weight: 700; }
 
 /* ---------- Akte (Detail-Modal) ---------- */

@@ -10,7 +10,12 @@
     "text": "Die Luke ist offen. HF-7 zieht sich mit seinen Schlaucharmen aus dem Schacht und rollt zum ersten Mal unter den senfgelben Himmel. Auf seinem Bildschirm: NACH HAUSE, 3,2 KM. Weit draußen auf der Ebene dreht sich ein kleiner gelber Roboter im Kreis.\n\nVom Haus der Familie steht nur noch das Gerippe. HF-7 hält das Foto davor, bis die Linien passen: ZUHAUSE. Neben der Tür hängt Maras Schal, und er staubt ihn ab, ganz vorsichtig. Dann lehnt er sich an den alten Heckflossenwagen und dreht die Kassette um. Auf Seite B: Maras Stimme.\n\nAls RX-2 aus dem Staub rattert, ein Auge zerschossen, ohne Orientierung, sagt HF-7 zum dritten und letzten Mal seinen Werbespruch. Diesmal meint er ihn so. Er setzt RX-2 seine Kopfhörer auf, und die beiden rollen in den Sonnenuntergang, während „Nur für Roboter“ beginnt. Das Musikvideo dazu ist der Epilog der Serie.\n\nDeutscher Ton, englische Untertitel für alle gesprochenen Sätze und Bildschirmtexte.\n\nSo entstand das Finale: gebaut mit Claude Code und dem Open-Source-Workflow coreslopper, und zum ersten Mal in der Serie lief fast alles lokal in ComfyUI auf der eigenen Grafikkarte. Keyframes und Bild-Edits mit Qwen-Image Edit, Video-Clips mit Ton von Pika H3, Clips ohne Ton von LTX 2.5, die Stimmen von VoxCPM2, die Geräusche aus dem Originalton der Pika-Clips und mit Stable Audio. Aus der Cloud kamen nur zehn Bild-Edits (Nano Banana 2.1 über Topview, Qwen-Image 3 Edit über Higgsfield) und zwei Clips (Topview T1). Schnitt und Rendering: Remotion. Alles ist KI-generiert, die Geschichte ist frei erfunden.\n",
     "quote": "Wir hatten Lieder für die Nacht."
   },
-  "en": null,
+  "en": {
+    "title": "Side B",
+    "teaser": "The finale of the miniseries “Seite B”, episode 4 of 4: HF-7 leaves the bunker, finds the house from the family photo, hears Mara's voice on side B, and shares his music with a lost stranger.",
+    "text": "The hatch is open. HF-7 hauls himself out of the shaft with his hose arms and, for the first time, rolls out under the mustard-yellow sky. On his screen: HOME: 3.2 KM. Far out on the plain, a small yellow robot is spinning in circles.\n\nOf the family's house, only the skeleton is left. HF-7 holds the photo up in front of it until the lines match: HOME. Next to the door hangs Mara's scarf, and he dusts it off, very carefully. Then he leans against the old tailfin car and flips the cassette. On side B: Mara's voice.\n\nWhen RX-2 rattles out of the dust, one eye shot out, completely disoriented, HF-7 says his advertising slogan for the third and last time. This time he means it. He puts his headphones on RX-2, and the two roll off into the sunset as “Nur für Roboter” begins. Its music video is the epilogue of the series.\n\nGerman audio, English subtitles for all spoken lines and on-screen text.\n\nHow the finale was made: built with Claude Code and the open-source workflow coreslopper. And for the first time in the series, almost everything ran locally in ComfyUI on his own GPU. Keyframes and image edits with Qwen-Image Edit, video clips with sound from Pika H3, clips without sound from LTX 2.5, the voices from VoxCPM2, the sound effects from the Pika clips' original audio and with Stable Audio. Only ten image edits (Nano Banana 2.1 via Topview, Qwen-Image 3 Edit via Higgsfield) and two clips (Topview T1) came from the cloud. Editing and rendering: Remotion. Everything is AI-generated; the story is entirely fictional.\n",
+    "quote": "We had songs for the night."
+  },
   "thumb": {
     "480": "/media/seite-b-04/thumb-480.webp",
     "960": "/media/seite-b-04/thumb-960.webp",
@@ -31,7 +36,7 @@
       "name": "S1-zuhause",
       "title": {
         "de": "Zum ersten Mal raus aus dem Bunker. Ziel: Zuhause 🏠",
-        "en": null
+        "en": "Out of the bunker for the first time. Destination: home 🏠"
       },
       "youtube": null,
       "thumb": {
@@ -44,7 +49,7 @@
       "name": "S2-seiteb",
       "title": {
         "de": "Seite B: Ihre Stimme auf dem Band 📼",
-        "en": null
+        "en": "Side B: her voice on the tape 📼"
       },
       "youtube": null,
       "thumb": {
@@ -57,7 +62,7 @@
       "name": "S3-signal",
       "title": {
         "de": "Immer für Sie da. Diesmal meint er es so 💚",
-        "en": null
+        "en": "Always there for you. This time he means it 💚"
       },
       "youtube": null,
       "thumb": {

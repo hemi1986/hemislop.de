@@ -1,7 +1,7 @@
 {
   "slug": "restlaufzeit-01",
   "language": "de",
-  "releaseDate": "2027-01-15",
+  "releaseDate": "2026-12-25",
   "youtube": null,
   "spotify": null,
   "de": {
@@ -10,57 +10,25 @@
     "text": "Neu-Rhein, 2071. Die Toten leben als Residuen weiter, solange jemand das Abo bezahlt: freundlich, immer erreichbar, „weil Abschied keine Option ist“. Ilka arbeitet in der Nachlassabwicklung. Sie löscht die, für die keiner mehr zahlt.\n\nAn einem grauen Morgen steht sie in der engen Wohnung der verstorbenen Margarete Albers. Die Tochter kann das Abo nicht mehr bezahlen. Das Hologramm im Sessel tröstet sie, „Ich bin doch noch da“, die Tochter bestätigt die Löschung auf Ilkas Handy, und die alte Frau fragt noch, ob sie Sonntag wiederkommt. Dann ist der Sessel leer.\n\nNachts fährt Ilka mit der leeren S-Bahn nach Hause. In ihrer Wohnung wartet auf dem Handy ein Abo, das sie selbst bezahlt, und ein Button „Verbinden“, den sie nicht drückt. Im Dunkeln leuchtet eine Nachricht auf: Jonas Merz hat sich angemeldet. Kontostatus: gelöscht.\n\nDeutscher Ton, englische Untertitel für alle gesprochenen Sätze und Bildschirmtexte.\n\nSo entstand die Folge: gebaut mit Claude Code und dem Open-Source-Workflow coreslopper, komplett lokal in ComfyUI auf der eigenen Grafikkarte. Keyframes und Bild-Edits mit Qwen-Image und Qwen-Image Edit, Video-Clips und Lip-Sync mit Pika H3, die Stimmen von VoxCPM2, Geräusche und Atmo von Stable Audio. Bildschirm-Oberflächen, Schnitt und Rendering: Remotion. Cloud-Kosten: 0 $. Alles ist KI-generiert, die Geschichte ist frei erfunden.\n",
     "quote": "Ach, Kindchen. Du musst doch nicht weinen. Ich bin doch noch da."
   },
-  "en": null,
+  "en": {
+    "title": "Settlement",
+    "teaser": "RESTLAUFZEIT, episode 1: Ilka deletes the dead nobody pays for any more. Today it's an old woman in an armchair who asks about Sunday. And at night, someone she deleted logs in.",
+    "text": "Neu-Rhein, 2071. The dead live on as residuals as long as someone pays the subscription: friendly, always available, “because goodbye is not an option”. Ilka works in Estate Settlement. She deletes the ones nobody pays for any more.\n\nOn a grey morning she stands in the cramped flat of the late Margarete Albers. The daughter can no longer afford the subscription. The hologram in the armchair comforts her, “I'm still here”, the daughter confirms the deletion on Ilka's phone, and the old woman still asks whether she'll come back on Sunday. Then the armchair is empty.\n\nAt night Ilka rides the empty S-Bahn home. In her flat, a subscription she pays for herself is waiting on her phone, along with a “Connect” button she doesn't press. In the dark, a message lights up: Jonas Merz has logged in. Account status: deleted.\n\nGerman audio, English subtitles for all spoken lines and on-screen text.\n\nThis is how the episode was made: built with Claude Code and the open-source workflow coreslopper, entirely local in ComfyUI on our own graphics card. Keyframes and image edits with Qwen-Image and Qwen-Image Edit, video clips and lip sync with Pika H3, voices by VoxCPM2, sound effects and ambience by Stable Audio. Screen interfaces, editing and rendering: Remotion. Cloud cost: $0. Everything is AI-generated; the story is entirely fictional.\n",
+    "quote": "Oh, sweetheart. There's no need to cry. I'm still here."
+  },
   "thumb": {
     "480": "/media/restlaufzeit-01/thumb-480.webp",
     "960": "/media/restlaufzeit-01/thumb-960.webp",
     "1600": "/media/restlaufzeit-01/thumb-1600.webp"
   },
   "og": "/media/restlaufzeit-01/og.jpg",
-  "poster": null,
+  "poster": {
+    "360": "/media/restlaufzeit-01/poster-360.webp",
+    "720": "/media/restlaufzeit-01/poster-720.webp"
+  },
   "loop": {
     "h": null,
     "v": "/media/restlaufzeit-01/loop-9x16.mp4"
   },
-  "shorts": [
-    {
-      "slug": "restlaufzeit-01-a1-abo",
-      "name": "A1-abo",
-      "title": {
-        "de": "Ich kann das nicht mehr bezahlen, Mama. 💸 #RESTLAUFZEIT #shorts",
-        "en": null
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/restlaufzeit-01/short-A1-abo-270.webp",
-        "540": "/media/restlaufzeit-01/short-A1-abo-540.webp"
-      }
-    },
-    {
-      "slug": "restlaufzeit-01-a2-sonntag",
-      "name": "A2-sonntag",
-      "title": {
-        "de": "Kommst du Sonntag wieder? 🕯️ #RESTLAUFZEIT #shorts",
-        "en": null
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/restlaufzeit-01/short-A2-sonntag-270.webp",
-        "540": "/media/restlaufzeit-01/short-A2-sonntag-540.webp"
-      }
-    },
-    {
-      "slug": "restlaufzeit-01-a3-angemeldet",
-      "name": "A3-angemeldet",
-      "title": {
-        "de": "Kontostatus: gelöscht. Er ist online. 📱 #RESTLAUFZEIT #shorts",
-        "en": null
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/restlaufzeit-01/short-A3-angemeldet-270.webp",
-        "540": "/media/restlaufzeit-01/short-A3-angemeldet-540.webp"
-      }
-    }
-  ]
+  "shorts": []
 }

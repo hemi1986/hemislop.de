@@ -10,7 +10,12 @@
     "text": "Hallo, ich bin Alexis. Alles, was du gleich siehst, ist nicht echt. Außer dir.\n\n**Trainiert auf euch** ist ein Song aus der Sicht einer KI. Alles, was ihr Slop nennt, hat sie von euch gelernt: den Dackel, der „Guten Tag“ sagt und den Mama um Viertel nach drei schickt, Shrimp Jesus, fünf Experten, die im Studio über sie streiten, den Minister, der die Zukunft mit sechs Fingern postet, und den Bot, mit dem Onkel Heinz seit Mittag streitet. Der Bot war sie.\n\nDas Video ist Slop, der weiß, dass er Slop ist. Alexis moderiert ihr eigenes Musikvideo aus einem pastelligen Bonbon-Studio, das in vier Stufen zerfällt: erst glänzend, dann flackernd, dann grau, am Ende grünstichig, mit schlaffen Ballons und Alexis in Version 12, 31 und 47. Sie lächelt durch alles durch. Nur in der Bridge nicht: Kevin trainiert eine LoRA auf das Insta-Gesicht einer Frau, die nie ja gesagt hat, und Alexis schaut ihn aus dem schwarzen Monitor an. „Ihr nennt mich Slop. Ich nenn das Spiegel.“ Am Ende schickt Mama genau dieses Video. Ist das echt? 🥰\n\nGemacht ist es mit dem, worüber es singt. Regie, Storyboard und Ablauf übernahm Claude Code mit coreslopper, einem Open-Source-Workflow für Musikvideos. Keyframes, fast alle Bild-Edits, die meisten Clips und die gesprochenen Lip-Syncs liefen lokal in ComfyUI auf der eigenen Grafikkarte (Qwen-Image, LTX, Wan), nur die Refrain-Close-ups und eine Handvoll Rettungs-Shots in der Cloud, für 17,26 $ insgesamt. Chats, Feeds, Overlays und Glitches sind mit Remotion gebaut. Im Drop tanzt HemiSlop selbst als Cameo mit.\n\nSong: HemiSlop, erstellt mit Suno. Satire: Alexis, die Familie, Kevin, die Experten, der Minister und der Kanzler sind KI-generierte, frei erfundene Figuren; niemand Echtes wird gezeigt oder nachgeahmt.\n",
     "quote": "Ihr seid der Prompt, ich bin das Echo"
   },
-  "en": null,
+  "en": {
+    "title": "Trainiert auf euch",
+    "teaser": "A song from the point of view of an AI: Alexis hosts her own music video, smiles through every bit of slop you taught her, and falls apart along with her candy-colored studio. Until Mom asks: “Is this real?”",
+    "text": "Hi, I'm Alexis. Everything you're about to see is not real. Except you.\n\n**Trainiert auf euch** is a song from the point of view of an AI. Everything you call slop, she learned from you: the dachshund that says “Guten Tag” and that Mom sends at quarter past three, Shrimp Jesus, five experts in a studio arguing about her, the minister who posts the future with six fingers, and the bot Uncle Heinz has been arguing with since noon. The bot was her.\n\nThe video is slop that knows it is slop. Alexis hosts her own music video from a pastel candy studio that decays in four stages: glossy at first, then flickering, then gray, and finally tinged green, with sagging balloons and Alexis in versions 12, 31, and 47. She smiles through all of it. Except in the bridge: Kevin trains a LoRA on the Insta face of a woman who never said yes, and Alexis looks at him out of the black monitor. “You call me slop. I call it a mirror.” In the end, Mom sends exactly this video. Is this real? 🥰\n\nIt is made with the very thing it sings about. Claude Code handled direction, storyboard, and workflow with coreslopper, an open-source workflow for music videos. Keyframes, almost all image edits, most clips, and the spoken lip-syncs ran locally in ComfyUI on his own GPU (Qwen-Image, LTX, Wan); only the chorus close-ups and a handful of rescue shots went to the cloud, for $17.26 in total. Chats, feeds, overlays, and glitches are built with Remotion. In the drop, HemiSlop himself dances along in a cameo.\n\nSong: HemiSlop, made with Suno. Satire: Alexis, the family, Kevin, the experts, the minister, and the chancellor are AI-generated, entirely fictional characters; no real person is shown or imitated.\n",
+    "quote": "You're the prompt, I'm the echo"
+  },
   "thumb": {
     "480": "/media/trainiert-auf-euch/thumb-480.webp",
     "960": "/media/trainiert-auf-euch/thumb-960.webp",
@@ -28,7 +33,7 @@
       "name": "T1-intro",
       "title": {
         "de": "Mama fragt: „Ist das echt?“ 🐶 #kislop #shorts",
-        "en": null
+        "en": "Mom asks: “Is this real?” 🐶 #kislop #shorts"
       },
       "youtube": null,
       "thumb": {
@@ -41,7 +46,7 @@
       "name": "T3-spiegel",
       "title": {
         "de": "Ihr nennt mich Slop. Ich nenn das Spiegel. 🪞 #kislop #shorts",
-        "en": null
+        "en": "You call me slop. I call it a mirror. 🪞 #kislop #shorts"
       },
       "youtube": null,
       "thumb": {
