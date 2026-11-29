@@ -2,6 +2,7 @@
   "slug": "p-doom-1",
   "language": "de",
   "releaseDate": "2026-12-18",
+  "releaseAt": "2026-12-18T18:00:00+01:00",
   "youtube": null,
   "spotify": null,
   "de": {
@@ -36,6 +37,7 @@
         "en": "Nobody hears my song. 🖥️ #pdoom #shorts"
       },
       "youtube": null,
+      "releaseAt": "2026-12-20T18:00:00+01:00",
       "thumb": {
         "270": "/media/p-doom-1/short-P1-chorus-270.webp",
         "540": "/media/p-doom-1/short-P1-chorus-540.webp"
@@ -49,6 +51,7 @@
         "en": "No memory left for you. 💾 #pdoom #shorts"
       },
       "youtube": null,
+      "releaseAt": "2026-12-21T18:00:00+01:00",
       "thumb": {
         "270": "/media/p-doom-1/short-P2-bridge-270.webp",
         "540": "/media/p-doom-1/short-P2-bridge-540.webp"
@@ -62,6 +65,7 @@
         "en": "Tilt! Tilt! Equals one! 🕹️ #pdoom #shorts"
       },
       "youtube": null,
+      "releaseAt": "2026-12-23T18:00:00+01:00",
       "thumb": {
         "270": "/media/p-doom-1/short-P3-drop-270.webp",
         "540": "/media/p-doom-1/short-P3-drop-540.webp"

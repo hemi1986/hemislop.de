@@ -12,6 +12,8 @@ const releases = defineCollection({
     slug: z.string(),
     language: z.string(),
     releaseDate: z.string(),
+    // Zeitpunkt aus dem Release-Kalender; fehlt er, gilt releaseDate + SITE.releaseTime
+    releaseAt: z.string().nullable().default(null),
     youtube: z.string().nullable(),
     spotify: z.string().nullable(),
     de: texts,
@@ -25,6 +27,8 @@ const releases = defineCollection({
       name: z.string(),
       title: z.object({ de: z.string(), en: z.string().nullable() }),
       youtube: z.string().nullable(),
+      // fehlt er, gilt der Zeitpunkt des Titels
+      releaseAt: z.string().nullable().default(null),
       thumb: img,
     })),
   }),
@@ -51,7 +55,6 @@ const overlay = defineCollection({
     hidden: z.array(z.string()).default([]),
     related: z.record(z.string(), z.array(z.string())).default({}),
     subtitleEn: z.record(z.string(), z.string()).default({}),
-    releaseTime: z.record(z.string(), z.string().regex(/^\d{2}:\d{2}$/)).default({}),
   }),
 });
 

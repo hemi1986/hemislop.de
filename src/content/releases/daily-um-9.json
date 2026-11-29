@@ -2,6 +2,7 @@
   "slug": "daily-um-9",
   "language": "de",
   "releaseDate": "2026-11-30",
+  "releaseAt": "2026-11-30T09:00:00+01:00",
   "youtube": "IunRY3O4J0k",
   "spotify": null,
   "de": {
@@ -36,6 +37,7 @@
         "en": "Yesterday? Nothing. Today? Nothing. ☕ #scrum #shorts"
       },
       "youtube": "cUZPtNQb4JY",
+      "releaseAt": "2026-11-30T18:00:00+01:00",
       "thumb": {
         "270": "/media/daily-um-9/short-D1-chorus-270.webp",
         "540": "/media/daily-um-9/short-D1-chorus-540.webp"
@@ -49,6 +51,7 @@
         "en": "Stand up! Sit down! 🪑 #scrum #shorts"
       },
       "youtube": "Q1B1GXap0mk",
+      "releaseAt": "2026-12-01T18:00:00+01:00",
       "thumb": {
         "270": "/media/daily-um-9/short-D2-drop-270.webp",
         "540": "/media/daily-um-9/short-D2-drop-540.webp"
@@ -62,6 +65,7 @@
         "en": "And at ten: refinement. 🙄 #scrum #shorts"
       },
       "youtube": "oFAVQpKpzh8",
+      "releaseAt": "2026-12-07T18:00:00+01:00",
       "thumb": {
         "270": "/media/daily-um-9/short-D3-refinement-270.webp",
         "540": "/media/daily-um-9/short-D3-refinement-540.webp"

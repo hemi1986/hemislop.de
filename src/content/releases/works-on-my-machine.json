@@ -2,6 +2,7 @@
   "slug": "works-on-my-machine",
   "language": "en",
   "releaseDate": "2026-11-15",
+  "releaseAt": "2026-11-15T18:00:00+01:00",
   "youtube": "OLaga9umLCQ",
   "spotify": null,
   "de": {
@@ -36,6 +37,7 @@
         "en": "It works on my machine. 🖥️ #programmerhumor #shorts"
       },
       "youtube": "vP90FWvxWm8",
+      "releaseAt": "2026-11-16T18:00:00+01:00",
       "thumb": {
         "270": "/media/works-on-my-machine/short-W1-hook-270.webp",
         "540": "/media/works-on-my-machine/short-W1-hook-540.webp"
@@ -49,6 +51,7 @@
         "en": "The tower sneezes. 🐦 #devhumor #shorts"
       },
       "youtube": "DgZe4zGrbVM",
+      "releaseAt": "2026-11-18T18:00:00+01:00",
       "thumb": {
         "270": "/media/works-on-my-machine/short-W2-sneeze-270.webp",
         "540": "/media/works-on-my-machine/short-W2-sneeze-540.webp"
@@ -62,6 +65,7 @@
         "en": "Prod is down. So we rave. 🪩 #programmerhumor #shorts"
       },
       "youtube": "ZQsfC90ecxA",
+      "releaseAt": "2026-11-20T18:00:00+01:00",
       "thumb": {
         "270": "/media/works-on-my-machine/short-W3-drop-270.webp",
         "540": "/media/works-on-my-machine/short-W3-drop-540.webp"

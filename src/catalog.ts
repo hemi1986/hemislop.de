@@ -29,7 +29,7 @@ export function releaseAt(date: string, time = SITE.releaseTime) {
 
 export async function getCatalog(lang: Lang) {
   const [releases, seriesCol, overlayCol] = await Promise.all([getCollection('releases'), getCollection('series'), getCollection('overlay')]);
-  const ov = overlayCol.find((o) => o.id === 'site')?.data ?? { highlight: undefined, hidden: [], related: {}, subtitleEn: {}, releaseTime: {} };
+  const ov = overlayCol.find((o) => o.id === 'site')?.data ?? { highlight: undefined, hidden: [], related: {}, subtitleEn: {} };
   const hidden = new Set(ov.hidden);
   const rel = new Map(releases.filter((r) => !hidden.has(r.data.slug)).map((r) => [r.data.slug, r.data]));
   const P = PATHS;
@@ -50,7 +50,7 @@ export async function getCatalog(lang: Lang) {
     const url = kind === 'musikvideo'
       ? { de: P.de.musikvideo + r.slug, en: P.en.musikvideo + r.slug }
       : { de: P.de.serie + ep!.series, en: P.en.serie + ep!.series };
-    const at = releaseAt(r.releaseDate, ov.releaseTime[r.slug]);
+    const at = r.releaseAt ?? releaseAt(r.releaseDate);
     return {
       kind, slug: r.slug, title: t.title,
       subtitle: lang === 'en' ? ov.subtitleEn[r.slug] ?? null : null,
@@ -61,7 +61,7 @@ export async function getCatalog(lang: Lang) {
       thumb: r.thumb, poster: r.poster, og: r.og, loop: r.loop, url,
       shorts: r.shorts.map((s) => ({
         kind: 'short', slug: s.slug, title: (lang === 'en' && s.title.en) || s.title.de, youtube: s.youtube, thumb: s.thumb,
-        releaseAt: releaseAt(r.releaseDate, ov.releaseTime[s.slug]), origin: r.slug, originTitle: t.title, url: { de: P.de.short + s.slug, en: P.en.short + s.slug },
+        releaseAt: s.releaseAt ?? at, origin: r.slug, originTitle: t.title, url: { de: P.de.short + s.slug, en: P.en.short + s.slug },
       })),
       related: relatedOf(r.slug),
       ...(ep ? { episode: ep.episode, season: ep.season } : {}),

@@ -70,6 +70,26 @@ function loop(src, dest, { width }) {
   return rel(dest);
 }
 
+// Release-Kalender (calendar.ics) → { uid: Zeitpunkt }. Die Microsite liest daraus, wann die Song-Seite
+// (UID <slug>-microsite) und jeder Short (<slug>-short-<name>-youtube) freigeschaltet wird.
+function calendar(file) {
+  if (!fs.existsSync(file)) return {};
+  const out = {};
+  for (const ev of fs.readFileSync(file, 'utf8').split('BEGIN:VEVENT').slice(1)) {
+    const uid = ev.match(/^UID:(.+?)@/m)?.[1];
+    const m = ev.match(/^DTSTART:(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z\s*$/m);
+    if (uid && m) out[uid] = berlin(new Date(Date.UTC(+m[1], m[2] - 1, +m[3], +m[4], +m[5], +m[6])));
+    else if (uid) console.warn(`sync: ${path.basename(path.dirname(path.dirname(file)))}: ${uid} ohne UTC-DTSTART, ignoriert`);
+  }
+  return out;
+}
+
+// Zeitpunkt → "2026-11-30T09:00:00+01:00" (Europe/Berlin), im selben Format wie releaseAt() in src/catalog.ts
+function berlin(d) {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Berlin', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23', timeZoneName: 'longOffset' }).formatToParts(d).map((x) => [x.type, x.value]));
+  return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}:${p.second}${p.timeZoneName.replace('GMT', '') || '+00:00'}`;
+}
+
 const texts = (j) => ({ title: j.title, teaser: j.teaser ?? '', text: j.text ?? '', quote: j.quote ?? null });
 
 let n = 0;
@@ -86,6 +106,7 @@ for (const dir of fs.readdirSync(SRC).sort()) {
   const slug = j.slug;
   seen.add(slug);
   const media = path.join(OUT_MEDIA, slug);
+  const cal = calendar(path.join(relDir, 'calendar.ics'));
 
   const thumbSrc = j.images?.thumbnail && path.join(relDir, j.images.thumbnail);
   const posterSrc = [path.join(base, 'cover-1080x1920.jpg')].find((f) => fs.existsSync(f));
@@ -101,6 +122,7 @@ for (const dir of fs.readdirSync(SRC).sort()) {
       name: s.name,
       title: { de: s.title, en: enShort?.title ?? null },
       youtube: ytId(s.links?.youtube),
+      releaseAt: cal[`${slug}-short-${s.name}-youtube`] ?? null,
       thumb: await image(thumb, path.join(media, `short-${s.name}`), [270, 540]),
     });
   }
@@ -109,6 +131,7 @@ for (const dir of fs.readdirSync(SRC).sort()) {
     slug,
     language: j.language,
     releaseDate: j.release_date,
+    releaseAt: cal[`${slug}-microsite`] ?? null,
     youtube: ytId(j.links?.youtube),
     spotify: j.links?.spotify ?? null,
     de: texts(j),
