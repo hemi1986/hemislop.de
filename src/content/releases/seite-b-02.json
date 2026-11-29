@@ -30,45 +30,5 @@
     "h": null,
     "v": "/media/seite-b-02/loop-9x16.mp4"
   },
-  "shorts": [
-    {
-      "slug": "seite-b-02-p1-energie",
-      "name": "P1-energie",
-      "title": {
-        "de": "Keine Batterien? Dann eben sein eigener Strom. 🔋 #roboter #shorts",
-        "en": "No batteries? Then he'll use his own power. 🔋 #roboter #shorts"
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/seite-b-02/short-P1-energie-270.webp",
-        "540": "/media/seite-b-02/short-P1-energie-540.webp"
-      }
-    },
-    {
-      "slug": "seite-b-02-p2-musik",
-      "name": "P2-musik",
-      "title": {
-        "de": "Zum ersten Mal Musik nach 300 Jahren 🎧 #roboter #shorts",
-        "en": "Music for the first time in 300 years 🎧 #roboter #shorts"
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/seite-b-02/short-P2-musik-270.webp",
-        "540": "/media/seite-b-02/short-P2-musik-540.webp"
-      }
-    },
-    {
-      "slug": "seite-b-02-p3-seiteb",
-      "name": "P3-seiteb",
-      "title": {
-        "de": "Person unbekannt. Person bek… ❓ #roboter #shorts",
-        "en": "Person unknown. Person kno… ❓ #roboter #shorts"
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/seite-b-02/short-P3-seiteb-270.webp",
-        "540": "/media/seite-b-02/short-P3-seiteb-540.webp"
-      }
-    }
-  ]
+  "shorts": []
 }

@@ -30,45 +30,5 @@
     "h": null,
     "v": "/media/seite-b-01/loop-9x16.mp4"
   },
-  "shorts": [
-    {
-      "slug": "seite-b-01-t1-tag",
-      "name": "T1-tag",
-      "title": {
-        "de": "Tag 109.573. Menschen gefunden: null. 📺 #roboter #shorts",
-        "en": "Day 109,573. Humans found: zero. 📺 #roboter #shorts"
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/seite-b-01/short-T1-tag-270.webp",
-        "540": "/media/seite-b-01/short-T1-tag-540.webp"
-      }
-    },
-    {
-      "slug": "seite-b-01-t2-hausfreund",
-      "name": "T2-hausfreund",
-      "title": {
-        "de": "Der Hausfreund. Immer für Sie da. 🐀 #roboter #shorts",
-        "en": "The Hausfreund. Always there for you. 🐀 #roboter #shorts"
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/seite-b-01/short-T2-hausfreund-270.webp",
-        "540": "/media/seite-b-01/short-T2-hausfreund-540.webp"
-      }
-    },
-    {
-      "slug": "seite-b-01-t3-tuer",
-      "name": "T3-tuer",
-      "title": {
-        "de": "Nach 300 Jahren springt die Tür auf. ❓ #roboter #shorts",
-        "en": "After 300 years, the door springs open. ❓ #roboter #shorts"
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/seite-b-01/short-T3-tuer-270.webp",
-        "540": "/media/seite-b-01/short-T3-tuer-540.webp"
-      }
-    }
-  ]
+  "shorts": []
 }

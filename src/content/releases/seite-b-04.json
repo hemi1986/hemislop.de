@@ -2,7 +2,7 @@
   "slug": "seite-b-04",
   "language": "de",
   "releaseDate": "2026-12-03",
-  "youtube": "JRcyOV50ZX4",
+  "youtube": null,
   "spotify": null,
   "de": {
     "title": "Seite B",
@@ -30,45 +30,5 @@
     "h": null,
     "v": "/media/seite-b-04/loop-9x16.mp4"
   },
-  "shorts": [
-    {
-      "slug": "seite-b-04-s1-zuhause",
-      "name": "S1-zuhause",
-      "title": {
-        "de": "Zum ersten Mal raus aus dem Bunker. Ziel: Zuhause 🏠",
-        "en": "Out of the bunker for the first time. Destination: home 🏠"
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/seite-b-04/short-S1-zuhause-270.webp",
-        "540": "/media/seite-b-04/short-S1-zuhause-540.webp"
-      }
-    },
-    {
-      "slug": "seite-b-04-s2-seiteb",
-      "name": "S2-seiteb",
-      "title": {
-        "de": "Seite B: Ihre Stimme auf dem Band 📼",
-        "en": "Side B: her voice on the tape 📼"
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/seite-b-04/short-S2-seiteb-270.webp",
-        "540": "/media/seite-b-04/short-S2-seiteb-540.webp"
-      }
-    },
-    {
-      "slug": "seite-b-04-s3-signal",
-      "name": "S3-signal",
-      "title": {
-        "de": "Immer für Sie da. Diesmal meint er es so 💚",
-        "en": "Always there for you. This time he means it 💚"
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/seite-b-04/short-S3-signal-270.webp",
-        "540": "/media/seite-b-04/short-S3-signal-540.webp"
-      }
-    }
-  ]
+  "shorts": []
 }

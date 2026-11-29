@@ -2,7 +2,7 @@
   "slug": "seite-b-03",
   "language": "de",
   "releaseDate": "2026-12-01",
-  "youtube": "HFpHn-b0z2k",
+  "youtube": null,
   "spotify": null,
   "de": {
     "title": "Lohd Stern",
@@ -30,45 +30,5 @@
     "h": null,
     "v": "/media/seite-b-03/loop-9x16.mp4"
   },
-  "shorts": [
-    {
-      "slug": "seite-b-03-l1-lohd",
-      "name": "L1-lohd",
-      "title": {
-        "de": "LOHD? LAOD? LOAD! Ein Roboter lernt tippen ⌨️",
-        "en": "LOHD? LAOD? LOAD! A robot learns to type ⌨️"
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/seite-b-03/short-L1-lohd-270.webp",
-        "540": "/media/seite-b-03/short-L1-lohd-540.webp"
-      }
-    },
-    {
-      "slug": "seite-b-03-l2-familie",
-      "name": "L2-familie",
-      "title": {
-        "de": "Er deckte jeden Abend für zwei 🍽️",
-        "en": "He set the table for two every evening 🍽️"
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/seite-b-03/short-L2-familie-270.webp",
-        "540": "/media/seite-b-03/short-L2-familie-540.webp"
-      }
-    },
-    {
-      "slug": "seite-b-03-l3-bekannt",
-      "name": "L3-bekannt",
-      "title": {
-        "de": "Person bekannt. Nach 300 Jahren 💚",
-        "en": "Person known. After 300 years 💚"
-      },
-      "youtube": null,
-      "thumb": {
-        "270": "/media/seite-b-03/short-L3-bekannt-270.webp",
-        "540": "/media/seite-b-03/short-L3-bekannt-540.webp"
-      }
-    }
-  ]
+  "shorts": []
 }

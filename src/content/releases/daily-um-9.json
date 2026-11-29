@@ -1,0 +1,71 @@
+{
+  "slug": "daily-um-9",
+  "language": "de",
+  "releaseDate": "2026-11-30",
+  "youtube": "IunRY3O4J0k",
+  "spotify": null,
+  "de": {
+    "title": "Daily um 9",
+    "teaser": "Vex und ihr Dev-Team tanzen jedes Meeting der Sprint-Woche in Neonlicht in Stücke, bis um zehn das Refinement kommt und alles wieder grau ist.",
+    "text": "Hallo? Hört ihr mich? Ich glaub, ich bin noch gemutet.\n\n**Daily um 9** ist ein Song über den Meeting-Alltag agiler Softwareteams. Jedes Meeting beginnt grau: kaltes Neonröhrenlicht, beige Schreibtische, Post-its in Pastell. Im Planning zeigt der PO auf einen einzigen Button am Whiteboard, alle zeigen eine Drei, Vex, die Lead-Entwicklerin im Goth-Hoodie, zeigt die Dreizehn. Dann klingelt der Kalender, Mikro an, und mit dem Beat kippt der Raum in Violett und Giftgrün: Hoodie auf, und das Team tanzt das Meeting in Stücke.\n\nBen mit seiner Mate tanzt wie ein Roboter, Jo verlässt nie seinen Stuhl und tanzt nur mit den Armen, Pixel ist die Einzige, die wirklich tanzen kann. In Jira stehen dreißig Subtasks, alle rot, das Burndown-Chart ist flach und mausetot, und in der Retro hängen die Action Items vom letzten Jahr. Der Scrum Master klatscht immer einen Schlag zu spät und will alles kurz offline nehmen. Im Drop springt das ganze Büro auf und fällt wieder in die Stühle: Steh auf! Setz dich hin! Und um zehn ist Refinement, alles wieder grau. Nur der Stakeholder hatte die ganze Zeit die Kamera aus, bis zum letzten Bild.\n\nDas Video hat Claude Code mit coreslopper geführt, einem Open-Source-Workflow für Musikvideos. Keyframes, Bild-Edits, Video-Clips und Lip-Syncs liefen komplett lokal in ComfyUI mit Qwen-Image und Pika, die Screens sind Remotion-Code. Cloud-Kosten: 0 $.\n\nSong: HemiSlop, gemacht mit Suno. Bilder, Clips und der Song sind KI-generiert.\n",
+    "quote": "Gestern? Nix. Heute? Nix. Ich werd's nicht bereun"
+  },
+  "en": {
+    "title": "Daily um 9",
+    "teaser": "Vex and her dev team dance every meeting of the sprint week to pieces in neon light, until refinement hits at ten and everything turns grey again.",
+    "text": "Hello? Can you hear me? I think I'm still on mute.\n\n**Daily um 9** is a song about the meeting routine of agile software teams. Every meeting starts grey: cold fluorescent tubes, beige desks, pastel Post-its. In planning, the PO points at a single button on the whiteboard, everyone holds up a three, and Vex, the lead developer in a goth hoodie, holds up thirteen. Then the calendar pings, mic on, and with the beat the room flips to violet and toxic green: hood up, and the team dances the meeting to pieces.\n\nBen and his Club-Mate dance like a robot, Jo never leaves his chair and dances with his arms only, and Pixel is the only one who can actually dance. Jira lists thirty subtasks, all red, the burndown chart is flat and stone dead, and the retro board still holds last year's action items. The Scrum Master always claps one beat too late and wants to take everything offline for a sec. In the drop the whole office jumps up and drops back into the chairs: Stand up! Sit down! And at ten it's refinement, everything grey again. Only the stakeholder had their camera off the whole time, right up to the last shot.\n\nClaude Code directed the video with coreslopper, an open-source workflow for music videos. Keyframes, image edits, video clips and lip syncs ran entirely locally in ComfyUI with Qwen-Image and Pika, the screens are Remotion code. Cloud cost: $0.\n\nSong: HemiSlop, made with Suno. Images, clips and the song are AI-generated.\n",
+    "quote": "Yesterday? Nothing. Today? Nothing. And I won't regret a thing"
+  },
+  "thumb": {
+    "480": "/media/daily-um-9/thumb-480.webp",
+    "960": "/media/daily-um-9/thumb-960.webp",
+    "1600": "/media/daily-um-9/thumb-1600.webp"
+  },
+  "og": "/media/daily-um-9/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": "/media/daily-um-9/loop-16x9.mp4",
+    "v": "/media/daily-um-9/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "daily-um-9-d1-chorus",
+      "name": "D1-chorus",
+      "title": {
+        "de": "Gestern? Nix. Heute? Nix. ☕ #scrum #shorts",
+        "en": "Yesterday? Nothing. Today? Nothing. ☕ #scrum #shorts"
+      },
+      "youtube": "cUZPtNQb4JY",
+      "thumb": {
+        "270": "/media/daily-um-9/short-D1-chorus-270.webp",
+        "540": "/media/daily-um-9/short-D1-chorus-540.webp"
+      }
+    },
+    {
+      "slug": "daily-um-9-d2-drop",
+      "name": "D2-drop",
+      "title": {
+        "de": "Steh auf! Setz dich hin! 🪑 #scrum #shorts",
+        "en": "Stand up! Sit down! 🪑 #scrum #shorts"
+      },
+      "youtube": "Q1B1GXap0mk",
+      "thumb": {
+        "270": "/media/daily-um-9/short-D2-drop-270.webp",
+        "540": "/media/daily-um-9/short-D2-drop-540.webp"
+      }
+    },
+    {
+      "slug": "daily-um-9-d3-refinement",
+      "name": "D3-refinement",
+      "title": {
+        "de": "Und um zehn das Refinement. 🙄 #scrum #shorts",
+        "en": "And at ten: refinement. 🙄 #scrum #shorts"
+      },
+      "youtube": "oFAVQpKpzh8",
+      "thumb": {
+        "270": "/media/daily-um-9/short-D3-refinement-270.webp",
+        "540": "/media/daily-um-9/short-D3-refinement-540.webp"
+      }
+    }
+  ]
+}
