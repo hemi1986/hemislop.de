@@ -43,7 +43,7 @@ Ein einzelnes Video einer **Serie**, nummeriert innerhalb seiner **Staffel**.
 _Avoid_: Episode (im deutschen Text), Part, Teil
 
 **Vertical Story**:
-Eine **Serie** im Hochformat (9:16) mit kurzen **Folgen**, fürs Handy erzählt. Eine Unterart der **Serie**, kein eigener **Titel**-Typ.
+Eine **Serie** im Hochformat (9:16) mit kurzen **Folgen**, fürs Handy erzählt. Eine Unterart der **Serie**, kein eigener **Titel**-Typ. Hat keine **Shorts**: Die **Folgen** sind selbst schon kurze Hochkant-Clips.
 _Avoid_: Vertical Drama, Microdrama
 
 **Short**:
@@ -51,7 +51,7 @@ Ein einzelner kurzer Hochkant-Clip als eigener **Titel**.
 _Avoid_: Reel, Clip, TikTok
 
 **Ursprungstitel**:
-Das **Musikvideo** oder die **Folge**, aus dem ein **Short** geschnitten wurde. Ein **Short** hat höchstens einen, eigenständige **Shorts** haben keinen.
+Das **Musikvideo** oder die **Folge** (nur bei Querformat-**Serien**, nie bei einer **Vertical Story**), aus dem ein **Short** geschnitten wurde. Ein **Short** hat höchstens einen, eigenständige **Shorts** haben keinen.
 _Avoid_: Parent, Hauptvideo
 
 **Demnächst**:
