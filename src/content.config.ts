@@ -51,6 +51,7 @@ const overlay = defineCollection({
     hidden: z.array(z.string()).default([]),
     related: z.record(z.string(), z.array(z.string())).default({}),
     subtitleEn: z.record(z.string(), z.string()).default({}),
+    releaseTime: z.record(z.string(), z.string().regex(/^\d{2}:\d{2}$/)).default({}),
   }),
 });
 

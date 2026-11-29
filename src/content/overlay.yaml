@@ -1,7 +1,12 @@
 # Overlay zu den Release-Paketen (ADR 0001). Alles hier kennt coreslopper nicht.
 site:
   # Titel im Highlight. Leer lassen = neuestes veröffentlichtes Release.
-  highlight: trainiert-auf-euch
+  highlight: daily-um-9
+
+  # Abweichende Release-Uhrzeit (Europe/Berlin) pro Slug, sonst gilt SITE.releaseTime (18:00).
+  # Gilt nur für den genannten Slug: Shorts erben die Uhrzeit ihres Titels nicht, sie brauchen einen eigenen Eintrag.
+  releaseTime:
+    daily-um-9: '09:00'
 
   # Release-Slugs, die nicht auf der Seite erscheinen sollen
   hidden: []

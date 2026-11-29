@@ -2,6 +2,7 @@ export const SITE = {
   url: 'https://hemislop.de',
   name: 'HemiSlop',
   // Uhrzeit, zu der Releases freigeschaltet werden (Europe/Berlin). Laut Release-Plan gehen Videos um 18:00 raus.
+  // Ausnahmen pro Titel: releaseTime in src/content/overlay.yaml.
   releaseTime: '18:00',
   socials: {
     youtube: 'https://www.youtube.com/@HemiSlop',
