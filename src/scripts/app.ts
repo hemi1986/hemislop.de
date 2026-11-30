@@ -28,9 +28,24 @@ function countdown(iso: string) {
 const kindLabel = (x: Item) => x.kind === 'serie' ? (x.vertical ? ui.kind.vertical : ui.kind.serie) : ui.kind[x.kind];
 
 // ---------- Freischaltung: Demnächst → abspielbar, ohne Rebuild ----------
+// Gleiche Regel wie sort() in src/catalog.ts: Veröffentlichtes zuerst (Neuestes vorne), dann Unveröffentlichtes
+// (nächstes Release zuerst). Stabil, damit Gleichstände ihre Build-Reihenfolge behalten.
+const byRelease = (a: string, b: string) => {
+  const ua = upcoming({ releaseAt: a }), ub = upcoming({ releaseAt: b });
+  return ua !== ub ? (ua ? 1 : -1) : ua ? a.localeCompare(b) : b.localeCompare(a);
+};
+function resort() {
+  document.querySelectorAll<HTMLElement>('.lane-track').forEach((track) => {
+    const cards = [...track.children] as HTMLElement[];
+    const sorted = [...cards].sort((a, b) => byRelease(a.dataset.release!, b.dataset.release!));
+    if (sorted.some((c, i) => c !== cards[i])) track.append(...sorted);
+  });
+  D.shorts.sort((a: string, b: string) => byRelease(items[a].releaseAt, items[b].releaseAt));
+}
 function tick() {
   document.querySelectorAll<HTMLElement>('[data-release]').forEach((el) => el.classList.toggle('is-upcoming', upcoming({ releaseAt: el.dataset.release! })));
   document.querySelectorAll<HTMLElement>('[data-countdown]').forEach((el) => { el.textContent = upcoming({ releaseAt: el.dataset.countdown! }) ? countdown(el.dataset.countdown!) : ''; });
+  resort();
 }
 tick(); setInterval(tick, 30_000);
 
