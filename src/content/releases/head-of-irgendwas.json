@@ -1,0 +1,70 @@
+{
+  "slug": "head-of-irgendwas",
+  "language": "de",
+  "releaseDate": "2027-01-15",
+  "releaseAt": "2027-01-15T18:00:00+01:00",
+  "youtube": null,
+  "spotify": null,
+  "de": {
+    "title": "Head of Irgendwas",
+    "teaser": "Ein Monster von 1655 sammelt im 16-Bit-Büro Head-of-Karten statt zu arbeiten. TITEL zählt hoch, OUTPUT bleibt bei 0, bis der Wasserkopf platzt.",
+    "text": "Montag früh, Login, Level 1.\n\n**Head of Irgendwas** ist ein Dark-Chiptune-Song über Titel-Inflation: Jeder wird Head of irgendwas, niemand macht die Arbeit, und das Organigramm wächst Köpfe, bis die Firma im eigenen Wasserkopf ertrinkt. Der Praktikant ist Head of Keks, der Hausmeister Head of Klecks, die letzte Fachkraft geht mit einem Daumen hoch, und die Berater finden nach sechs Wochen: Uns fehlt noch ein Rang.\n\nDas Video erzählt das als helles 16-Bit-Jump-and-Run mit Titelbild, Passwort und Weltkarte. Die Spielfigur ist das „Prodigious Monster“ aus den Bergen von Zardana, nach einem echten Holzschnitt von 1655. Es springt durch Großraumbüro, Baustelle und Beratung, weicht Meeting-Einladungen und Anzug-Gegnern aus und haut in den Bonusräumen goldene Head-of-Visitenkarten aus den Druckerblöcken. Mit jeder wächst ihm ein Kopf und ein Arm mehr, aber keine Hand greift je nach etwas. Oben im HUD zählt TITEL hoch, OUTPUT bleibt bei 0 und flackert nur ab und zu hoffnungsvoll auf 1. Im Hintergrund hängt in jedem Level dasselbe WE-ARE-FAMILY-Poster und verfällt. Nach dem Bosskampf gegen die Hydra GmbH, deren Lebensleiste auf 999 % springt und die auf einem einzigen Bocksbein steht, steigt im Wasserwerk das Wasser, bis der Wasserkopf platzt und das Spiel zum Unterwasser-Level wird. Game over, Head of Nichts, und in der Highscore-Liste steht am Ende: Head of Aufräumen. Nach dem Abspann wirft jemand eine Münze ein.\n\nDas Video hat Claude Code mit coreslopper gebaut, einem Open-Source-Workflow für Musikvideos. Sprites, Hintergründe und Requisiten entstanden mit Qwen-Image lokal in ComfyUI, die Stimme der Ansagerin nach dem Abspann mit VoxCPM; jede Bewegung ist Remotion-Code, KI-Videoclips gibt es keine. Cloud-Kosten: 0 $.\n\nSong: HemiSlop, erstellt mit Suno. Song, Bilder, Figuren und Stimme sind KI-generiert.\n\nVorlage des Monsters: „A fantastic monster: a cyclops with multiple heads and arms and the legs of a goat, said to be found in Spain in 1655. Reproduction of a woodcut.“, Wellcome Collection, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://wellcomecollection.org/works/ytfp5vgv. Geräusche der Post-Credits-Szene (Freesound): „Coin into Slot.wav“ von tweeterdj, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), https://freesound.org/people/tweeterdj/sounds/29643; „cartoon pop or drip“ von AlaskaRobotics, CC0 1.0.\n",
+    "quote": "Der Titel glänzt, die Arbeit blass"
+  },
+  "en": null,
+  "thumb": {
+    "480": "/media/head-of-irgendwas/thumb-480.webp",
+    "960": "/media/head-of-irgendwas/thumb-960.webp",
+    "1600": "/media/head-of-irgendwas/thumb-1600.webp"
+  },
+  "og": "/media/head-of-irgendwas/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": "/media/head-of-irgendwas/loop-16x9.mp4",
+    "v": "/media/head-of-irgendwas/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "head-of-irgendwas-h1-levelup",
+      "name": "H1-levelup",
+      "title": {
+        "de": "Der Titel glänzt, die Arbeit blass 🏆 #headofirgendwas #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "releaseAt": "2027-01-15T18:00:00+01:00",
+      "thumb": {
+        "270": "/media/head-of-irgendwas/short-H1-levelup-270.webp",
+        "540": "/media/head-of-irgendwas/short-H1-levelup-540.webp"
+      }
+    },
+    {
+      "slug": "head-of-irgendwas-h2-keks",
+      "name": "H2-keks",
+      "title": {
+        "de": "Der Praktikant ist Head of Keks 🍪 #headofirgendwas #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "releaseAt": "2027-01-16T18:00:00+01:00",
+      "thumb": {
+        "270": "/media/head-of-irgendwas/short-H2-keks-270.webp",
+        "540": "/media/head-of-irgendwas/short-H2-keks-540.webp"
+      }
+    },
+    {
+      "slug": "head-of-irgendwas-h3-wasserkopf",
+      "name": "H3-wasserkopf",
+      "title": {
+        "de": "Wasserkopf! Wasserkopf! 💦 #headofirgendwas #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "releaseAt": "2027-01-18T18:00:00+01:00",
+      "thumb": {
+        "270": "/media/head-of-irgendwas/short-H3-wasserkopf-270.webp",
+        "540": "/media/head-of-irgendwas/short-H3-wasserkopf-540.webp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "forever-in-prod",
+  "language": "en",
+  "releaseDate": "2027-01-08",
+  "releaseAt": "2027-01-08T18:00:00+01:00",
+  "youtube": null,
+  "spotify": null,
+  "de": {
+    "title": "Forever in prod",
+    "teaser": "Ein frisch gestochener Käfer wacht auf, frisst Tinte und lässt sich nicht mehr rückgängig machen. Kein Rollback, kein Undo: forever in prod.",
+    "text": "Samstag, die Nadel summt.\n\n**Forever in prod** ist ein Skate-Punk-Song über ein Tattoo, das lebt: Ein kleiner roter Käfer auf dem linken Handgelenk wacht auf, frisst Tinte wie einen Snack und arbeitet sich den Arm hoch. Das MOM-Herz zeigt plötzlich „NaN“, die Rose läuft schwarz voll, Rose und Totenkopf liefern sich einen Merge War, und die Schwalbe hinterlässt ein 404-Loch. Wegwischen hilft nicht, in den Logs steht nichts. It's alive. It's live.\n\nDas Video erzählt das in zwei Welten: in einem dunklen Tattoostudio im Look alter Skatevideos, mit Fischauge und Korn, und in einer gezeichneten Bleistift-und-Tusche-Welt auf seinem Arm, in der der rote Käfer die einzige Farbe ist. Die Tätowiererin liest in der Bridge trocken vom Ticket ab, von „lebendig“ steht da nichts, also out of scope. Am Ende malt er sich selbst auf den Arm, und aus dem Bug wird ein Feature.\n\nDas Video hat Claude Code mit coreslopper gebaut, einem Open-Source-Workflow für Musikvideos. Alles lief lokal in ComfyUI auf der eigenen Grafikkarte: Keyframes, Sets und Figuren mit Qwen-Image, Clips und Lip-Syncs mit Pika H3. Die gestochenen Lyrics, das Neonschild und der Stempel sind Remotion-Code. Cloud-Kosten: 0 $.\n\nSong: HemiSlop, erstellt mit Suno. Der Typ auf der Wartebank im Intro ist ein KI-Cameo des Künstlers. Bilder, Clips und Song sind KI-generiert.\n\nGeräusche der Post-Credits-Szene (Freesound): „city hum night 160505_00.wav“ von klankbeeld, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://freesound.org/people/klankbeeld/sounds/346658. Dazu CC0-Sounds: „Room Tone Office Quiet Distant Traffic.wav“ von mzui, „Fluorescent light fixture, buzz, clicks, noisy, lofi, 2011.wav“ von TRP, „female sigh [edit]“ von AbrahamMast.\n",
+    "quote": "Forever in prod, no rollback, no undo"
+  },
+  "en": null,
+  "thumb": {
+    "480": "/media/forever-in-prod/thumb-480.webp",
+    "960": "/media/forever-in-prod/thumb-960.webp",
+    "1600": "/media/forever-in-prod/thumb-1600.webp"
+  },
+  "og": "/media/forever-in-prod/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": "/media/forever-in-prod/loop-16x9.mp4",
+    "v": "/media/forever-in-prod/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "forever-in-prod-f1-chorus",
+      "name": "F1-chorus",
+      "title": {
+        "de": "No rollback, no undo. 🐞 #foreverinprod #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "releaseAt": "2027-01-08T18:00:00+01:00",
+      "thumb": {
+        "270": "/media/forever-in-prod/short-F1-chorus-270.webp",
+        "540": "/media/forever-in-prod/short-F1-chorus-540.webp"
+      }
+    },
+    {
+      "slug": "forever-in-prod-f2-ctrlz",
+      "name": "F2-ctrlz",
+      "title": {
+        "de": "That's out of scope. No Control Z. 🐞 #foreverinprod #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "releaseAt": "2027-01-09T18:00:00+01:00",
+      "thumb": {
+        "270": "/media/forever-in-prod/short-F2-ctrlz-270.webp",
+        "540": "/media/forever-in-prod/short-F2-ctrlz-540.webp"
+      }
+    },
+    {
+      "slug": "forever-in-prod-f3-feature",
+      "name": "F3-feature",
+      "title": {
+        "de": "It's not a bug, it's a feature. 🐞 #foreverinprod #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "releaseAt": "2027-01-11T18:00:00+01:00",
+      "thumb": {
+        "270": "/media/forever-in-prod/short-F3-feature-270.webp",
+        "540": "/media/forever-in-prod/short-F3-feature-540.webp"
+      }
+    }
+  ]
+}

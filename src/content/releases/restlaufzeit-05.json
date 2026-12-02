@@ -1,0 +1,30 @@
+{
+  "slug": "restlaufzeit-05",
+  "language": "de",
+  "releaseDate": "2027-01-01",
+  "releaseAt": "2027-01-01T18:00:00+01:00",
+  "youtube": null,
+  "spotify": null,
+  "de": {
+    "title": "Altstadt",
+    "teaser": "RESTLAUFZEIT, Folge 5: Die Löschfrist ist abgelaufen. Ilka watet mit ihrem selbstgebauten Tracker durch die geflutete Altstadt, wo es kein Netz gibt, und findet einen Monitor, auf dem Jonas online ist.",
+    "text": "Neu-Rhein, 2071. Derselbe Freitag nach Dienstschluss, Dämmerung, Regen am Fenster. Ilka lötet den letzten Draht in ihren selbstgebauten Tracker, ein ausgeschlachtetes altes Funkgerät mit grauem Klebeband. Das Handy neben ihr leuchtet auf, eine Push-Meldung von Perpetua: „Löschauftrag Merz, J. Frist abgelaufen. Vorgang an Abteilungsleitung.“ Sie sieht einmal hin. Dann schaltet sie den Tracker ein, das kleine grüne Display zuckt, und sie zieht die Kapuze hoch.\n\nDie leere S-Bahn fährt durch die Nacht bis zur letzten Station vor dem Wasser. „Endstation Rheinufer. Weiterfahrt in die Altstadt nicht möglich. Bitte alle aussteigen.“ Ilka steigt aus und watet knietief durch die geflutete Altstadt, zwischen alten Häusern mit Kerzen in den Fenstern. Hier unten gibt es kein Netz, keine Kameras und keinen, der zuständig ist. Der Tracker tickt schneller, bis er vor einem Haus mit offener Tür nur noch piept.\n\nIn der Wohnung steht das Wasser bis zu den Knien. Sie ruft einmal „Hallo?“, niemand antwortet. Auf dem Schreibtisch läuft ein alter Röhrenmonitor an einer Autobatterie, und auf dem Bildschirm ist ihr eigener Chat mit Jonas offen: „jonas_m – online“, darunter seine letzte Frage. Ilka schaltet den Tracker aus und fasst nichts an. In der Ecke des Schreibtischs dampft eine Tasse Tee, und die Kerzenflammen neigen sich zur Seite, als wäre gerade jemand gegangen.\n\nDeutscher Ton, englische Untertitel.\n\nSo entstand die Folge: gebaut mit Claude Code und dem Open-Source-Workflow coreslopper, komplett lokal in ComfyUI auf der eigenen Grafikkarte. Keyframes und Bild-Edits mit Qwen-Image Edit, Video-Clips mit Ton von Pika H3, die Stimmen von VoxCPM2, Geräusche und Atmo aus dem Ton der Clips und von Stable Audio. Pegelmeldung, Push, Chatfenster, Schnitt und Rendering: Remotion. Cloud-Kosten: 0 $. Alles ist KI-generiert, die Geschichte ist frei erfunden.\n",
+    "quote": "Hier unten gibt's kein Netz. Keine Kameras. Keinen, der zuständig ist."
+  },
+  "en": null,
+  "thumb": {
+    "480": "/media/restlaufzeit-05/thumb-480.webp",
+    "960": "/media/restlaufzeit-05/thumb-960.webp",
+    "1600": "/media/restlaufzeit-05/thumb-1600.webp"
+  },
+  "og": "/media/restlaufzeit-05/og.jpg",
+  "poster": {
+    "360": "/media/restlaufzeit-05/poster-360.webp",
+    "720": "/media/restlaufzeit-05/poster-720.webp"
+  },
+  "loop": {
+    "h": null,
+    "v": "/media/restlaufzeit-05/loop-9x16.mp4"
+  },
+  "shorts": []
+}
