@@ -1,0 +1,30 @@
+{
+  "slug": "restlaufzeit-06",
+  "language": "de",
+  "releaseDate": "2027-01-04",
+  "releaseAt": "2027-01-04T18:00:00+01:00",
+  "youtube": null,
+  "spotify": null,
+  "de": {
+    "title": "Ruth",
+    "teaser": "RESTLAUFZEIT, Folge 6: In der gefluteten Altstadt begrüßt Jonas Ilka von einem alten Röhrenmonitor. Und Ruth, bei der er untergekommen ist, stellt einen Kassettenrekorder auf den Tisch.",
+    "text": "Neu-Rhein, 2071. Dieselbe Nacht, dieselbe Sekunde. Ilka steht knietief im Wasser vor einem fremden Schreibtisch, der Tee dampft. Auf dem alten Röhrenmonitor schließt sich das Chatfenster, und ein Webcam-Bild springt an: Jonas, grün, mit schiefem Grinsen. „Hey. Du bist echt gekommen.“ Ilka schiebt die Kapuze zurück. „Du hast nicht geantwortet“, sagt er, und sie sucht nach einem Satz und findet keinen.\n\n„Der Tee ist für dich.“ Die Stimme kommt von hinten. Ruth, grauer Dutt, moosgrüne Strickjacke, hat auf sie gewartet. Sie nimmt das braune Tuch vom Stuhl und legt es über den Monitor wie über einen Vogelkäfig. „Och nee. Nicht wieder das Tuch“, sagt Jonas noch, dann geht das grüne Licht aus, und es bleiben nur die Kerzen. Er muss nicht alles hören und sehen.\n\nIlka sagt, dass sie ihn gelöscht hat. Ruth hat dreißig Jahre lang Stasi-Akten sortiert, sie weiß, was die aus Menschen machen, und weggeworfen wird da nichts. Dann stellt sie einen alten Kassettenrekorder auf den Tisch und drückt auf Play.\n\nSpäter in der Nacht sitzt Ilka allein in der S-Bahn. „Nächster Halt Hafentor. Ausstieg in Fahrtrichtung links.“ Die Ansage hat sie tausendmal gehört. Diesmal hebt sie den Kopf.\n\nDeutscher Ton, englische Untertitel.\n\nSo entstand die Folge: gebaut mit Claude Code und dem Open-Source-Workflow coreslopper, komplett lokal in ComfyUI auf der eigenen Grafikkarte. Keyframes und Bild-Edits mit Qwen-Image und Qwen-Image Edit, Video-Clips mit Ton und Lip-Sync von Pika H3, die Stimmen von VoxCPM2, Geräusche und Atmo aus dem Ton der Clips und von Stable Audio. Perpetua-Spot, Chatfenster, Schnitt und Rendering: Remotion. Cloud-Kosten: 0 $. Alles ist KI-generiert, die Geschichte ist frei erfunden.\n",
+    "quote": "Er muss nicht alles hören und sehen."
+  },
+  "en": null,
+  "thumb": {
+    "480": "/media/restlaufzeit-06/thumb-480.webp",
+    "960": "/media/restlaufzeit-06/thumb-960.webp",
+    "1600": "/media/restlaufzeit-06/thumb-1600.webp"
+  },
+  "og": "/media/restlaufzeit-06/og.jpg",
+  "poster": {
+    "360": "/media/restlaufzeit-06/poster-360.webp",
+    "720": "/media/restlaufzeit-06/poster-720.webp"
+  },
+  "loop": {
+    "h": null,
+    "v": "/media/restlaufzeit-06/loop-9x16.mp4"
+  },
+  "shorts": []
+}
