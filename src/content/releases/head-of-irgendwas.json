@@ -11,7 +11,12 @@
     "text": "Montag früh, Login, Level 1.\n\n**Head of Irgendwas** ist ein Dark-Chiptune-Song über Titel-Inflation: Jeder wird Head of irgendwas, niemand macht die Arbeit, und das Organigramm wächst Köpfe, bis die Firma im eigenen Wasserkopf ertrinkt. Der Praktikant ist Head of Keks, der Hausmeister Head of Klecks, die letzte Fachkraft geht mit einem Daumen hoch, und die Berater finden nach sechs Wochen: Uns fehlt noch ein Rang.\n\nDas Video erzählt das als helles 16-Bit-Jump-and-Run mit Titelbild, Passwort und Weltkarte. Die Spielfigur ist das „Prodigious Monster“ aus den Bergen von Zardana, nach einem echten Holzschnitt von 1655. Es springt durch Großraumbüro, Baustelle und Beratung, weicht Meeting-Einladungen und Anzug-Gegnern aus und haut in den Bonusräumen goldene Head-of-Visitenkarten aus den Druckerblöcken. Mit jeder wächst ihm ein Kopf und ein Arm mehr, aber keine Hand greift je nach etwas. Oben im HUD zählt TITEL hoch, OUTPUT bleibt bei 0 und flackert nur ab und zu hoffnungsvoll auf 1. Im Hintergrund hängt in jedem Level dasselbe WE-ARE-FAMILY-Poster und verfällt. Nach dem Bosskampf gegen die Hydra GmbH, deren Lebensleiste auf 999 % springt und die auf einem einzigen Bocksbein steht, steigt im Wasserwerk das Wasser, bis der Wasserkopf platzt und das Spiel zum Unterwasser-Level wird. Game over, Head of Nichts, und in der Highscore-Liste steht am Ende: Head of Aufräumen. Nach dem Abspann wirft jemand eine Münze ein.\n\nDas Video hat Claude Code mit coreslopper gebaut, einem Open-Source-Workflow für Musikvideos. Sprites, Hintergründe und Requisiten entstanden mit Qwen-Image lokal in ComfyUI, die Stimme der Ansagerin nach dem Abspann mit VoxCPM; jede Bewegung ist Remotion-Code, KI-Videoclips gibt es keine. Cloud-Kosten: 0 $.\n\nSong: HemiSlop, erstellt mit Suno. Song, Bilder, Figuren und Stimme sind KI-generiert.\n\nVorlage des Monsters: „A fantastic monster: a cyclops with multiple heads and arms and the legs of a goat, said to be found in Spain in 1655. Reproduction of a woodcut.“, Wellcome Collection, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://wellcomecollection.org/works/ytfp5vgv. Geräusche der Post-Credits-Szene (Freesound): „Coin into Slot.wav“ von tweeterdj, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), https://freesound.org/people/tweeterdj/sounds/29643; „cartoon pop or drip“ von AlaskaRobotics, CC0 1.0.\n",
     "quote": "Der Titel glänzt, die Arbeit blass"
   },
-  "en": null,
+  "en": {
+    "title": "Head of Irgendwas",
+    "teaser": "A monster from 1655 collects head-of cards in a 16-bit office instead of working. TITEL counts up, OUTPUT stays at 0, until the waterlogged head office bursts.",
+    "text": "Monday morning, login, level 1.\n\n**Head of Irgendwas** is a dark chiptune song about title inflation: everyone becomes head of something, nobody does the work, and the org chart keeps growing heads until the company drowns in its own waterlogged head office. The intern is Head of Snacks, the caretaker Head of Cracks, the last specialist leaves with a thumbs-up, and after six weeks the consultants conclude: we're still one rank short.\n\nThe video tells it as a bright 16-bit platformer with title screen, password and world map. The player character is the “Prodigious Monster” from the mountains of Zardana, based on a real woodcut from 1655. It jumps through open-plan office, building site and consultancy, dodges meeting invites and enemies in suits, and in the bonus rooms knocks golden head-of business cards out of the printer blocks. With every card it grows another head and another arm, but no hand ever reaches for anything. Up in the HUD, TITEL counts up, OUTPUT stays at 0 and only now and then flickers hopefully to 1. In the background of every level hangs the same WE ARE FAMILY poster, falling apart. After the boss fight against Hydra GmbH, whose health bar jumps to 999% and which stands on a single goat leg, the water rises in the waterworks until the waterlogged head office bursts and the game turns into an underwater level. Game over, Head of Nothing, and at the very end the high-score list reads: Head of Cleaning Up. After the credits, someone drops in a coin.\n\nClaude Code built the video with coreslopper, an open-source workflow for music videos. Sprites, backgrounds and props were made with Qwen-Image locally in ComfyUI, the announcer's voice after the credits with VoxCPM; every movement is Remotion code, there are no AI video clips. Cloud cost: $0.\n\nSong: HemiSlop, made with Suno. Song, images, characters and voice are AI-generated.\n\nSource of the monster: “A fantastic monster: a cyclops with multiple heads and arms and the legs of a goat, said to be found in Spain in 1655. Reproduction of a woodcut.”, Wellcome Collection, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://wellcomecollection.org/works/ytfp5vgv. Sounds in the post-credits scene (Freesound): “Coin into Slot.wav” by tweeterdj, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), https://freesound.org/people/tweeterdj/sounds/29643; “cartoon pop or drip” by AlaskaRobotics, CC0 1.0.\n",
+    "quote": "The title shines, the work's gone pale"
+  },
   "thumb": {
     "480": "/media/head-of-irgendwas/thumb-480.webp",
     "960": "/media/head-of-irgendwas/thumb-960.webp",
@@ -29,7 +34,7 @@
       "name": "H1-levelup",
       "title": {
         "de": "Der Titel glänzt, die Arbeit blass 🏆 #headofirgendwas #shorts",
-        "en": null
+        "en": "The title shines, the work's gone pale 🏆 #headofirgendwas #shorts"
       },
       "youtube": null,
       "releaseAt": "2027-01-15T18:00:00+01:00",
@@ -43,7 +48,7 @@
       "name": "H2-keks",
       "title": {
         "de": "Der Praktikant ist Head of Keks 🍪 #headofirgendwas #shorts",
-        "en": null
+        "en": "The intern is Head of Snacks 🍪 #headofirgendwas #shorts"
       },
       "youtube": null,
       "releaseAt": "2027-01-16T18:00:00+01:00",
@@ -57,7 +62,7 @@
       "name": "H3-wasserkopf",
       "title": {
         "de": "Wasserkopf! Wasserkopf! 💦 #headofirgendwas #shorts",
-        "en": null
+        "en": "Wasserkopf! Wasserkopf! (Bloated head office!) 💦 #headofirgendwas #shorts"
       },
       "youtube": null,
       "releaseAt": "2027-01-18T18:00:00+01:00",

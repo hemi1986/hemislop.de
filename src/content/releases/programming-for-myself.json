@@ -11,7 +11,12 @@
     "text": "Drei Uhr nachts, der Bildschirm ist seine Sonne.\n\n**Programming for myself** ist ein New-Wave-Punk-Song über einen Entwickler, der kein Team mehr braucht: Ein Prompt in Claude Max, und hinter ihm stehen zehn Mini-Coder. Wer braucht noch einen Projektmanager, wer ein Sprint Review? Bjørn sieht aus, als würde er Kirchen anzünden, mit Kutte und halber Corpse Paint, ist aber glücklich wie ein Golden Retriever und hoffnungslos in seinen Laptop verliebt.\n\nDas Video erzählt das in drei Welten: einem hellen Start-up-Loft, in dem das Ticket-Board in Flammen aufgeht, einem nebligen Black-Metal-Wald, in dem das Team-Offsite scheitert und die Product Ownerin auf dem 27-km-Rundweg verschwindet, und einem nächtlichen Open Air auf einer Waldlichtung, wo Bjørn mit einer KI-Band vor einem Circle Pit aus Programmierern spielt. Im Break friert alles ein, und der einzige genervte Mensch im Video, der Stage Manager, sagt ins Headset: „Das Meeting hätte auch 'ne Mail sein können.“ Dann gibt er das Zeichen für die Pyro.\n\nDas Video hat Claude Code mit coreslopper gebaut, einem Open-Source-Workflow für Musikvideos. Alles lief lokal in ComfyUI auf der eigenen Grafikkarte: Keyframes, Sets und Figuren mit Qwen-Image, Clips und Lip-Syncs mit Pika H3. Die Terminal-Lyrics, die LED-Wand und die Pop-ups sind Remotion-Code. Cloud-Kosten: 0 $.\n\nSong: HemiSlop, erstellt mit Suno. Der Stage Manager ist ein KI-Cameo des Künstlers. Bilder, Clips und Song sind KI-generiert.\n",
     "quote": "Oh-oh, I'm programming for myself"
   },
-  "en": null,
+  "en": {
+    "title": "Programming for myself",
+    "teaser": "A black-metal nerd with the temperament of a golden retriever replaces his team with ten AI agents, burns down the ticket board and plays with an AI band in a forest clearing.",
+    "text": "Three in the morning, the screen is his sun.\n\n**Programming for myself** is a new-wave punk song about a developer who no longer needs a team: one prompt in Claude Max, and ten mini coders line up behind him. Who still needs a project manager, who needs a sprint review? Bjørn looks like he burns down churches, with a battle vest and half-done corpse paint, but he's as happy as a golden retriever and hopelessly in love with his laptop.\n\nThe video tells it in three worlds: a bright start-up loft where the ticket board goes up in flames, a misty black-metal forest where the team offsite falls apart and the product owner vanishes on the 27 km loop trail, and a night-time open-air show in a forest clearing, where Bjørn plays with an AI band in front of a circle pit of programmers. In the break everything freezes, and the only annoyed human in the video, the stage manager, says into his headset: “That meeting could have been an email.” Then he gives the cue for the pyro.\n\nClaude Code built the video with coreslopper, an open-source workflow for music videos. Everything ran locally in ComfyUI on our own graphics card: keyframes, sets and characters with Qwen-Image, clips and lip syncs with Pika H3. The terminal lyrics, the LED wall and the pop-ups are Remotion code. Cloud cost: $0.\n\nSong: HemiSlop, made with Suno. The stage manager is an AI cameo of the artist. Images, clips and song are AI-generated.\n",
+    "quote": "Oh-oh, I'm programming for myself"
+  },
   "thumb": {
     "480": "/media/programming-for-myself/thumb-480.webp",
     "960": "/media/programming-for-myself/thumb-960.webp",
@@ -29,7 +34,7 @@
       "name": "P1-chorus",
       "title": {
         "de": "Who needs a project manager? 🔥 #programmingformyself #shorts",
-        "en": null
+        "en": "Who needs a project manager? 🔥 #programmingformyself #shorts"
       },
       "youtube": null,
       "releaseAt": "2026-12-25T18:00:00+01:00",
@@ -43,7 +48,7 @@
       "name": "P2-build",
       "title": {
         "de": "So I spun up ten again. 🤖 #programmingformyself #shorts",
-        "en": null
+        "en": "So I spun up ten again. 🤖 #programmingformyself #shorts"
       },
       "youtube": null,
       "releaseAt": "2026-12-26T18:00:00+01:00",
@@ -57,7 +62,7 @@
       "name": "P3-meeting",
       "title": {
         "de": "Das Meeting hätte auch 'ne Mail sein können. 📧 #programmingformyself #shorts",
-        "en": null
+        "en": "That meeting could have been an email. 📧 #programmingformyself #shorts"
       },
       "youtube": null,
       "releaseAt": "2026-12-28T18:00:00+01:00",
