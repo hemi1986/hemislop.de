@@ -1,7 +1,7 @@
 # Overlay zu den Release-Paketen (ADR 0001). Alles hier kennt coreslopper nicht.
 site:
   # Titel im Highlight. Leer lassen = neuestes veröffentlichtes Release.
-  highlight: nur-fuer-roboter
+  highlight: slopcore
 
   # Release-Slugs, die nicht auf der Seite erscheinen sollen
   hidden: []
