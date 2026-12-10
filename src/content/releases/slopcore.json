@@ -1,0 +1,75 @@
+{
+  "slug": "slopcore",
+  "language": "de",
+  "releaseDate": "2026-12-10",
+  "releaseAt": "2026-12-10T14:05:00+01:00",
+  "youtube": "PwoFUO4JY7g",
+  "spotify": null,
+  "de": {
+    "title": "Slopcore",
+    "teaser": "Ein Rave über KI-Slop um drei Uhr nachts: sechs Finger, Tests grün, Build rot, und am Ende wird die Welt hochgeladen.",
+    "text": "Renderversuch 01 läuft.\n\n**Slopcore** ist ein Rave über KI-Slop um drei Uhr nachts. Der Monitor brennt blau, ein Pferd wird zur Frau, sechs Finger winken aus dem Render, und die Grafikkarte heizt das ganze Haus. Die Tests sind grün, der Build ist rot, lass ihn glühn.\n\nDas Video ist selbst ein Renderversuch: Über allen Szenen läuft ein Mission-Control-HUD mit Telemetrie, Zählern und Tracking-Klammern. Es eskaliert vom Nerdzimmer über eine Party im Serverraum, ein Standup mit P(doom)-Umfrage und einen Walzer mit einem weinenden Roboter bis zu einem fahrerlosen Konvoi, der im Takt hüpft. Im Drop reißt das HUD auseinander, auf dem Dach wird die Welt in Pixeln hochgeladen, und am Ende steht ein Bluescreen: Speicher voll. Neustart.\n\nDas Video hat Claude Code mit coreslopper gebaut, einem Open-Source-Workflow für Musikvideos. Alles lief lokal in ComfyUI auf der eigenen Grafikkarte: Keyframes und Set-Plates mit Qwen-Image und Qwen-Image Edit, Clips, Kamerafahrten und Lip-Syncs mit Pika H3. Das HUD, die Lyrics und der Bluescreen sind Remotion-Code. Cloud-Kosten: 0 $.\n\nSong: HemiSlop, erstellt mit Suno. Hemi ist ein KI-Cameo des Künstlers. Bilder, Clips und Song sind KI-generiert.\n",
+    "quote": "Die Welt geht unter, wir rendern sie auf"
+  },
+  "en": {
+    "title": "Slopcore",
+    "teaser": "A rave about AI slop at three in the morning: six fingers, tests green, build red, and in the end the world gets uploaded.",
+    "text": "Render attempt 01 running.\n\n**Slopcore** is a rave about AI slop at three in the morning. The monitor burns blue, a horse turns into a woman, six fingers wave out of the render, and the graphics card heats the whole house. The tests are green, the build is red, let it glow.\n\nThe video is itself a render attempt: a mission-control HUD with telemetry, counters and tracking brackets runs over every scene. It escalates from a nerd's bedroom via a party in the server room, a standup with a P(doom) poll and a waltz with a crying robot to a driverless convoy bouncing to the beat. In the drop the HUD tears apart, on the rooftop the world is uploaded in pixels, and at the end there's a bluescreen: memory full. Restart.\n\nThe video was built by Claude Code with coreslopper, an open-source workflow for music videos. Everything ran locally in ComfyUI on my own graphics card: keyframes and set plates with Qwen-Image and Qwen-Image Edit, clips, camera moves and lip syncs with Pika H3. The HUD, the lyrics and the bluescreen are Remotion code. Cloud costs: $0.\n\nSong: HemiSlop, made with Suno. Hemi is an AI cameo of the artist. Images, clips and song are AI-generated.\n",
+    "quote": "The world goes down, we render it out"
+  },
+  "thumb": {
+    "480": "/media/slopcore/thumb-480.webp",
+    "960": "/media/slopcore/thumb-960.webp",
+    "1600": "/media/slopcore/thumb-1600.webp"
+  },
+  "og": "/media/slopcore/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": "/media/slopcore/loop-16x9.mp4",
+    "v": "/media/slopcore/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "slopcore-s1-finger",
+      "name": "S1-finger",
+      "title": {
+        "de": "Sechs Finger winken aus dem Render raus 🖐️ #aislop #shorts",
+        "en": "Six fingers waving out of the render 🖐️ #aislop #shorts"
+      },
+      "youtube": "F1WRMr54Uak",
+      "releaseAt": "2026-12-11T18:00:00+01:00",
+      "thumb": {
+        "270": "/media/slopcore/short-S1-finger-270.webp",
+        "540": "/media/slopcore/short-S1-finger-540.webp"
+      }
+    },
+    {
+      "slug": "slopcore-s2-slopcore",
+      "name": "S2-slopcore",
+      "title": {
+        "de": "Slopcore! P(doom) steigt, wir tanzen drauf 🕺 #slopcore #shorts",
+        "en": "Slopcore! P(doom) rising, we dance on top 🕺 #slopcore #shorts"
+      },
+      "youtube": "gXwR2CvxGII",
+      "releaseAt": "2026-12-12T18:00:00+01:00",
+      "thumb": {
+        "270": "/media/slopcore/short-S2-slopcore-270.webp",
+        "540": "/media/slopcore/short-S2-slopcore-540.webp"
+      }
+    },
+    {
+      "slug": "slopcore-s3-speicher",
+      "name": "S3-speicher",
+      "title": {
+        "de": "Der Speicher ist zu klein 💾 #vram #shorts",
+        "en": "Not enough memory 💾 #vram #shorts"
+      },
+      "youtube": "XIkFXULWr0o",
+      "releaseAt": "2026-12-17T18:00:00+01:00",
+      "thumb": {
+        "270": "/media/slopcore/short-S3-speicher-270.webp",
+        "540": "/media/slopcore/short-S3-speicher-540.webp"
+      }
+    }
+  ]
+}
