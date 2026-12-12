@@ -1,0 +1,35 @@
+{
+  "slug": "restlaufzeit-08",
+  "language": "de",
+  "releaseDate": "2027-01-10",
+  "releaseAt": "2027-01-10T18:00:00+01:00",
+  "youtube": null,
+  "spotify": null,
+  "de": {
+    "title": "Restlaufzeit",
+    "teaser": "RESTLAUFZEIT, Folge 8: Ilka steht in Halvorsens Büro ganz oben im Perpetua-Turm. Er dreht sich nicht um, aber er schiebt ihr etwas über den Schreibtisch.",
+    "text": "Neu-Rhein, 2071. „Perpetua. Wir geben Ihnen, was Sie wollen.“\n\nMontag, 8:10 Uhr. Der Perpetua-Turm steht im Nebel, auf der Hologrammfassade leuchtet „Bleib.“. Ganz oben, in einem großen, stillen Büro, regnet es gegen die Fensterwand. Ilka kommt unangemeldet herein, die Schultern noch nass. Halvorsen steht am Fenster, mit dem Rücken zu ihr, und dreht sich nicht um. „Frau Brandt. Der Vorgang Merz ist noch offen.“\n\n„Meine Mutter sagt die Haltestellen an.“ – „Ich weiß.“ Kein Leugnen, keine Entschuldigung. Sie zahlt seit sechs Jahren für ein Lächeln, sagt er, und das bekommt sie. Die Familien wollen jemanden, der lächelt und sich an nichts Schweres erinnert. Die Stadt will Stimmen, die nie krank werden. „Wir verkaufen niemandem etwas, das er nicht will, Frau Brandt.“ – „Ich will das nicht.“\n\nDann dreht er sich doch um. „Jeder Vertrag hat eine Restlaufzeit, Frau Brandt. Nur die Toten nicht.“ Eine Schublade, ein kleiner Schlüssel mit einem Lichtring, der über den weißen Tisch gleitet. Und zum ersten Mal in der Serie sagt Halvorsen „du“.\n\nDeutscher Ton, englische Untertitel.\n\nSo entstand die Folge: gebaut mit Claude Code und dem Open-Source-Workflow coreslopper, komplett lokal in ComfyUI auf der eigenen Grafikkarte. Keyframes und Bild-Edits mit Qwen-Image Edit, Video-Clips von Pika H3, die Stimmen von VoxCPM2, Geräusche und Atmo von Stable Audio. Perpetua-Spot, Titel, Schnitt und Rendering: Remotion. Cloud-Kosten: 0 $. Alles ist KI-generiert, die Geschichte ist frei erfunden.\n",
+    "quote": "Jeder Vertrag hat eine Restlaufzeit, Frau Brandt. Nur die Toten nicht."
+  },
+  "en": {
+    "title": "Remaining Term",
+    "teaser": "RESTLAUFZEIT, episode 8: Ilka stands in Halvorsen's office at the very top of the Perpetua Tower. He doesn't turn around, but he slides something across the desk to her.",
+    "text": "Neu-Rhein, 2071. “Perpetua. We give you what you want.”\n\nMonday, 08:10. The Perpetua Tower stands in the fog; on its hologram façade, “Stay.” glows. At the very top, in a large, silent office, rain beats against the glass wall. Ilka walks in unannounced, her shoulders still wet. Halvorsen stands at the window with his back to her and doesn't turn around. “Ms Brandt. The Merz matter is still open.”\n\n“My mother is announcing the stops.” – “I know.” No denial, no apology. She has been paying for a smile for six years, he says, and that is what she gets. The families want someone who smiles and remembers nothing hard. The city wants voices that never get sick. “We don't sell anyone anything they don't want, Ms Brandt.” – “I don't want this.”\n\nThen he does turn around. “Every contract has a remaining term, Ms Brandt. Except the dead.” A drawer, a small key with a ring of light, sliding across the white desk. And for the first time in the series, Halvorsen switches to the informal “du”.\n\nGerman audio, English subtitles.\n\nThis is how the episode was made: built with Claude Code and the open-source workflow coreslopper, entirely local in ComfyUI on our own graphics card. Keyframes and image edits with Qwen-Image Edit, video clips from Pika H3, voices by VoxCPM2, sound effects and ambience by Stable Audio. Perpetua ad, titles, editing and rendering: Remotion. Cloud cost: $0. Everything is AI-generated; the story is entirely fictional.\n",
+    "quote": "Every contract has a remaining term, Ms Brandt. Except the dead."
+  },
+  "thumb": {
+    "480": "/media/restlaufzeit-08/thumb-480.webp",
+    "960": "/media/restlaufzeit-08/thumb-960.webp",
+    "1600": "/media/restlaufzeit-08/thumb-1600.webp"
+  },
+  "og": "/media/restlaufzeit-08/og.jpg",
+  "poster": {
+    "360": "/media/restlaufzeit-08/poster-360.webp",
+    "720": "/media/restlaufzeit-08/poster-720.webp"
+  },
+  "loop": {
+    "h": null,
+    "v": "/media/restlaufzeit-08/loop-9x16.mp4"
+  },
+  "shorts": []
+}
