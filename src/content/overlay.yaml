@@ -4,7 +4,7 @@ site:
   highlight: slopcore
 
   # Release-Slugs, die nicht auf der Seite erscheinen sollen
-  hidden: [brownfield-pilot-01]  # Serie verworfen
+  hidden: []
 
   # Gehört zusammen (wird in beiden Richtungen angezeigt)
   related:

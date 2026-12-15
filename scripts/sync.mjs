@@ -3,11 +3,16 @@
 //   npm run sync                      liest aus $CORESLOPPER_VIDEOS (Standard: /mnt/d/coreslopper_videos)
 //   npm run sync -- --force           baut alle Bilder und Clips neu
 //
+// Projekte mit `distribution: internal` in coreslopper (project.yaml unter $CORESLOPPER_PROJECTS,
+// Standard: ~/development/ai_videos/coreslopper/projects) sind nicht öffentlich und werden übersprungen,
+// auch wenn im Quellordner noch ein altes Release-Paket liegt.
+//
 // Schreibt:
 //   src/content/releases/<slug>.json  normalisiertes Release-Paket (DE + optional EN)
 //   public/media/<slug>/…             WebP-Bilder in mehreren Größen, Loop-Clips (mp4, stumm)
 import fs from 'node:fs';
 import path from 'node:path';
+import os from 'node:os';
 import { execFileSync } from 'node:child_process';
 import sharp from 'sharp';
 import ffmpeg from 'ffmpeg-static';
@@ -17,6 +22,12 @@ const FORCE = process.argv.includes('--force');
 const OUT_JSON = 'src/content/releases';
 const OUT_MEDIA = 'public/media';
 const SUPPORTED_VERSION = 1;
+const PROJECTS = process.env.CORESLOPPER_PROJECTS ?? path.join(os.homedir(), 'development/ai_videos/coreslopper/projects');
+if (!fs.existsSync(PROJECTS)) console.warn(`sync: Projektordner fehlt: ${PROJECTS} – „nicht öffentlich“ (distribution: internal) kann nicht geprüft werden.`);
+const internal = (dir) => {
+  const f = path.join(PROJECTS, dir, 'project.yaml');
+  return fs.existsSync(f) && /^distribution:\s*internal\s*(#.*)?$/m.test(fs.readFileSync(f, 'utf8'));
+};
 
 if (!fs.existsSync(SRC)) {
   console.error(`sync: Quellordner fehlt: ${SRC}\n      Setze CORESLOPPER_VIDEOS oder hänge das Laufwerk ein.`);
@@ -104,8 +115,13 @@ for (const dir of fs.readdirSync(SRC).sort()) {
   const enFile = path.join(relDir, 'microsite', `${dir}.en.json`);
   const en = fs.existsSync(enFile) ? JSON.parse(fs.readFileSync(enFile, 'utf8')) : null;
   const slug = j.slug;
-  seen.add(slug);
   const media = path.join(OUT_MEDIA, slug);
+  if (internal(dir)) {
+    if (fs.existsSync(media)) fs.rmSync(media, { recursive: true });
+    console.log(`sync: ${slug} übersprungen (coreslopper: nicht öffentlich)`);
+    continue;
+  }
+  seen.add(slug);
   const cal = calendar(path.join(relDir, 'calendar.ics'));
 
   const thumbSrc = j.images?.thumbnail && path.join(relDir, j.images.thumbnail);
