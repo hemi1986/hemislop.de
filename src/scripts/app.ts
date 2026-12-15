@@ -120,7 +120,7 @@ function openAkte(slug: string, { push = true } = {}) {
           ${isSerie && x.seasons?.[0]?.episodes?.[0] ? `<button class="btn btn-p" data-swipe="${x.seasons[0].episodes[0].slug}">▶ ${esc(ui.watchFirst)}</button>` : ''}
           ${x.youtube && playable(x) ? `<a class="btn" href="https://www.youtube.com/watch?v=${x.youtube}" target="_blank" rel="noopener">${esc(ui.openYt)}</a>` : ''}
           ${x.spotify ? `<a class="btn" href="${esc(x.spotify)}" target="_blank" rel="noopener">${esc(ui.spotify)}</a>` : ''}
-          ${(x.links ?? []).map((l: any) => `<a class="btn" href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('')}
+          ${(upcoming(x) ? [] : x.links ?? []).map((l: any) => `<a class="btn" href="${esc(l.href)}"${String(l.href).startsWith('/') ? '' : ' target="_blank" rel="noopener"'}>${esc(l.label)}</a>`).join('')}
         </div>
         ${x.quote ? `<blockquote class="akte-quote">„${esc(x.quote)}“</blockquote>` : ''}
         ${x.germanOnly && ui.germanOnly ? `<p class="akte-note">${esc(ui.germanOnly)}</p>` : ''}

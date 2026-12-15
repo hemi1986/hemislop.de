@@ -55,6 +55,8 @@ const overlay = defineCollection({
     hidden: z.array(z.string()).default([]),
     related: z.record(z.string(), z.array(z.string())).default({}),
     subtitleEn: z.record(z.string(), z.string()).default({}),
+    // Zusätzliche Buttons in der Akte, z. B. ein Spiel zum Video. href mit / am Anfang bleibt im selben Tab.
+    links: z.record(z.string(), z.array(z.object({ de: z.string(), en: z.string(), href: z.object({ de: z.string(), en: z.string() }) }))).default({}),
   }),
 });
 

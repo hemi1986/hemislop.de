@@ -3,8 +3,8 @@ export const LANGS: Lang[] = ['de', 'en'];
 
 // Übersetzte Pfadsegmente. Slugs sind in beiden Sprachen gleich.
 export const PATHS = {
-  de: { home: '/', musikvideo: '/musikvideos/', serie: '/serien/', short: '/shorts/', about: '/ueber-hemislop', coreslopper: '/coreslopper', imprint: '/impressum', privacy: '/datenschutz' },
-  en: { home: '/en/', musikvideo: '/en/music-videos/', serie: '/en/series/', short: '/en/shorts/', about: '/en/about', coreslopper: '/en/coreslopper', imprint: '/impressum', privacy: '/datenschutz' },
+  de: { home: '/', musikvideo: '/musikvideos/', serie: '/serien/', short: '/shorts/', about: '/ueber-hemislop', coreslopper: '/coreslopper', imprint: '/impressum', privacy: '/datenschutz', flipper: '/flipper' },
+  en: { home: '/en/', musikvideo: '/en/music-videos/', serie: '/en/series/', short: '/en/shorts/', about: '/en/about', coreslopper: '/en/coreslopper', imprint: '/impressum', privacy: '/datenschutz', flipper: '/en/pinball' },
 } as const;
 
 export const UI = {

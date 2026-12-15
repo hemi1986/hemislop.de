@@ -10,6 +10,11 @@ site:
   related:
     nur-fuer-roboter: [seite-b]
 
+  # Zusätzliche Buttons in der Akte und im Highlight, sichtbar erst ab dem Release des Titels (href mit / bleibt im selben Tab)
+  links:
+    p-doom-1:
+      - { de: '🕹 Flipper spielen', en: '🕹 Play the pinball', href: { de: /flipper, en: /en/pinball } }
+
   # Englische Unterzeile für deutsche Songtitel (nur auf /en/)
   subtitleEn:
     trainiert-auf-euch: Trained on You

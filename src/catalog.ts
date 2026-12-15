@@ -29,7 +29,7 @@ export function releaseAt(date: string, time = SITE.releaseTime) {
 
 export async function getCatalog(lang: Lang) {
   const [releases, seriesCol, overlayCol] = await Promise.all([getCollection('releases'), getCollection('series'), getCollection('overlay')]);
-  const ov = overlayCol.find((o) => o.id === 'site')?.data ?? { highlight: undefined, hidden: [], related: {}, subtitleEn: {} };
+  const ov = overlayCol.find((o) => o.id === 'site')?.data ?? { highlight: undefined, hidden: [], related: {}, subtitleEn: {}, links: {} };
   const hidden = new Set(ov.hidden);
   const rel = new Map(releases.filter((r) => !hidden.has(r.data.slug)).map((r) => [r.data.slug, r.data]));
   const P = PATHS;
@@ -64,6 +64,7 @@ export async function getCatalog(lang: Lang) {
         releaseAt: s.releaseAt ?? at, origin: r.slug, originTitle: t.title, url: { de: P.de.short + s.slug, en: P.en.short + s.slug },
       })),
       related: relatedOf(r.slug),
+      ...(ov.links[r.slug] ? { links: ov.links[r.slug].map((l) => ({ label: l[lang], href: l.href[lang] })) } : {}),
       ...(ep ? { episode: ep.episode, season: ep.season } : {}),
     };
   };

@@ -1,0 +1,138 @@
+---
+// Spielbarer DOOM-Flipper aus „P(doom) = 1“ (Gimmick zum Release). Backglass mit vier Anzeigefenstern
+// wie im Video, darunter das Spielfeld als Canvas (src/scripts/pinball.ts).
+import Base from '../layouts/Base.astro';
+import Socials from './Socials.astro';
+import { PATHS, UI, other, type Lang } from '../i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = UI[lang];
+const P = PATHS[lang];
+const video = `${P.musikvideo}p-doom-1`;
+
+const TXT = {
+  de: {
+    title: 'Der DOOM-Flipper',
+    description: 'Spiel den Flipper aus dem Musikvideo „P(doom) = 1“ von HemiSlop: Bumper, TILT, GAME OVER. Die Welt geht trotzdem unter.',
+    kicker: 'Aus dem Video P(doom) = 1',
+    artAlt: 'Backglass: Atompilz über der Stadt, darüber DOOM',
+    windows: ['Score', 'Ball', 'P(doom)', 'Views'],
+    tilt: 'TILT', over: 'GAME OVER', match: 'MATCH 00',
+    startBtn: 'Münze einwerfen',
+    nudge: 'Schubsen',
+    sound: 'Ton an/aus',
+    toVideo: 'Zum Video',
+    help: [
+      ['← / A', 'linker Flipper'],
+      ['→ / L', 'rechter Flipper'],
+      ['Leertaste halten', 'Kugel abschießen'],
+      ['↑ / T', 'schubsen (Vorsicht: TILT)'],
+      ['Enter', 'neues Spiel'],
+    ],
+    helpTouch: 'Links tippen: linker Flipper. Rechts tippen: rechter Flipper. Liegt die Kugel in der Gasse, rechts halten und loslassen.',
+    rules: 'Jeder Treffer treibt P(doom) nach oben. Bei 1 geht die Welt unter, die Band kommt, alles zählt doppelt. Am Ende steht trotzdem GAME OVER.',
+    game: {
+      pressStart: 'MÜNZE EINWERFEN',
+      ball: 'KUGEL', launch: 'LEERTASTE HALTEN',
+      bumper: ['TRANSFORMER TRÄUMEN', 'DIE GRAFIKKARTE GLÜHT', 'NODES IN REIH UND GLIED', 'NÄCHSTER HIT GEBRÜHT', 'PROMPT NACHGESCHÄRFT', 'DREI UHR NACHTS'],
+      agi: 'AGI: %', agiDone: 'AGI ERREICHT (ANGEBLICH)', vram: 'VRAM: %', oom: 'OUT OF MEMORY', render: 'RENDER LÄUFT',
+      views: '1 VIEW · DAS WARST DU', viewsAgain: '% VIEWS · ALLE VON DIR',
+      drain: ['NULL KLICKS', 'KEINER HÖRT MEIN LIED', 'RENDER ABGEBROCHEN', 'ALGORITHMUS SAGT NEIN'],
+      tilt: 'TILT! TILT!', danger: 'VORSICHT', doom: 'P(DOOM) = 1', band: 'DIE BAND IST DA · MULTIBALL', bonus: 'BONUS',
+      over: 'GAME OVER · MATCH 00', high: 'HIGHSCORE', newHigh: 'NEUER HIGHSCORE', stuck: 'KUGEL HÄNGT · SCHUBS',
+      apron: ['3 KUGELN · 1 WELT', 'MATCH 00 = GAME OVER'],
+    },
+  },
+  en: {
+    title: 'The DOOM pinball',
+    description: 'Play the pinball machine from the HemiSlop music video “P(doom) = 1”: bumpers, TILT, GAME OVER. The world ends anyway.',
+    kicker: 'From the video P(doom) = 1',
+    artAlt: 'Backglass: a mushroom cloud over the city, DOOM above it',
+    windows: ['Score', 'Ball', 'P(doom)', 'Views'],
+    tilt: 'TILT', over: 'GAME OVER', match: 'MATCH 00',
+    startBtn: 'Insert coin',
+    nudge: 'Nudge',
+    sound: 'Sound on/off',
+    toVideo: 'Watch the video',
+    help: [
+      ['← / A', 'left flipper'],
+      ['→ / L', 'right flipper'],
+      ['hold Space', 'launch the ball'],
+      ['↑ / T', 'nudge (careful: TILT)'],
+      ['Enter', 'new game'],
+    ],
+    helpTouch: 'Tap left: left flipper. Tap right: right flipper. With the ball in the shooter lane, hold right and let go.',
+    rules: 'Every hit pushes P(doom) up. At 1 the world ends, the band shows up, everything scores double. It still ends in GAME OVER.',
+    game: {
+      pressStart: 'INSERT COIN',
+      ball: 'BALL', launch: 'HOLD SPACE',
+      bumper: ['TRANSFORMERS DREAMING', 'THE GPU IS GLOWING', 'NODES ALL IN A ROW', 'NEXT HIT BREWED', 'PROMPT SHARPENED', 'THREE IN THE MORNING'],
+      agi: 'AGI: %', agiDone: 'AGI ACHIEVED (ALLEGEDLY)', vram: 'VRAM: %', oom: 'OUT OF MEMORY', render: 'RENDERING',
+      views: '1 VIEW · THAT WAS YOU', viewsAgain: '% VIEWS · ALL OF THEM YOU',
+      drain: ['ZERO CLICKS', 'NOBODY HEARS MY SONG', 'RENDER ABORTED', 'THE ALGORITHM SAYS NO'],
+      tilt: 'TILT! TILT!', danger: 'DANGER', doom: 'P(DOOM) = 1', band: 'THE BAND IS HERE · MULTIBALL', bonus: 'BONUS',
+      over: 'GAME OVER · MATCH 00', high: 'HIGH SCORE', newHigh: 'NEW HIGH SCORE', stuck: 'BALL STUCK · NUDGE',
+      apron: ['3 BALLS · 1 WORLD', 'MATCH 00 = GAME OVER'],
+    },
+  },
+}[lang];
+const alternates = { de: PATHS.de.flipper, en: PATHS.en.flipper };
+---
+<Base lang={lang} title={TXT.title} description={TXT.description} og="/games/doom/og.jpg" alternates={alternates}>
+  <div class="pb" data-pinball data-text={JSON.stringify(TXT.game)} data-art="/games/doom/playfield.webp">
+    <header class="top pb-top">
+      <a class="top-wm" href={P.home} aria-label="HemiSlop – Startseite"><img src="/brand/wordmark.webp" alt="HemiSlop" width="480" height="171" /></a>
+      <span class="pb-crumb"><a href={video}>P(doom) = 1</a> / {TXT.title}</span>
+      <Socials class="top-soc" />
+      <button class="top-lang pb-mute" data-mute aria-label={TXT.sound} aria-pressed="true">🔊</button>
+      <a class="top-lang" href={PATHS[other(lang)].flipper} hreflang={other(lang)} lang={other(lang)}>{t.otherLang}</a>
+    </header>
+
+    <main class="pb-stage">
+      <section class="pb-head" aria-label="Backglass">
+        <div class="pb-glass">
+          <img class="pb-art" src="/games/doom/backglass.webp" alt={TXT.artAlt} width="1024" height="1004" />
+          <div class="pb-fire" aria-hidden="true"></div>
+          <div class="pb-lit pb-lit-tilt" aria-hidden="true">{TXT.tilt}</div>
+          <div class="pb-lit pb-lit-over" aria-hidden="true">{TXT.over}</div>
+          <div class="pb-lit pb-lit-match" aria-hidden="true">{TXT.match}</div>
+        </div>
+        <div class="pb-windows" role="status" aria-live="off">
+          <div><span>{TXT.windows[0]}</span><b data-score>000000</b></div>
+          <div><span>{TXT.windows[1]}</span><b data-ballno>-</b></div>
+          <div><span>{TXT.windows[2]}</span><b data-pdoom>0.05</b></div>
+          <div><span>{TXT.windows[3]}</span><b data-views>0</b></div>
+        </div>
+        <p class="pb-ticker" data-ticker aria-live="polite"></p>
+      </section>
+
+      <section class="pb-cab" aria-label={TXT.title}>
+        <div class="pb-table" data-touch>
+          <canvas class="pb-canvas" width="540" height="1000" aria-label={TXT.title}></canvas>
+          <div class="pb-start">
+            <button class="btn btn-p" data-start>{TXT.startBtn} ▶</button>
+          </div>
+        </div>
+        <div class="pb-bar" aria-hidden="true"></div>
+        <button class="btn btn-small pb-nudge" data-nudge>⇄ {TXT.nudge}</button>
+      </section>
+
+      <aside class="pb-help">
+        <div class="hl-kicker"><span class="dot"></span>{TXT.kicker}</div>
+        <h1>{TXT.title}</h1>
+        <p>{TXT.rules}</p>
+        <dl class="pb-keys">{TXT.help.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+        <p class="pb-touchhelp">{TXT.helpTouch}</p>
+        <a class="btn" href={video}>▶ {TXT.toVideo}</a>
+      </aside>
+    </main>
+
+    <footer class="pb-foot">
+      <a href={P.imprint}>{t.imprint}</a> · <a href={P.privacy}>{t.privacy}</a> · {t.footerNote}
+    </footer>
+  </div>
+  <script>
+    import '../scripts/pinball';
+  </script>
+</Base>
