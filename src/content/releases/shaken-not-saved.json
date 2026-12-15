@@ -1,0 +1,56 @@
+{
+  "slug": "shaken-not-saved",
+  "language": "en",
+  "releaseDate": "2027-01-22",
+  "releaseAt": "2027-01-22T18:00:00+01:00",
+  "youtube": null,
+  "spotify": null,
+  "de": {
+    "title": "Shaken, Not Saved",
+    "teaser": "The last night at Station Zero: the sun goes supernova in twenty minutes, an android bartender sings, and nobody pays.",
+    "text": "Leave your blaster at the door, sugar, take a stool.\n\n**Shaken, Not Saved** is an electro-swing song about the last night in the sleaziest bar in the universe. Station Zero hangs above a dying sun that goes supernova in twenty minutes. Nobody flees. Bounty hunters, corporate sharks, asteroid miners, a soldier, and a three-eyed alien in velvet drink through the end of the world, while Nova, an android bartender with chrome hands and acid-green eyes, sings them toward last call.\n\nThe company bought every star and sold everyone the dark, the cloud ran out of cooling, and the payment terminal only says ECONOMY NOT FOUND, so the guests pay with beer coasters. The countdown hangs over the counter for everyone to see, and everyone ignores it. In the bridge Nova explains the tab: it died with the bank, the bank died with the planet. Then the countdown runs out, the sun and a pinball jackpot go off in the same frame, gravity quits, and the party floats on until the last glass shatters.\n\nThe video was directed by Claude Code with coreslopper, an open-source workflow for music videos. Every keyframe, clip, camera move, and lip-sync shot was generated locally in ComfyUI (Ideogram 4.6, Qwen Image 2.1 Edit, MiniMax H3 with Pika Flex) and assembled and rendered with Remotion on one machine, for $0 in cloud costs. HemiSlop has a cameo at the pinball machine that will not cooperate.\n\nSong: HemiSlop, made with Suno. Images, clips, and the song are AI-generated.\n",
+    "quote": "Shaken, not saved. Drink it down, it's the final day"
+  },
+  "en": null,
+  "thumb": {
+    "480": "/media/shaken-not-saved/thumb-480.webp",
+    "960": "/media/shaken-not-saved/thumb-960.webp",
+    "1600": "/media/shaken-not-saved/thumb-1600.webp"
+  },
+  "og": "/media/shaken-not-saved/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": "/media/shaken-not-saved/loop-16x9.mp4",
+    "v": "/media/shaken-not-saved/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "shaken-not-saved-s2-tab",
+      "name": "S2-tab",
+      "title": {
+        "de": "Your tab? Oh, darling... 🍸 #electroswing #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "releaseAt": "2027-01-22T18:00:00+01:00",
+      "thumb": {
+        "270": "/media/shaken-not-saved/short-S2-tab-270.webp",
+        "540": "/media/shaken-not-saved/short-S2-tab-540.webp"
+      }
+    },
+    {
+      "slug": "shaken-not-saved-s3-countdown",
+      "name": "S3-countdown",
+      "title": {
+        "de": "Four, three, two... 💥 #electroswing #shorts",
+        "en": null
+      },
+      "youtube": null,
+      "releaseAt": "2027-01-23T18:00:00+01:00",
+      "thumb": {
+        "270": "/media/shaken-not-saved/short-S3-countdown-270.webp",
+        "540": "/media/shaken-not-saved/short-S3-countdown-540.webp"
+      }
+    }
+  ]
+}
