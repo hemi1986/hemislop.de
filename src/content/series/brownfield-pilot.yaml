@@ -1,0 +1,10 @@
+title: Brownfield Pilot
+vertical: false
+de:
+  teaser: Ein KI-Agent (Claude Code) löst echte Aufgaben in gewachsenen Codebasen, und ich schaue ihm am Terminal auf die Finger. Jede Folge beruht auf der Aufzeichnung eines echten Laufs.
+en:
+  teaser: An AI agent (Claude Code) solves real tasks in grown codebases, and I watch its every move at the terminal. Every episode is based on the recording of a real run.
+seasons:
+  - n: 1
+    episodes: [brownfield-pilot-01]
+related: []

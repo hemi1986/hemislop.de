@@ -69,6 +69,10 @@ export async function getCatalog(lang: Lang) {
     };
   };
 
+  // Sicherung: Ein Slug wie "<serie>-08" ohne Eintrag in src/content/series/*.yaml würde sonst still als Musikvideo erscheinen.
+  const stray = [...rel.keys()].filter((s) => /-\d{2}$/.test(s) && !episodeOf.has(s));
+  if (stray.length) throw new Error(`Folgen ohne Serie (in src/content/series/*.yaml eintragen): ${stray.join(', ')}`);
+
   const musicVideos = [...rel.values()].filter((r) => !episodeOf.has(r.slug)).map((r) => fromRelease(r, 'musikvideo'));
 
   const series: Title[] = seriesCol.map((s) => {
