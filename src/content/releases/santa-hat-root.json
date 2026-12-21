@@ -1,0 +1,75 @@
+{
+  "slug": "santa-hat-root",
+  "language": "de",
+  "releaseDate": "2026-12-24",
+  "releaseAt": "2026-12-24T18:00:00+01:00",
+  "youtube": "lBW916-1JxM",
+  "spotify": null,
+  "de": {
+    "title": "Santa hat Root",
+    "teaser": "Ein Eurodance-Weihnachtslied über Überwachungskapitalismus: Santa hat Root, weil wir ihm die Tür selbst aufgemacht haben.",
+    "text": "**Santa hat Root** ist ein Eurodance-Weihnachtslied über Geräte, die wir uns selbst unter den Baum legen.\n\nEine Familie feiert Weihnachten. Die Tochter schreibt ihren Wunschzettel, Oma spricht mit ihrer Lampe, die Puppe unterm Baum guckt ein bisschen zu genau hin, und Papa schnarcht. Santa lächelt die ganze Zeit freundlich. Hinter den Türchen seines Adventskalenders: die Wohnzimmer seiner Kunden. In der Datenlabel-Abteilung stempelt die Elfe Alexis Kinderfotos mit eins und zwei, Rentier Neun fährt seit gestern im Kreis durch Halle drei, und ein Vater ohne Sendungsnummer bekommt am Schalter nur ein „Kein Treffer“.\n\nRefrain für Refrain kippt das Fest von Gold und Rosa über Grün bis in kaltes Monitorblau. Niemand ist eingebrochen. Wir haben die Wanze bezahlt, und die Schleife war so fein. Ein paar Pop-ups sind echte Fakten, von der Schneekugel bis zu den 2,2 Milliarden Menschen ohne Internet; alle anderen sind Gags.\n\nDas Video hat Claude Code mit coreslopper inszeniert, einem Open-Source-Workflow für Musikvideos. Jedes Keyframe, jeder Clip und jede Lip-Sync-Einstellung entstand lokal in ComfyUI (Qwen Image, MiniMax H3 Image, MiniMax H3 Max, Pika) und wurde mit Remotion auf einem Rechner geschnitten und gerendert, für 0 $ Cloud-Kosten. HemiSlop hat einen Cameo im Kontrollraum.\n\nSong: HemiSlop, gemacht mit Suno. Bilder, Clips und Song sind KI-generiert.\n",
+    "quote": "Santa hat Root, er sieht, was ihr tut"
+  },
+  "en": {
+    "title": "Santa hat Root",
+    "teaser": "A Eurodance Christmas song about surveillance capitalism: Santa has root because we opened the door for him ourselves.",
+    "text": "**Santa hat Root** is a Eurodance Christmas song about devices we put under the tree ourselves.\n\nA family celebrates Christmas. The daughter writes her wish list, Grandma talks to her lamp, the doll under the tree watches a little too closely, and Dad snores. Santa smiles kindly the whole time. Behind the doors of his Advent calendar: his customers' living rooms. In the data-labelling department, Alexis the elf stamps children's photos with one and two, Reindeer Nine has been driving in circles through Hall Three since yesterday, and a father without a tracking number gets nothing at the counter but a \"No match\".\n\nChorus by chorus the holiday tips from gold and pink through green into cold monitor blue. Nobody broke in. We paid for the bug, and the bow was so pretty. A few of the pop-ups are real facts, from the snow globe to the 2.2 billion people without internet; all the others are gags.\n\nClaude Code directed the video with coreslopper, an open-source workflow for music videos. Every keyframe, every clip and every lip-sync shot was made locally in ComfyUI (Qwen Image, MiniMax H3 Image, MiniMax H3 Max, Pika) and edited and rendered with Remotion on one machine, for $0 in cloud costs. HemiSlop has a cameo in the control room.\n\nSong: HemiSlop, made with Suno. Images, clips and song are AI-generated.\n",
+    "quote": "Santa has root, he sees what you do"
+  },
+  "thumb": {
+    "480": "/media/santa-hat-root/thumb-480.webp",
+    "960": "/media/santa-hat-root/thumb-960.webp",
+    "1600": "/media/santa-hat-root/thumb-1600.webp"
+  },
+  "og": "/media/santa-hat-root/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": "/media/santa-hat-root/loop-16x9.mp4",
+    "v": "/media/santa-hat-root/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "santa-hat-root-s1-root",
+      "name": "S1-root",
+      "title": {
+        "de": "Santa hat Root 🎅 #Weihnachten #shorts",
+        "en": "Santa has root 🎅 #Weihnachten #shorts"
+      },
+      "youtube": "Cef-ARM5kso",
+      "releaseAt": "2026-12-24T18:00:00+01:00",
+      "thumb": {
+        "270": "/media/santa-hat-root/short-S1-root-270.webp",
+        "540": "/media/santa-hat-root/short-S1-root-540.webp"
+      }
+    },
+    {
+      "slug": "santa-hat-root-s2-labeln",
+      "name": "S2-labeln",
+      "title": {
+        "de": "Elfen labeln unsre Kinder 🧝 #Weihnachten #shorts",
+        "en": "Elves are labelling our kids 🧝 #Weihnachten #shorts"
+      },
+      "youtube": "Ao2UAJYxTQQ",
+      "releaseAt": "2026-12-27T18:00:00+01:00",
+      "thumb": {
+        "270": "/media/santa-hat-root/short-S2-labeln-270.webp",
+        "540": "/media/santa-hat-root/short-S2-labeln-540.webp"
+      }
+    },
+    {
+      "slug": "santa-hat-root-s3-puppe",
+      "name": "S3-puppe",
+      "title": {
+        "de": "Unterm Baum liegt eine Puppe 🎁 #Weihnachten #shorts",
+        "en": "There's a doll beneath the tree 🎁 #Weihnachten #shorts"
+      },
+      "youtube": "Nq_IMXPtEBw",
+      "releaseAt": "2026-12-29T18:00:00+01:00",
+      "thumb": {
+        "270": "/media/santa-hat-root/short-S3-puppe-270.webp",
+        "540": "/media/santa-hat-root/short-S3-puppe-540.webp"
+      }
+    }
+  ]
+}
