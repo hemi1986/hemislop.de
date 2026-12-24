@@ -1,0 +1,75 @@
+{
+  "slug": "german-slopcore-angst",
+  "language": "en",
+  "releaseDate": "2027-01-29",
+  "releaseAt": "2027-01-29T18:00:00+01:00",
+  "youtube": null,
+  "spotify": null,
+  "de": {
+    "title": "German Slopcore Angst",
+    "teaser": "Hard Techno über die Angst vor KI: Deutschland macht das Tor zu, aber das grüne Licht ist schon drin.",
+    "text": "**German Slopcore Angst** ist Hard Techno über einen sehr deutschen Reflex: Etwas Neues kommt, und das Tor geht zu.\n\nDas Video beginnt in einem kalten, leeren Deutschland: Autobahn, Tagebau, das Amt für Angst. Am Horizont pulsiert ein grünes Licht, und es breitet sich aus wie ein Virus. Es läuft über Stromleitungen, weckt Maschinen und sitzt irgendwann neben dem Sessel im Wohnzimmer. Hans verliert erst den Beruf und dann den Verstand: Sein Kopf klappt auf wie ein Ordner, und heraus fliegt eine Motte.\n\nDie Bridge nimmt die Angst ernst. Ja, dein Job kann weg sein. Dann kippt der Refrain von „wie du bangst“ zu „wie du tanzt“, HemiSlop fegt als Hausmeister die leere Halle, und Alexis stellt die Frage, die jeder kennt: Ist das Kunst? Oder kann das weg? Der letzte Drop ist die Antwort: ein ganzes Land aus Kabeln, Kameras und Roboterarmen.\n\nDas Video hat Claude Code mit coreslopper gebaut, einem Open-Source-Workflow für Musikvideos. Bilder und Clips entstanden lokal in ComfyUI (Qwen Image, Ideogram, MiniMax H3 Max), die 3D-Sets in Meridian, Schrift und Schnitt in Remotion, für 0 $ Cloud-Kosten.\n\nSatire. Song, Figuren und Clips sind KI-generiert, einige kurze Nachrichtenausschnitte sind echte Fernsehbilder. Das Video enthält Stroboskoplicht.\n",
+    "quote": "Guck mal, wie du tanzt"
+  },
+  "en": {
+    "title": "German Slopcore Angst",
+    "teaser": "Hard techno about the fear of AI: Germany shuts the gate, but the green light is already inside.",
+    "text": "**German Slopcore Angst** is hard techno about a very German reflex: something new arrives, and the gate goes down.\n\nThe video opens in a cold, empty Germany: autobahn, open-cast mine, the Amt für Angst (Office of Fear). On the horizon a green light pulses, and it spreads like a virus. It runs along power lines, wakes up machines and at some point is sitting next to the armchair in the living room. Hans loses first his job and then his mind: his head flips open like a folder, and out flies a moth.\n\nThe bridge takes the fear seriously. Yes, your job may be gone. Then the chorus tips from “how you fear” to “how you dance”, HemiSlop sweeps the empty hall as the caretaker, and Alexis asks the question every German knows: Is this art, or can it go? The final drop is the answer: a whole country made of cables, cameras and robot arms.\n\nClaude Code built the video with coreslopper, an open-source workflow for music videos. Images and clips were made locally in ComfyUI (Qwen Image, Ideogram, MiniMax H3 Max), the 3D sets in Meridian, type and editing in Remotion, for $0 in cloud costs.\n\nSatire. Song, characters and clips are AI-generated; some short news excerpts are real television footage. The video contains strobe lighting.\n",
+    "quote": "Look at how you dance"
+  },
+  "thumb": {
+    "480": "/media/german-slopcore-angst/thumb-480.webp",
+    "960": "/media/german-slopcore-angst/thumb-960.webp",
+    "1600": "/media/german-slopcore-angst/thumb-1600.webp"
+  },
+  "og": "/media/german-slopcore-angst/og.jpg",
+  "poster": null,
+  "loop": {
+    "h": "/media/german-slopcore-angst/loop-16x9.mp4",
+    "v": "/media/german-slopcore-angst/loop-9x16.mp4"
+  },
+  "shorts": [
+    {
+      "slug": "german-slopcore-angst-g1-angst",
+      "name": "G1-angst",
+      "title": {
+        "de": "German Slopcore Angst 😱 #Techno #shorts",
+        "en": "German Slopcore Angst 😱 #Techno #shorts"
+      },
+      "youtube": null,
+      "releaseAt": "2027-01-29T18:00:00+01:00",
+      "thumb": {
+        "270": "/media/german-slopcore-angst/short-G1-angst-270.webp",
+        "540": "/media/german-slopcore-angst/short-G1-angst-540.webp"
+      }
+    },
+    {
+      "slug": "german-slopcore-angst-g2-verstand",
+      "name": "G2-verstand",
+      "title": {
+        "de": "They took my Verstand 🗂️ #GermanAngst #shorts",
+        "en": "They took my Verstand (mind) 🗂️ #GermanAngst #shorts"
+      },
+      "youtube": null,
+      "releaseAt": "2027-01-30T18:00:00+01:00",
+      "thumb": {
+        "270": "/media/german-slopcore-angst/short-G2-verstand-270.webp",
+        "540": "/media/german-slopcore-angst/short-G2-verstand-540.webp"
+      }
+    },
+    {
+      "slug": "german-slopcore-angst-g3-kunst",
+      "name": "G3-kunst",
+      "title": {
+        "de": "Ist das Kunst? Oder kann das weg? 🧹 #Techno #shorts",
+        "en": "Is this art? Or can it go? 🧹 #Techno #shorts"
+      },
+      "youtube": null,
+      "releaseAt": "2027-02-01T18:00:00+01:00",
+      "thumb": {
+        "270": "/media/german-slopcore-angst/short-G3-kunst-270.webp",
+        "540": "/media/german-slopcore-angst/short-G3-kunst-540.webp"
+      }
+    }
+  ]
+}

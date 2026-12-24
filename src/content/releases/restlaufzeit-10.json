@@ -1,0 +1,35 @@
+{
+  "slug": "restlaufzeit-10",
+  "language": "de",
+  "releaseDate": "2027-01-12",
+  "releaseAt": "2027-01-12T18:00:00+01:00",
+  "youtube": null,
+  "spotify": null,
+  "de": {
+    "title": "Abmeldung",
+    "teaser": "RESTLAUFZEIT, Folge 10: Jonas ruft Ilka nachts in der S-Bahn an und meldet sich ab. Wohin, sagt er nicht. Dann kommt die Durchsage für Hafentor.",
+    "text": "Neu-Rhein, 2071. „Perpetua. Weil Abschied keine –“ Weiter kommt der Spot diesmal nicht.\n\nDieselbe Nacht, die geflutete Altstadt. Der Holzstuhl vor dem alten Röhrenmonitor ist leer. Ruth schiebt ein altes Netzwerkkabel in den Rechner, und ihre Hände bleiben noch einen Moment auf dem Gehäuse liegen.\n\nDienstag, 0:20 Uhr. Ilka sitzt allein in der S-Bahn, nass vom Regen, und zwischen den Fingern ihrer linken Faust leuchtet der Schlüssel. Dann ruft Jonas an. „Hey. Du bist einfach gegangen.“ – „Ich wusste keine Antwort.“ – „Musst du auch nicht.“ Den Schlüssel soll sie behalten. Er sei mal kurz afk, sagt er. „Wohin?“ Da grinst er nur.\n\nNächster Halt Hafentor. Ausstieg in Fahrtrichtung links. Bisher ist Ilka daran immer vorbeigefahren.\n\nDeutscher Ton, englische Untertitel.\n\nSo entstand die Folge: gebaut mit Claude Code und dem Open-Source-Workflow coreslopper, komplett lokal in ComfyUI auf der eigenen Grafikkarte. Keyframes und Bild-Edits mit Qwen-Image Edit und Ideogram 4.6, Video-Clips und Lip-Sync von MiniMax H3 Max, die Stimmen von VoxCPM2, Geräusche und Atmo von Stable Audio. Perpetua-Spot, Titel, Handy-Oberfläche, Schnitt und Rendering: Remotion. Cloud-Kosten: 0 $. Alles ist KI-generiert, die Geschichte ist frei erfunden.\n",
+    "quote": "Mach's gut, Ilka."
+  },
+  "en": {
+    "title": "Logging Off",
+    "teaser": "RESTLAUFZEIT, episode 10: Jonas calls Ilka on the S-Bahn at night and logs off. He doesn't say where he's going. Then comes the announcement for Hafentor.",
+    "text": "Neu-Rhein, 2071. “Perpetua. Because goodbye is no –” That is as far as the ad gets this time.\n\nThe same night, the flooded Old Town. The wooden chair in front of the old CRT monitor is empty. Ruth pushes an old network cable into the computer, and her hands rest on the case a moment longer.\n\nTuesday, 00:20. Ilka sits alone on the S-Bahn, wet from the rain, the key glowing between the fingers of her left fist. Then Jonas calls. “Hey. You just left.” – “I didn't have an answer.” – “You don't need one.” She should keep the key. He'll be afk for a bit, he says. “Where are you going?” He just grins.\n\nNext stop Hafentor. Exit on the left in the direction of travel. Until now, Ilka has always ridden past it.\n\nGerman audio, English subtitles.\n\nThis is how the episode was made: built with Claude Code and the open-source workflow coreslopper, entirely local in ComfyUI on our own graphics card. Keyframes and image edits with Qwen-Image Edit and Ideogram 4.6, video clips and lip sync from MiniMax H3 Max, voices by VoxCPM2, sound effects and ambience by Stable Audio. Perpetua ad, titles, phone interface, editing and rendering: Remotion. Cloud cost: $0. Everything is AI-generated; the story is entirely fictional.\n",
+    "quote": "Take care, Ilka."
+  },
+  "thumb": {
+    "480": "/media/restlaufzeit-10/thumb-480.webp",
+    "960": "/media/restlaufzeit-10/thumb-960.webp",
+    "1600": "/media/restlaufzeit-10/thumb-1600.webp"
+  },
+  "og": "/media/restlaufzeit-10/og.jpg",
+  "poster": {
+    "360": "/media/restlaufzeit-10/poster-360.webp",
+    "720": "/media/restlaufzeit-10/poster-720.webp"
+  },
+  "loop": {
+    "h": null,
+    "v": "/media/restlaufzeit-10/loop-9x16.mp4"
+  },
+  "shorts": []
+}

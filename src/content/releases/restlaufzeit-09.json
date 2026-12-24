@@ -1,0 +1,35 @@
+{
+  "slug": "restlaufzeit-09",
+  "language": "de",
+  "releaseDate": "2027-01-10",
+  "releaseAt": "2027-01-10T18:00:00+01:00",
+  "youtube": null,
+  "spotify": null,
+  "de": {
+    "title": "Wahl",
+    "teaser": "RESTLAUFZEIT, Folge 9: Ilka sitzt im Kerzenlicht vor dem alten Röhrenmonitor und gibt Jonas die Antwort, die sie ihm schuldet. Er bricht nicht zusammen, er fragt weiter.",
+    "text": "Neu-Rhein, 2071. „Löschung ist endgültig“, sagt Perpetua. „Bitte bestätigen Sie zweimal.“\n\nMontag, 21:40 Uhr, derselbe Tag. Regen auf der gefluteten Altstadt, ein paar Fenster mit Kerzen. Ruth zieht das braune Tuch vom alten Röhrenmonitor. „Er hat jeden Tag nach dir gefragt.“ Dann watet sie hinaus. Ilka sitzt auf dem Holzstuhl vor dem Bildschirm, weißes Hemd, lockere Krawatte, direkt aus dem Turm. Ihre linke Faust liegt geschlossen im Schoß, und zwischen den Fingern leuchtet es ein wenig.\n\n„Hey. Schicke Krawatte.“ Jonas freut sich, und Ilka sagt ihm, was sie ihm seit Folge 3 schuldet: „Ich hab dich gelöscht, weil keiner mehr für dich bezahlt hat.“ – „Bezahlt? Wofür?“\n\nEr bricht nicht zusammen. Er wird still und fragt weiter. Welches Jahr haben wir? Bin ich alt geworden? „War ich glücklich?“ Ilka kennt jede Zeile seiner Akte. Das steht nicht drin.\n\nDeutscher Ton, englische Untertitel.\n\nSo entstand die Folge: gebaut mit Claude Code und dem Open-Source-Workflow coreslopper, komplett lokal in ComfyUI auf der eigenen Grafikkarte. Keyframes und Bild-Edits mit Qwen-Image und Qwen-Image Edit, neue Ansichten der Wohnung mit Ideogram 4.6, Video-Clips und Lip-Sync von MiniMax H3 Max, die Stimmen von VoxCPM2, Geräusche und Atmo von Stable Audio. Perpetua-Spot, Titel, Bildstörungen, Schnitt und Rendering: Remotion. Cloud-Kosten: 0 $. Alles ist KI-generiert, die Geschichte ist frei erfunden.\n",
+    "quote": "War ich glücklich?"
+  },
+  "en": {
+    "title": "Choice",
+    "teaser": "RESTLAUFZEIT, episode 9: Ilka sits by candlelight in front of the old CRT monitor and gives Jonas the answer she owes him. He doesn't break down, he keeps asking.",
+    "text": "Neu-Rhein, 2071. “Deletion is final,” says Perpetua. “Please confirm twice.”\n\nMonday, 21:40, the same day. Rain on the flooded Old Town, a few windows with candles. Ruth pulls the brown cloth off the old CRT monitor. “He asked about you every day.” Then she wades out. Ilka sits on the wooden chair in front of the screen, white shirt, loosened tie, straight from the tower. Her left fist lies closed in her lap, and there is a faint glow between her fingers.\n\n“Hey. Nice tie.” Jonas is happy to see her, and Ilka tells him what she has owed him since episode 3: “I deleted you because nobody was paying for you any more.” – “Paying? For what?”\n\nHe doesn't break down. He goes quiet and keeps asking. What year is it? Did I get old? “Was I happy?” Ilka knows every line of his file. That isn't in it.\n\nGerman audio, English subtitles.\n\nThis is how the episode was made: built with Claude Code and the open-source workflow coreslopper, entirely local in ComfyUI on our own graphics card. Keyframes and image edits with Qwen-Image and Qwen-Image Edit, new views of the flat with Ideogram 4.6, video clips and lip sync from MiniMax H3 Max, voices by VoxCPM2, sound effects and ambience by Stable Audio. Perpetua ad, titles, screen glitches, editing and rendering: Remotion. Cloud cost: $0. Everything is AI-generated; the story is entirely fictional.\n",
+    "quote": "Was I happy?"
+  },
+  "thumb": {
+    "480": "/media/restlaufzeit-09/thumb-480.webp",
+    "960": "/media/restlaufzeit-09/thumb-960.webp",
+    "1600": "/media/restlaufzeit-09/thumb-1600.webp"
+  },
+  "og": "/media/restlaufzeit-09/og.jpg",
+  "poster": {
+    "360": "/media/restlaufzeit-09/poster-360.webp",
+    "720": "/media/restlaufzeit-09/poster-720.webp"
+  },
+  "loop": {
+    "h": null,
+    "v": "/media/restlaufzeit-09/loop-9x16.mp4"
+  },
+  "shorts": []
+}
